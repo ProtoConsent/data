@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-27",
+  "version": "2026-11-30",
   "type": "cmp_detectors",
-  "generated": "2026-11-27T13:05:20.612Z",
+  "generated": "2026-11-30T14:23:54.297Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "f1165de7815b6ec3",
-  "cmp_count": 993,
+  "autoconsent_tree_hash": "c38eb256de170efe",
+  "cmp_count": 992,
   "detectors": {
     "123inkt": {
       "present": [
@@ -116,17 +116,6 @@
         "xpath///div[@id='__next']/div[h2[normalize-space(.)='Cookies on this website']]"
       ]
     },
-    "aceodds_com": {
-      "present": [
-        "#cookie-consent-banner #cookie-consent-accept"
-      ],
-      "showing": [
-        "#cookie-consent-banner"
-      ],
-      "domains": [
-        "aceodds.com"
-      ]
-    },
     "acoscms": {
       "present": [
         ".bc-content-modal [class*=\"_cookieFooter_\"]"
@@ -209,10 +198,10 @@
     },
     "adultfriendfinder": {
       "present": [
-        ".fullpageCover a[href*='/go/page/privacy.html']"
+        ".fullpageCover a[href*='/go/page/privacy.html'], [data-cookie-banner] button"
       ],
       "showing": [
-        ".fullpageCover a[href*='/go/page/privacy.html']"
+        ".fullpageCover a[href*='/go/page/privacy.html'], [data-cookie-banner] button"
       ]
     },
     "advgrjp": {
@@ -848,14 +837,6 @@
         "#cookie_consent_wrapper:not(.hideConsent)"
       ]
     },
-    "aytm": {
-      "present": [
-        "#cookie-consent[style*=\"max-height\"] #cookie-status-reject"
-      ],
-      "showing": [
-        "#cookie-consent[style*=\"max-height\"] #cookie-status-reject"
-      ]
-    },
     "b1ngcc": {
       "present": [
         "#b1ng-cc .b1ng-cc-no"
@@ -920,17 +901,6 @@
       "showing": [],
       "domains": [
         "bandcamp.com"
-      ]
-    },
-    "bankmillennium_pl": {
-      "present": [
-        "#cookie_modal_placeholder dialog.bm-modal--cookie"
-      ],
-      "showing": [
-        "#cookie_modal_placeholder dialog.bm-modal--cookie"
-      ],
-      "domains": [
-        "bankmillennium.pl"
       ]
     },
     "banknorwegian": {
@@ -1032,10 +1002,10 @@
     },
     "bdirectbookingengine": {
       "present": [
-        "#overlay-policy #policy_pop_close .fa-times-circle"
+        "#overlay-policy #policy_pop_close"
       ],
       "showing": [
-        "#overlay-policy #policy_pop_close .fa-times-circle"
+        "#overlay-policy #policy_pop_close"
       ]
     },
     "beetletracking": {
@@ -1821,14 +1791,6 @@
         "#cookie-banner .cookie-banner.visible #cookie-see-more"
       ]
     },
-    "chatgpt": {
-      "present": [
-        "dialog[data-cookie-consent] form[data-privacy-consent-form] button[name=\"action\"][value=\"reject\"]"
-      ],
-      "showing": [
-        "dialog[data-cookie-consent]:has(form[data-privacy-consent-form])"
-      ]
-    },
     "check24": {
       "present": [
         ".c24-cookie-consent-wrapper .c24-cookie-consent-functional"
@@ -2093,6 +2055,14 @@
       ],
       "domains": [
         "cnmc.gob.es"
+      ]
+    },
+    "cnnbrasil": {
+      "present": [
+        "#gdpr-banner .gdpr-container .btn-agree button"
+      ],
+      "showing": [
+        "#gdpr-banner .gdpr-container"
       ]
     },
     "codaltcookieconsent": {
@@ -3000,14 +2970,6 @@
         "#ct-ultimate-gdpr-cookie-popup"
       ],
       "showing": []
-    },
-    "ctvdisneyonice": {
-      "present": [
-        ".box-cookie .box-cookie__inner"
-      ],
-      "showing": [
-        ".box-cookie .box-cookie__inner"
-      ]
     },
     "curseforge": {
       "present": [
@@ -4972,12 +4934,6 @@
         "#injected_cookie_notice #cook"
       ]
     },
-    "healthlinemedia": {
-      "present": [
-        "#modal-host > div.no-hash > div.window-wrapper, div[data-testid=qualtrics-container]"
-      ],
-      "showing": []
-    },
     "healthysupplies": {
       "present": [
         "#cookie_popup .cookie_buttons"
@@ -5238,14 +5194,6 @@
       ],
       "showing": [
         "[x-data=cookieConsentModal] [elementtiming=cookie-consent-customize]"
-      ]
-    },
-    "ibanez": {
-      "present": [
-        "#header-gdpr #header-gdpr-in-btn button"
-      ],
-      "showing": [
-        "#header-gdpr.is-active"
       ]
     },
     "ibkr": {
@@ -7353,14 +7301,6 @@
         "nhm.ac.uk"
       ]
     },
-    "nhnieuws": {
-      "present": [
-        "[class*=ConsentManager_cookieBar]"
-      ],
-      "showing": [
-        "[class*=ConsentManager_cookieBar]"
-      ]
-    },
     "nhs_uk": {
       "present": [
         "#nhsuk-cookie-banner"
@@ -7986,14 +7926,6 @@
         "#passle-cookie-control-container.cookie-control_state--open #cookie-control"
       ]
     },
-    "paychex": {
-      "present": [
-        "footer .ccpabanner"
-      ],
-      "showing": [
-        "footer .ccpabanner"
-      ]
-    },
     "payfip": {
       "present": [
         "#bandeaucookie #cookieOk"
@@ -8349,6 +8281,68 @@
       ],
       "domains": [
         "politie.nl"
+      ]
+    },
+    "popupsmartcookienotice": {
+      "present": [
+        "#spopupCont #poper #cookie-btn.spopupbtnok"
+      ],
+      "showing": [
+        "#spopupCont #poper"
+      ]
+    },
+    "pornhat": {
+      "present": [
+        ".cookiesBanner .wrapper-cookies"
+      ],
+      "showing": [
+        ".cookiesBanner .wrapper-cookies"
+      ]
+    },
+    "pornhub_com": {
+      "present": [
+        "#cookieBanner #cookieBannerContent, #globalCookieBanner"
+      ],
+      "showing": [
+        "#cookieBanner #cookieBannerContent, #globalCookieBanner"
+      ],
+      "domains": [
+        "pornhub.com"
+      ]
+    },
+    "pornhubcompactcookiebanner": {
+      "present": [
+        "#cookieBanner.cbShort .cbCloseButton"
+      ],
+      "showing": [
+        "#cookieBanner.cbShort .cbCloseButton"
+      ]
+    },
+    "pornpics_de": {
+      "present": [
+        "#cookie-form"
+      ],
+      "showing": [
+        "#cookie-form"
+      ],
+      "domains": [
+        "pornpics.de"
+      ]
+    },
+    "posthog": {
+      "present": [
+        "xpath///li[contains(@class, 'ToastRoot')][contains(., 'cookie banner')]"
+      ],
+      "showing": [
+        "xpath///li[contains(@class, 'ToastRoot')][contains(., 'cookie banner')]"
+      ]
+    },
+    "postnl": {
+      "present": [
+        "pnl-cookie-wall-widget"
+      ],
+      "showing": [
+        "pnl-cookie-wall-widget"
       ]
     },
     "tiktok": {

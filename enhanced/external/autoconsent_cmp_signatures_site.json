@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-27",
+  "version": "2026-11-30",
   "type": "cmp_site",
-  "generated": "2026-11-27T13:05:20.600Z",
+  "generated": "2026-11-30T14:23:54.285Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "f1165de7815b6ec3",
-  "cmp_count": 849,
+  "autoconsent_tree_hash": "c38eb256de170efe",
+  "cmp_count": 846,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -147,20 +147,6 @@
         ]
       }
     },
-    "aceodds_com": {
-      "selector": "#cookie-consent-banner",
-      "detectors": {
-        "present": [
-          "#cookie-consent-banner #cookie-consent-accept"
-        ],
-        "showing": [
-          "#cookie-consent-banner"
-        ]
-      },
-      "domains": [
-        "aceodds.com"
-      ]
-    },
     "acoscms": {
       "selector": ".bc-content-modal:has([class*=\"_cookieFooter_\"])",
       "detectors": {
@@ -272,13 +258,13 @@
       }
     },
     "adultfriendfinder": {
-      "selector": ".fullpageCover",
+      "selector": ".fullpageCover, [data-cookie-banner]",
       "detectors": {
         "present": [
-          ".fullpageCover a[href*='/go/page/privacy.html']"
+          ".fullpageCover a[href*='/go/page/privacy.html'], [data-cookie-banner] button"
         ],
         "showing": [
-          ".fullpageCover a[href*='/go/page/privacy.html']"
+          ".fullpageCover a[href*='/go/page/privacy.html'], [data-cookie-banner] button"
         ]
       }
     },
@@ -981,17 +967,6 @@
         ]
       }
     },
-    "aytm": {
-      "selector": "#cookie-consent",
-      "detectors": {
-        "present": [
-          "#cookie-consent[style*=\"max-height\"] #cookie-status-reject"
-        ],
-        "showing": [
-          "#cookie-consent[style*=\"max-height\"] #cookie-status-reject"
-        ]
-      }
-    },
     "b1ngcc": {
       "selector": "#b1ng-cc",
       "detectors": {
@@ -1046,20 +1021,6 @@
           "#banner-privacy"
         ]
       }
-    },
-    "bankmillennium_pl": {
-      "selector": "#cookie_modal_placeholder dialog.bm-modal--cookie",
-      "detectors": {
-        "present": [
-          "#cookie_modal_placeholder dialog.bm-modal--cookie"
-        ],
-        "showing": [
-          "#cookie_modal_placeholder dialog.bm-modal--cookie"
-        ]
-      },
-      "domains": [
-        "bankmillennium.pl"
-      ]
     },
     "banknorwegian": {
       "selector": ".MuiDialog-root:has([data-uit=\"accept-all\"], [data-uit=\"store-changes\"])",
@@ -1190,10 +1151,10 @@
       "selector": "#overlay-policy",
       "detectors": {
         "present": [
-          "#overlay-policy #policy_pop_close .fa-times-circle"
+          "#overlay-policy #policy_pop_close"
         ],
         "showing": [
-          "#overlay-policy #policy_pop_close .fa-times-circle"
+          "#overlay-policy #policy_pop_close"
         ]
       }
     },
@@ -2155,17 +2116,6 @@
         "channel4.com"
       ]
     },
-    "chatgpt": {
-      "selector": "dialog[data-cookie-consent]:not([aria-modal]):has(form[data-privacy-consent-form])",
-      "detectors": {
-        "present": [
-          "dialog[data-cookie-consent] form[data-privacy-consent-form] button[name=\"action\"][value=\"reject\"]"
-        ],
-        "showing": [
-          "dialog[data-cookie-consent]:has(form[data-privacy-consent-form])"
-        ]
-      }
-    },
     "check24": {
       "selector": ".c24-cookie-consent-wrapper",
       "detectors": {
@@ -2455,6 +2405,17 @@
       "domains": [
         "cnmc.gob.es"
       ]
+    },
+    "cnnbrasil": {
+      "selector": "#gdpr-banner .gdpr-container",
+      "detectors": {
+        "present": [
+          "#gdpr-banner .gdpr-container .btn-agree button"
+        ],
+        "showing": [
+          "#gdpr-banner .gdpr-container"
+        ]
+      }
     },
     "codaltcookieconsent": {
       "selector": "app-cookie-consent[data-component=\"site-base\"]",
@@ -3560,17 +3521,6 @@
       "detectors": {
         "present": [
           "#ct-ultimate-gdpr-cookie-popup"
-        ]
-      }
-    },
-    "ctvdisneyonice": {
-      "selector": ".box-cookie",
-      "detectors": {
-        "present": [
-          ".box-cookie .box-cookie__inner"
-        ],
-        "showing": [
-          ".box-cookie .box-cookie__inner"
         ]
       }
     },
@@ -5687,14 +5637,6 @@
         ]
       }
     },
-    "healthlinemedia": {
-      "selector": "#modal-host > div.no-hash > div.window-wrapper",
-      "detectors": {
-        "present": [
-          "#modal-host > div.no-hash > div.window-wrapper, div[data-testid=qualtrics-container]"
-        ]
-      }
-    },
     "healthysupplies": {
       "selector": "#cookie_popup",
       "detectors": {
@@ -5994,17 +5936,6 @@
         ],
         "showing": [
           "[x-data=cookieConsentModal] [elementtiming=cookie-consent-customize]"
-        ]
-      }
-    },
-    "ibanez": {
-      "selector": "#header-gdpr",
-      "detectors": {
-        "present": [
-          "#header-gdpr #header-gdpr-in-btn button"
-        ],
-        "showing": [
-          "#header-gdpr.is-active"
         ]
       }
     },
@@ -8401,17 +8332,6 @@
         "nhm.ac.uk"
       ]
     },
-    "nhnieuws": {
-      "selector": "[class*=ConsentManager]",
-      "detectors": {
-        "present": [
-          "[class*=ConsentManager_cookieBar]"
-        ],
-        "showing": [
-          "[class*=ConsentManager_cookieBar]"
-        ]
-      }
-    },
     "nhs_uk": {
       "selector": "#nhsuk-cookie-banner",
       "detectors": {
@@ -9135,17 +9055,6 @@
         ]
       }
     },
-    "paychex": {
-      "selector": "footer .ccpabanner",
-      "detectors": {
-        "present": [
-          "footer .ccpabanner"
-        ],
-        "showing": [
-          "footer .ccpabanner"
-        ]
-      }
-    },
     "payfip": {
       "selector": "#bandeaucookie",
       "detectors": {
@@ -9562,6 +9471,64 @@
       "domains": [
         "politie.nl"
       ]
+    },
+    "popupsmartcookienotice": {
+      "selector": "#spopupCont",
+      "detectors": {
+        "present": [
+          "#spopupCont #poper #cookie-btn.spopupbtnok"
+        ],
+        "showing": [
+          "#spopupCont #poper"
+        ]
+      }
+    },
+    "pornhat": {
+      "selector": ".cookiesBanner",
+      "detectors": {
+        "present": [
+          ".cookiesBanner .wrapper-cookies"
+        ],
+        "showing": [
+          ".cookiesBanner .wrapper-cookies"
+        ]
+      }
+    },
+    "pornhub_com": {
+      "selector": "#cookieBanner #cookieBannerContent",
+      "detectors": {
+        "present": [
+          "#cookieBanner #cookieBannerContent, #globalCookieBanner"
+        ],
+        "showing": [
+          "#cookieBanner #cookieBannerContent, #globalCookieBanner"
+        ]
+      },
+      "domains": [
+        "pornhub.com"
+      ]
+    },
+    "pornhubcompactcookiebanner": {
+      "selector": "#cookieBanner.cbShort",
+      "detectors": {
+        "present": [
+          "#cookieBanner.cbShort .cbCloseButton"
+        ],
+        "showing": [
+          "#cookieBanner.cbShort .cbCloseButton"
+        ]
+      }
+    },
+    "postnl": {
+      "selector": "pnl-cookie-wall-widget",
+      "detectors": {
+        "present": [
+          "pnl-cookie-wall-widget"
+        ],
+        "showing": [
+          "pnl-cookie-wall-widget"
+        ]
+      }
     },
     "tumblr": {
       "selector": "#cmp-app-container",
