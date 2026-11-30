@@ -1,8 +1,8 @@
 # Title: ProtoConsent Third Parties Extended
 # Description: Sharing or combining data with third parties, partners or group companies beyond the core service (extended - all sources)
-# Version: 2026-11-25
-# Last modified: 2026-11-25T09:57:33.392Z
-# Entries: 667
+# Version: 2026-11-30
+# Last modified: 2026-11-30T09:58:44.159Z
+# Entries: 639
 # Homepage: https://github.com/ProtoConsent/data
 # License: GPL-3.0-or-later
 #
@@ -80,31 +80,17 @@
 0.0.0.0 api.widget.zalo.me
 0.0.0.0 api2.wshareit.com
 0.0.0.0 apollo.io
-0.0.0.0 app-ab01.marketo.com
-0.0.0.0 app-ab02.marketo.com
 0.0.0.0 app-ab03.marketo.com
 0.0.0.0 app-ab04.marketo.com
 0.0.0.0 app-ab05.marketo.com
 0.0.0.0 app-ab06.marketo.com
-0.0.0.0 app-ab07.marketo.com
-0.0.0.0 app-ab08.marketo.com
 0.0.0.0 app-ab09.marketo.com
-0.0.0.0 app-ab10.marketo.com
 0.0.0.0 app-ab11.marketo.com
-0.0.0.0 app-ab12.marketo.com
 0.0.0.0 app-ab13.marketo.com
-0.0.0.0 app-ab14.marketo.com
-0.0.0.0 app-ab15.marketo.com
-0.0.0.0 app-ab16.marketo.com
-0.0.0.0 app-ab17.marketo.com
-0.0.0.0 app-ab18.marketo.com
 0.0.0.0 app-ab19.marketo.com
 0.0.0.0 app-ab20.marketo.com
-0.0.0.0 app-ab21.marketo.com
-0.0.0.0 app-ab22.marketo.com
 0.0.0.0 app-ab23.marketo.com
 0.0.0.0 app-ab24.marketo.com
-0.0.0.0 app-ab25.marketo.com
 0.0.0.0 app-ab26.marketo.com
 0.0.0.0 app-ab28.marketo.com
 0.0.0.0 app-ab29.marketo.com
@@ -114,55 +100,37 @@
 0.0.0.0 app-ab33.marketo.com
 0.0.0.0 app-ab34.marketo.com
 0.0.0.0 app-aba.marketo.com
-0.0.0.0 app-abb.marketo.com
 0.0.0.0 app-abc.marketo.com
-0.0.0.0 app-abd.marketo.com
 0.0.0.0 app-abj.marketo.com
-0.0.0.0 app-abk.marketo.com
 0.0.0.0 app-abm.marketo.com
 0.0.0.0 app-abq.marketo.com
-0.0.0.0 app-e.marketo.com
-0.0.0.0 app-lon02.marketo.com
 0.0.0.0 app-lon03.marketo.com
-0.0.0.0 app-lon04.marketo.com
 0.0.0.0 app-lon05.marketo.com
-0.0.0.0 app-lon06.marketo.com
-0.0.0.0 app-lon07.marketo.com
 0.0.0.0 app-lon08.marketo.com
 0.0.0.0 app-sj01.marketo.com
 0.0.0.0 app-sj02.marketo.com
-0.0.0.0 app-sj03.marketo.com
 0.0.0.0 app-sj04.marketo.com
 0.0.0.0 app-sj05.marketo.com
 0.0.0.0 app-sj06.marketo.com
 0.0.0.0 app-sj07.marketo.com
-0.0.0.0 app-sj08.marketo.com
-0.0.0.0 app-sj09.marketo.com
-0.0.0.0 app-sj10.marketo.com
 0.0.0.0 app-sj11.marketo.com
 0.0.0.0 app-sj13.marketo.com
 0.0.0.0 app-sj14.marketo.com
 0.0.0.0 app-sj15.marketo.com
 0.0.0.0 app-sj16.marketo.com
-0.0.0.0 app-sj17.marketo.com
-0.0.0.0 app-sj19.marketo.com
 0.0.0.0 app-sj20.marketo.com
 0.0.0.0 app-sj21.marketo.com
 0.0.0.0 app-sj22.marketo.com
 0.0.0.0 app-sj24.marketo.com
 0.0.0.0 app-sj25.marketo.com
 0.0.0.0 app-sj28.marketo.com
-0.0.0.0 app-sjf.marketo.com
-0.0.0.0 app-sjg.marketo.com
 0.0.0.0 app-sjh.marketo.com
-0.0.0.0 app-sji.marketo.com
 0.0.0.0 app-sjl.marketo.com
 0.0.0.0 app-sjn.marketo.com
 0.0.0.0 app-sjo.marketo.com
-0.0.0.0 app-sjp.marketo.com
 0.0.0.0 app-sjqe.marketo.com
 0.0.0.0 app-sjst.marketo.com
-0.0.0.0 app-sn01.marketo.com
+0.0.0.0 app-sn02.marketo.com
 0.0.0.0 app.harasocial.com
 0.0.0.0 app.marketo.com
 0.0.0.0 appdev.addthis.com
@@ -262,11 +230,14 @@
 0.0.0.0 e5783-e47dd.api.pushwoosh.com
 0.0.0.0 ea2c0-4fe09.api.pushwoosh.com
 0.0.0.0 edf1f-fc476.api.pushwoosh.com
-0.0.0.0 edge.addthis.com
 0.0.0.0 edge.sharethis.com
 0.0.0.0 elq.feedbacknow.com
 0.0.0.0 engage.marketo.com
 0.0.0.0 engagio.com
+0.0.0.0 eu-e.marketo.com
+0.0.0.0 eu-lon02.marketo.com
+0.0.0.0 eu-lon03.marketo.com
+0.0.0.0 eu-lon04.marketo.com
 0.0.0.0 eu-lon06.marketo.com
 0.0.0.0 eu-lon07.marketo.com
 0.0.0.0 event.api.drift.com
@@ -411,6 +382,7 @@
 0.0.0.0 na-ab19.marketo.com
 0.0.0.0 na-ab20.marketo.com
 0.0.0.0 na-ab23.marketo.com
+0.0.0.0 na-ab24.marketo.com
 0.0.0.0 na-ab25.marketo.com
 0.0.0.0 na-ab26.marketo.com
 0.0.0.0 na-ab28.marketo.com
@@ -473,7 +445,6 @@
 0.0.0.0 pushengage.com
 0.0.0.0 pushowl.com
 0.0.0.0 pushwoosh.com
-0.0.0.0 q.addthis.com
 0.0.0.0 qadynamics.marketo.com
 0.0.0.0 qrius.me
 0.0.0.0 qualified.com
@@ -665,6 +636,7 @@
 0.0.0.0 www.addthis.com
 0.0.0.0 www.demandbase.com
 0.0.0.0 www.marketo.com
+0.0.0.0 www1.marketo.com
 0.0.0.0 www2.pardot.com
 0.0.0.0 www3.addthis.com
 0.0.0.0 wwwfacebook.com
