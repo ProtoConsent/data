@@ -2,9 +2,9 @@
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (extended - all sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-01T17:31:33.822Z
+! Last modified: 2026-12-02T22:50:28.994Z
 ! Format: AdGuard
-! Entries: 165422
+! Entries: 165433
 !
 ||0.myikas.com^$third-party
 ||0.net.easyjet.com^$third-party
@@ -1083,6 +1083,7 @@
 ||a.oxfordonlinepharmacy.co.uk^$third-party
 ||a.p.public.do^$third-party
 ||a.panaceo.com^$third-party
+||a.pandect.es^$third-party
 ||a.parfumsclub.de^$third-party
 ||a.pavo.pw^$third-party
 ||a.pcrichard.com^$third-party
@@ -5177,6 +5178,7 @@
 ||alltracked.com^$third-party
 ||allvideometrika.com^$third-party
 ||ally.tt.omtrdc.net^$third-party
+||allycode.com^$third-party
 ||allycoop.com^$third-party
 ||alm.com^$third-party
 ||alm30t.com^$third-party
@@ -13132,6 +13134,7 @@
 ||analytics.martinomosna.com^$third-party
 ||analytics.martinstools.com^$third-party
 ||analytics.marvelsbd.com^$third-party
+||analytics.marvinwayne.com^$third-party
 ||analytics.mas-verein.org^$third-party
 ||analytics.masda70.com^$third-party
 ||analytics.masek.cloud^$third-party
@@ -13642,6 +13645,7 @@
 ||analytics.morrolinux.it^$third-party
 ||analytics.morsecode.world^$third-party
 ||analytics.mortolli.de^$third-party
+||analytics.mosa.cloud^$third-party
 ||analytics.mosaic-expedition.org^$third-party
 ||analytics.mosaiqo.com^$third-party
 ||analytics.mosamic.com^$third-party
@@ -15526,6 +15530,7 @@
 ||analytics.respawnsable.org^$third-party
 ||analytics.respondeco.org^$third-party
 ||analytics.respondwell.health^$third-party
+||analytics.responsiveads.com^$third-party
 ||analytics.restaurant-die-ente.de^$third-party
 ||analytics.restaurant-iris.nl^$third-party
 ||analytics.restaurant.ink^$third-party
@@ -19998,7 +20003,6 @@
 ||api.formulacorrectiva.com^$third-party
 ||api.fornetto.store^$third-party
 ||api.fortunaemente.com.br^$third-party
-||api.fouanalytics.com^$third-party
 ||api.fratini.com.br^$third-party
 ||api.fraytreinamentos.com.br^$third-party
 ||api.freelancers.org.au^$third-party
@@ -24275,6 +24279,7 @@
 ||bookings.nybarbershopgardena.com^$third-party
 ||bookmyevent.app^$third-party
 ||bookofserverman.com^$third-party
+||bookroadtest.com^$third-party
 ||books-analytics-events.apple.com^$third-party
 ||books-analytics-events.news.apple-dns.net^$third-party
 ||booktrack.stampkini.com^$third-party
@@ -28512,6 +28517,7 @@
 ||co.coursesforsuccess.com^$third-party
 ||co.lgsmartad.com^$third-party
 ||co.rezdy.com^$third-party
+||coachingalerts.com^$third-party
 ||coachquartz.com^$third-party
 ||coastersim.com^$third-party
 ||coavpecq.sklep.hellodogs.pl^$third-party
@@ -31134,7 +31140,6 @@
 ||cp.deltadentalwa.com^$third-party
 ||cp.filext.com^$third-party
 ||cp.ir-central.irco.com^$third-party
-||cp.official-coupons.com^$third-party
 ||cp.official-deals.co.uk^$third-party
 ||cp.pcworld.com^$third-party
 ||cp.sobhatrivandrum.in^$third-party
@@ -40783,6 +40788,7 @@
 ||edge.edge.ca^$third-party
 ||edge.em.dcsg.com^$third-party
 ||edge.energy953radio.ca^$third-party
+||edge.eu1.fullstory.com^$third-party
 ||edge.faz.net^$third-party
 ||edge.flavournetwork.ca^$third-party
 ||edge.flexoplexstore.com^$third-party
@@ -47929,6 +47935,7 @@
 ||grailinsights.com^$third-party
 ||grain.ekvintagewood.com^$third-party
 ||gramcaptain.com^$third-party
+||grammarbaby.com^$third-party
 ||grandiosefire.com^$third-party
 ||grandmotherunit.com^$third-party
 ||granularity.guru^$third-party
@@ -67248,6 +67255,7 @@
 ||log.baophapluat.vn^$third-party
 ||log.baovanhoa.vn^$third-party
 ||log.batchest.com^$third-party
+||log.bc.commsec.info^$third-party
 ||log.bedhosting.com.br^$third-party
 ||log.beecost.com^$third-party
 ||log.beecost.vn^$third-party
@@ -142984,7 +142992,6 @@
 ||t.4owls.de^$third-party
 ||t.7mileadvisors.com^$third-party
 ||t.7sur7.be^$third-party
-||t.91syun.com^$third-party
 ||t.9gag.com^$third-party
 ||t.aampere.com^$third-party
 ||t.abetterlife.com^$third-party
@@ -161762,6 +161769,8 @@
 ||cdn.onetag.co.kr/0/tcs.js^
 ||cdn.pmweb.com.br/df/tag.js^
 ||cdn.reverso.net/rumjs/^
+||cdn.rvohealth.com/cohesion/^
+||cdn.rvohealth.com/preamp/api/v1/decisions^
 ||cdn.sentry.io/bundle^
 ||cdn.signalfx.com/o11y-gdi-rum/^
 ||cdn.skypack.dev/uuid^
@@ -163533,6 +163542,7 @@
 ||naver.com/jackpotlog/^
 ||naver.com/mcollector/^
 ||naver.net/wcslog.js^
+||navi.rvohealth.com/rum?^
 ||navismithapis-cdn.com/js/tracking.js^
 ||navlink.com/__utmala.js^
 ||nbarizona.com/metrics/^
@@ -164397,6 +164407,7 @@
 ||sitebooster.com/sb/wix/p?^
 ||sitecorecloud.io/v1/events/^
 ||sitefinity.com/collect/^
+||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php^
 ||sitemaji.com/nownews.php?^
 ||sitescdn.net/ytag/ytag.min.js^
 ||sitest.jp/tracking/^

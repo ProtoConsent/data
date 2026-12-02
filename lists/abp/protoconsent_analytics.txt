@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
-! Version: 2026-12-01
-! Last modified: 2026-12-01T17:31:33.822Z
-! Entries: 14827
+! Version: 2026-12-02
+! Last modified: 2026-12-02T22:50:28.994Z
+! Entries: 14824
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -41,6 +41,7 @@
 ||3p-geo.yahoo.com^$third-party
 ||3p-udc.yahoo.com^$third-party
 ||40nuggets.com^$third-party
+||42trck.com^$third-party
 ||4399logs.4399doc.com^$third-party
 ||4stats.de^$third-party
 ||50bang.org^$third-party
@@ -1278,7 +1279,6 @@
 ||a8cv.veggie-toreru.jp^$third-party
 ||a8cv.vieon.co.jp^$third-party
 ||a8cv.w2solution.co.jp^$third-party
-||a8cv.wakan.shop^$third-party
 ||a8cv.waterserver.co.jp^$third-party
 ||a8cv.web-planners.net^$third-party
 ||a8cv.wedding.mynavi.jp^$third-party
@@ -1462,7 +1462,6 @@
 ||active-trk7.com^$third-party
 ||activity-flow.vtex.com^$third-party
 ||activity.newlook.com^$third-party
-||activity.wisepops.com^$third-party
 ||actuallysnake.com^$third-party
 ||acustomizedgift.com^$third-party
 ||acv.au-hikari-kddi.com^$third-party
@@ -2500,7 +2499,6 @@
 ||api.collect.data.intl.miui.com^$third-party
 ||api.croct.io^$third-party
 ||api.data-analytics.pokemon.com^$third-party
-||api.fouanalytics.com^$third-party
 ||api.installer.xiaomi.com^$third-party
 ||api.mixpanel.com^$third-party
 ||api.sae.systems^$third-party
@@ -3557,7 +3555,6 @@
 ||coyote.pbnbuilds.com^$third-party
 ||coyote.txet.ch^$third-party
 ||cp.filext.com^$third-party
-||cp.official-coupons.com^$third-party
 ||cp.official-deals.co.uk^$third-party
 ||cpatrk.net^$third-party
 ||cpmktg.com^$third-party
@@ -5036,6 +5033,7 @@
 ||horse.vesuvius-publishing.com^$third-party
 ||horse.zwei-bags.com^$third-party
 ||host-tracker.com^$third-party
+||hostanalytics.com^$third-party
 ||hostcontent.live^$third-party
 ||hostip.info^$third-party
 ||hotjar.com^$third-party
@@ -6296,6 +6294,7 @@
 ||msg-na.hismarttv.com^$third-party
 ||msg.qy.net^$third-party
 ||msgapp.com^$third-party
+||mspy.com^$third-party
 ||mstat.acestream.net^$third-party
 ||mstcs.info^$third-party
 ||mstm.motorsport.com^$third-party
@@ -7158,7 +7157,6 @@
 ||r.kleertjes.com^$third-party
 ||r.lr-hv-in.com^$third-party
 ||r.moshimo.com^$third-party
-||r.sax.sina.com.cn^$third-party
 ||r.sdiapi.net^$third-party
 ||r.sib2.gardrops.com^$third-party
 ||r.skimresources.com^$third-party
@@ -7206,6 +7204,7 @@
 ||reactful.com^$third-party
 ||readingguilt.com^$third-party
 ||readnotify.com^$third-party
+||readourminds.com^$third-party
 ||readymoon.com^$third-party
 ||real-feedback.toros.daum.net^$third-party
 ||reallyfreegeoip.org^$third-party
@@ -9174,7 +9173,6 @@
 ||t-odx.op-mobile.opera.com^$third-party
 ||t.360.audion.fm^$third-party
 ||t.360playvid.info^$third-party
-||t.91syun.com^$third-party
 ||t.9gag.com^$third-party
 ||t.arcade.show^$third-party
 ||t.auditedmedia.org.au^$third-party
@@ -10625,7 +10623,6 @@
 ||webtuna.com^$third-party
 ||webvisor.ru^$third-party
 ||wecantrack.com^$third-party
-||weirdknight.com^$third-party
 ||weligillysies.com^$third-party
 ||westsideglobe.com^$third-party
 ||wf.typesquare.com^$third-party
