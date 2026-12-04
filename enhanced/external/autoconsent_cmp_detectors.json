@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-03",
+  "version": "2026-12-04",
   "type": "cmp_detectors",
-  "generated": "2026-12-03T03:04:51.739Z",
+  "generated": "2026-12-04T04:47:19.414Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "9f34d1b067f5d266",
+  "autoconsent_tree_hash": "8103ee3fa2cc7807",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -2808,6 +2808,14 @@
       ],
       "showing": [
         "#consenti-root #consenti-banner"
+      ]
+    },
+    "consentiam": {
+      "present": [
+        "#consentiam"
+      ],
+      "showing": [
+        "#consentiam"
       ]
     },
     "consentik": {
@@ -6976,6 +6984,14 @@
         "italiarail.com"
       ]
     },
+    "italiawebtoolkitcookiebar": {
+      "present": [
+        ".CookieBar.js-CookieBar .js-cookieBarAccept"
+      ],
+      "showing": [
+        ".CookieBar.js-CookieBar"
+      ]
+    },
     "italycookiechoices": {
       "present": [
         "#cookieChoiceInfo.bannerStyle .contentStyle .italybtn"
@@ -7308,6 +7324,14 @@
       ],
       "domains": [
         "justgiving.com"
+      ]
+    },
+    "justgoodcookies": {
+      "present": [
+        "#bannerContent #yesCookies"
+      ],
+      "showing": [
+        "#bannerContent #yesCookies"
       ]
     },
     "justicaeleitoral": {
@@ -8325,31 +8349,6 @@
       ],
       "showing": [
         "#macaron_cookie_box .macaronbtn"
-      ]
-    },
-    "mackeeper": {
-      "present": [
-        ".js-gdpr-banner .js-gdpr-banner-top-hide"
-      ],
-      "showing": [
-        ".js-gdpr-banner .js-gdpr-banner-top-hide"
-      ]
-    },
-    "madeiramadeira": {
-      "present": [
-        "div.pos_fixed > button[aria-label=\"Concordar e fechar\"]"
-      ],
-      "showing": [
-        "div.pos_fixed > button[aria-label=\"Concordar e fechar\"]"
-      ]
-    },
-    "madguru_dk": {
-      "present": [
-        "#cookieBanner #cookieBannerNecessary"
-      ],
-      "showing": [],
-      "domains": [
-        "madguru.dk"
       ]
     },
     "onetrust": {

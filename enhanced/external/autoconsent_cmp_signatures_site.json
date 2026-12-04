@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-03",
+  "version": "2026-12-04",
   "type": "cmp_site",
-  "generated": "2026-12-03T03:04:51.730Z",
+  "generated": "2026-12-04T04:47:19.401Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "9f34d1b067f5d266",
+  "autoconsent_tree_hash": "8103ee3fa2cc7807",
   "cmp_count": 866,
   "signatures": {
     "123inkt": {
@@ -3381,6 +3381,17 @@
         ],
         "showing": [
           "#consenti-root #consenti-banner"
+        ]
+      }
+    },
+    "consentiam": {
+      "selector": "#consentiam",
+      "detectors": {
+        "present": [
+          "#consentiam"
+        ],
+        "showing": [
+          "#consentiam"
         ]
       }
     },
@@ -8128,6 +8139,17 @@
         "italiarail.com"
       ]
     },
+    "italiawebtoolkitcookiebar": {
+      "selector": ".CookieBar.js-CookieBar",
+      "detectors": {
+        "present": [
+          ".CookieBar.js-CookieBar .js-cookieBarAccept"
+        ],
+        "showing": [
+          ".CookieBar.js-CookieBar"
+        ]
+      }
+    },
     "italycookiechoices": {
       "selector": "#cookieChoiceInfo.bannerStyle",
       "detectors": {
@@ -8515,6 +8537,17 @@
       "domains": [
         "justgiving.com"
       ]
+    },
+    "justgoodcookies": {
+      "selector": "#bannerContent:has(#yesCookies)",
+      "detectors": {
+        "present": [
+          "#bannerContent #yesCookies"
+        ],
+        "showing": [
+          "#bannerContent #yesCookies"
+        ]
+      }
     },
     "justicaeleitoral": {
       "selector": "#modal-lgpd.pat-cookies",
@@ -9748,39 +9781,6 @@
           "#macaron_cookie_box .macaronbtn"
         ]
       }
-    },
-    "mackeeper": {
-      "selector": ".js-gdpr-banner-top-hide",
-      "detectors": {
-        "present": [
-          ".js-gdpr-banner .js-gdpr-banner-top-hide"
-        ],
-        "showing": [
-          ".js-gdpr-banner .js-gdpr-banner-top-hide"
-        ]
-      }
-    },
-    "madeiramadeira": {
-      "selector": "div.pos_fixed:has(> button[aria-label=\"Concordar e fechar\"])",
-      "detectors": {
-        "present": [
-          "div.pos_fixed > button[aria-label=\"Concordar e fechar\"]"
-        ],
-        "showing": [
-          "div.pos_fixed > button[aria-label=\"Concordar e fechar\"]"
-        ]
-      }
-    },
-    "madguru_dk": {
-      "selector": "#cookieBanner",
-      "detectors": {
-        "present": [
-          "#cookieBanner #cookieBannerNecessary"
-        ]
-      },
-      "domains": [
-        "madguru.dk"
-      ]
     },
     "tumblr": {
       "selector": "#cmp-app-container",
