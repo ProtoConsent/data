@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "type": "cmp_detectors",
-  "generated": "2026-12-04T04:47:19.414Z",
+  "generated": "2026-12-05T12:35:01.675Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "8103ee3fa2cc7807",
+  "autoconsent_tree_hash": "f70d9eb55ff58981",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -2486,12 +2486,20 @@
         ".cf_modal_container"
       ]
     },
-    "clymtcfframe": {
+    "clym": {
       "present": [
-        "#clym-app-layout #handle-reject"
+        "#clym-widget-discrete.clym-widget-notice"
       ],
       "showing": [
-        "#clym-app-layout #handle-reject"
+        "#clym-widget-discrete.clym-widget-notice .clym-widget-actions-buttons button[aria-label=\"Reject\"]"
+      ]
+    },
+    "clymtcfframe": {
+      "present": [
+        "#clym-app-layout :is(#handle-reject, #handle-reject-all)"
+      ],
+      "showing": [
+        "#clym-app-layout :is(#handle-reject, #handle-reject-all)"
       ]
     },
     "cmcookiemanager": {
@@ -8202,10 +8210,10 @@
     },
     "livejasmin": {
       "present": [
-        "#consent_modal .over-18__manage-cookies-link, #legalAgreementModal [data-test-id='manage-cookies']"
+        "#consent_modal .over-18__manage-cookies-link, #legalAgreementModal #manage-cookies-link"
       ],
       "showing": [
-        "#consent_modal .over-18__manage-cookies-link, #legalAgreementModal.open [data-test-id='manage-cookies']"
+        "#consent_modal .over-18__manage-cookies-link, #legalAgreementModal.open #manage-cookies-link"
       ]
     },
     "livelo": {
@@ -8341,14 +8349,6 @@
       ],
       "showing": [
         ".cookies-notice-container .cookies-notice-button"
-      ]
-    },
-    "macaron": {
-      "present": [
-        "#macaron_cookie_box"
-      ],
-      "showing": [
-        "#macaron_cookie_box .macaronbtn"
       ]
     },
     "onetrust": {

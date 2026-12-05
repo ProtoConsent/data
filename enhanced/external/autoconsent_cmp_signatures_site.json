@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "type": "cmp_site",
-  "generated": "2026-12-04T04:47:19.401Z",
+  "generated": "2026-12-05T12:35:01.660Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "8103ee3fa2cc7807",
-  "cmp_count": 866,
+  "autoconsent_tree_hash": "f70d9eb55ff58981",
+  "cmp_count": 865,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -9768,17 +9768,6 @@
         ],
         "showing": [
           ".cookies-notice-container .cookies-notice-button"
-        ]
-      }
-    },
-    "macaron": {
-      "selector": "#macaron_cookie_box",
-      "detectors": {
-        "present": [
-          "#macaron_cookie_box"
-        ],
-        "showing": [
-          "#macaron_cookie_box .macaronbtn"
         ]
       }
     },
