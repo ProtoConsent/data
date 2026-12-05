@@ -1,7 +1,7 @@
 {
   "name": "ProtoConsent Third Parties",
-  "version": "2026-12-04",
-  "generated": "2026-12-04T02:04:50.695Z",
+  "version": "2026-12-05",
+  "generated": "2026-12-05T09:14:04.618Z",
   "description": "Sharing or combining data with third parties, partners or group companies beyond the core service (curated - high-confidence sources)",
   "homepage": "https://github.com/ProtoConsent/data",
   "license": "GPL-3.0-or-later",
@@ -52,6 +52,7 @@
     "app-sj14.marketo.com",
     "app-sj15.marketo.com",
     "app-sj16.marketo.com",
+    "app-sj20.marketo.com",
     "app-sj25.marketo.com",
     "app-sjh.marketo.com",
     "app-sjn.marketo.com",
@@ -201,7 +202,7 @@
     "wonderpush.com",
     "zoominfo.com"
   ],
-  "domain_count": 194,
+  "domain_count": 195,
   "paths": [
     "||4399.com/plugins/tj/event?",
     "||adweek.com/wp-content/plugins/adw-parsley/",
