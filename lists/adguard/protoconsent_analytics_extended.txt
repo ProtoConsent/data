@@ -2,9 +2,9 @@
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (extended - all sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-05T09:14:04.618Z
+! Last modified: 2026-12-06T08:59:49.418Z
 ! Format: AdGuard
-! Entries: 165481
+! Entries: 165501
 !
 ||0.myikas.com^$third-party
 ||0.net.easyjet.com^$third-party
@@ -6491,7 +6491,6 @@
 ||analytics.adeweb.dev^$third-party
 ||analytics.adfc-nrw.de^$third-party
 ||analytics.adfera.de^$third-party
-||analytics.adfreetime.com^$third-party
 ||analytics.adi-na.fr^$third-party
 ||analytics.adi.so^$third-party
 ||analytics.adidas.com.cn^$third-party
@@ -6564,6 +6563,7 @@
 ||analytics.agence-nsw.fr^$third-party
 ||analytics.agence-waka.fr^$third-party
 ||analytics.agenceore.fr^$third-party
+||analytics.agencesw.com^$third-party
 ||analytics.agenedia.com^$third-party
 ||analytics.agent3w.com^$third-party
 ||analytics.agentfire.com^$third-party
@@ -17818,6 +17818,7 @@
 ||analytics.un-zero-un.net^$third-party
 ||analytics.unand.ac.id^$third-party
 ||analytics.unatec.es^$third-party
+||analytics.unbeaten.gg^$third-party
 ||analytics.unbekannt3.eu^$third-party
 ||analytics.unbound.ae^$third-party
 ||analytics.unboxingspecialist.com^$third-party
@@ -31086,6 +31087,7 @@
 ||counterbot.com^$third-party
 ||countercentral.com^$third-party
 ||countercity.net^$third-party
+||countercommon.com^$third-party
 ||countergeo.com^$third-party
 ||counterland.com^$third-party
 ||counterlevel.de^$third-party
@@ -33258,6 +33260,7 @@
 ||dardenrestaurants.tt.omtrdc.net^$third-party
 ||darkartsyoga.com^$third-party
 ||darkhorseanalytics.com^$third-party
+||darklinear.net^$third-party
 ||darktrace.com^$third-party
 ||darmowylicznik.pl^$third-party
 ||darngavel.com^$third-party
@@ -37473,6 +37476,7 @@
 ||datagather.xsolla.com^$third-party
 ||datagen.info^$third-party
 ||datagrail.io^$third-party
+||datagrapes.com^$third-party
 ||datahou.se^$third-party
 ||datahub.linkate.me^$third-party
 ||datahub.livingbooktimelines.com^$third-party
@@ -39374,6 +39378,7 @@
 ||dr6vcclmzwk74.cloudfront.net^$third-party
 ||dr9sjs2.com^$third-party
 ||draconiancurve.com^$third-party
+||dragcal.com^$third-party
 ||dragon.codemakes.art^$third-party
 ||dragon.sh2.com^$third-party
 ||dragon.strategyandsolidarity.com^$third-party
@@ -88378,6 +88383,7 @@
 ||orhvk.lenspure.com^$third-party
 ||orhzm.mythical.com^$third-party
 ||oribreeze-ss.zavydeals.com^$third-party
+||origami-web-visitors.com^$third-party
 ||origin-images.wikia.com^$third-party
 ||origin-smetrics.go365.com^$third-party
 ||origin-target.humana.com^$third-party
@@ -154513,6 +154519,7 @@
 ||umami.summetix.com^$third-party
 ||umami.suny.me^$third-party
 ||umami.sykb.cc^$third-party
+||umami.syncwithtech.com^$third-party
 ||umami.system.sprind.org^$third-party
 ||umami.sznm.dev^$third-party
 ||umami.takuma.de^$third-party
@@ -162115,10 +162122,12 @@
 ||d3qxef4rp70elm.cloudfront.net/m.js^
 ||da-kolkoz.com/da-top/track/^
 ||daiichi-kamotsu.co.jp/js/google_analytics.js^
+||dailybreeze.com/script.js^
 ||dailymail.co.uk/geo/^
 ||dailymail.co.uk/rta2/^
 ||dailymail.com/zephr/features^
 ||dailymotion.com/logger/^
+||dailynews.com/script.js^
 ||daioncdn.net/events?^
 ||dap-cn.c.hihonor.com/dap/jssdk.js^
 ||dap.digitalgov.gov/Universal-Federated-Analytics-Min.js^
@@ -162301,6 +162310,7 @@
 ||early-birds.fr/events/^
 ||early-birds.fr/tracker/^
 ||easeus.com/default/js/aff_buy_tracking.js^
+||eastbaytimes.com/script.js^
 ||eastmoney.com/usercollect/^
 ||eastmoney.com/web/prd/jump_tracker.js^
 ||easydmp.net/collect_^
@@ -163339,6 +163349,7 @@
 ||m1.lefile.cn/le_sdk/le-shop-track-sdk.js^
 ||m365.cloud.microsoft/events^
 ||m6web.fr/statsd/^
+||m869.presstelegram.com/script.js^
 ||ma-petite-recette.fr/visites^
 ||macromill.com/imp/^
 ||macys.com/tag_path/^
@@ -163443,6 +163454,7 @@
 ||mercari.com/gtm/^
 ||mercdn.net/assets/scripts/raphaelp^
 ||mercedes-benz.com/datadog-^
+||mercurynews.com/script.js^
 ||merklesearch.com/merkle_track.js^
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup^
 ||messagebird.com/assets/fp.min.js^
@@ -163845,6 +163857,7 @@
 ||partner.awscconsumerinfo.autotrader.com/accdab/beacon/^
 ||partsgeek.com/sspgt/^
 ||paruvendu.fr/*/stats/^
+||pasadenastarnews.com/script.js^
 ||patient.info/a31h/^
 ||patreon.com/api/tracking^
 ||pay4fans.com/api/analytics^
@@ -163971,6 +163984,7 @@
 ||ppx.com/tracking/^
 ||pravda.com.ua/counter/^
 ||prescouter.com/pd.js^
+||pressenterprise.com/script.js^
 ||pressjack.com/analyticsProvider/getAnalytics/^
 ||presspage.com/statistics/^
 ||pressplay.cc/marketing/event^
@@ -164154,6 +164168,7 @@
 ||redgifs.com/v2/metrics/^
 ||redirect.prod.experiment.routing.cloudfront.aws.a2z.com/x.png^
 ||redirectify.app/script_tags/tracking.js^
+||redlandsdailyfacts.com/script.js^
 ||redtram.com/px/^
 ||reebok.jp/resources/js/analysis/tracker.js^
 ||reelgood.com/v3.0/checkip^
@@ -164278,6 +164293,7 @@
 ||sams.com.mx/px/PX87wpO5aK/init.js^
 ||samsclub.com/px/PXsLC3j22K/init.js^
 ||samsung.com/us/web/internal/logger^
+||sandiegouniontribune.com/script.js^
 ||sankei-digital.co.jp/log?^
 ||sankei.co.jp/js/analytics/^
 ||sankei.co.jp/js/privacy/sando.js^
@@ -164288,6 +164304,7 @@
 ||savecart.pl/d/^
 ||sawpf.com/1.0.js^
 ||saymedia.com/latest/tetrapak.js^
+||sbsun.com/script.js^
 ||sc.g-cdn.net/tracker-i/main.js^
 ||sc.g-cdn.net/tracker/gsms.js^
 ||scanalert.com/meter/^
@@ -164380,6 +164397,7 @@
 ||sfgate.com/413gkwMT/init.js^
 ||sfgate.com/api/client-logs^
 ||sfstatic.net/build/js/basicMetricsTracking.^
+||sgvtribune.com/script.js^
 ||shallspark.com/athena/tracking/^
 ||share-online.biz/affiliate/^
 ||share.9cdn.net/share/short_cache/js/tracking/^
@@ -164396,6 +164414,7 @@
 ||shavetape.cash/stat/^
 ||shazam.com/services/metrics/^
 ||sheego.de/ar/^
+||sheets.works/api/track^
 ||shemale.com/api/metrics^
 ||shemsfm.net/ar/setStats/^
 ||shemsfm.net/fr/setStats/^
@@ -165274,6 +165293,7 @@
 ||wheregoes.com/api/event^
 ||whispersinthecorridors.in/public/js/analytics.js^
 ||whistleout.com.au/track^
+||whittierdailynews.com/script.js^
 ||whooshkaa.com/identify^
 ||whooshkaa.com/listen/track^
 ||whoson.com/poll.gif^
