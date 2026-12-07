@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-05",
+  "version": "2026-12-07",
   "type": "cmp_site",
-  "generated": "2026-12-05T12:35:01.660Z",
+  "generated": "2026-12-07T14:10:28.895Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "f70d9eb55ff58981",
+  "autoconsent_tree_hash": "304d96dbe77dc927",
   "cmp_count": 865,
   "signatures": {
     "123inkt": {
@@ -1038,17 +1038,6 @@
         ],
         "showing": [
           "hra-consent-layer-ui hra-cookie-buttons"
-        ]
-      }
-    },
-    "att": {
-      "selector": "#gpc-banner-container",
-      "detectors": {
-        "present": [
-          "#gpc-banner-container"
-        ],
-        "showing": [
-          "#gpc-banner-container"
         ]
       }
     },
@@ -3703,7 +3692,8 @@
       "selector": "#cc-main",
       "detectors": {
         "present": [
-          "#cc-main .cm-wrapper"
+          "#cc-main .cm-wrapper",
+          "#cc-main .cm .cm__btn[data-role=necessary], #cc-main .cm .cm__btn[data-role=show], #cc-main .cm [data-cc=show-preferencesModal]"
         ],
         "showing": [
           "#cc-main .cm-wrapper"
@@ -4713,13 +4703,10 @@
       }
     },
     "deliveroo": {
-      "selector": "div[role=\"dialog\"][class*=\"CustomCookieBanner\"]",
+      "selector": "#__next > div[role=\"dialog\"][class*=\"_banner\"]",
       "detectors": {
-        "present": [
-          "div[role=\"dialog\"][class*=\"CustomCookieBanner\"]"
-        ],
         "showing": [
-          "div[role=\"dialog\"][class*=\"CustomCookieBanner\"]"
+          "#__next > div[role=\"dialog\"][class*=\"_banner\"]"
         ]
       }
     },
@@ -7480,6 +7467,17 @@
         ]
       }
     },
+    "hubspotgpc": {
+      "selector": "#hs-banner-gpc",
+      "detectors": {
+        "present": [
+          "#hs-banner-gpc #hs-banner-gpc-close-button"
+        ],
+        "showing": [
+          "#hs-banner-gpc"
+        ]
+      }
+    },
     "hudoc": {
       "selector": "#CookieMessage",
       "detectors": {
@@ -9718,20 +9716,6 @@
         ]
       }
     },
-    "lucozade_com": {
-      "selector": "#cookiePopup, .cookie-overlay",
-      "detectors": {
-        "present": [
-          "#cookiePopup"
-        ],
-        "showing": [
-          "#cookiePopup"
-        ]
-      },
-      "domains": [
-        "lucozade.com"
-      ]
-    },
     "lucua_jp": {
       "selector": "#floating-popup-cookie-notice",
       "detectors": {
@@ -9768,6 +9752,17 @@
         ],
         "showing": [
           ".cookies-notice-container .cookies-notice-button"
+        ]
+      }
+    },
+    "macaron": {
+      "selector": "#macaron_cookie_box",
+      "detectors": {
+        "present": [
+          "#macaron_cookie_box"
+        ],
+        "showing": [
+          "#macaron_cookie_box .macaronbtn"
         ]
       }
     },

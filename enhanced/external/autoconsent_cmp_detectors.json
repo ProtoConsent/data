@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-05",
+  "version": "2026-12-07",
   "type": "cmp_detectors",
-  "generated": "2026-12-05T12:35:01.675Z",
+  "generated": "2026-12-07T14:10:28.911Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "f70d9eb55ff58981",
+  "autoconsent_tree_hash": "304d96dbe77dc927",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -892,14 +892,6 @@
       ],
       "showing": [
         "hra-consent-layer-ui hra-cookie-buttons"
-      ]
-    },
-    "att": {
-      "present": [
-        "#gpc-banner-container"
-      ],
-      "showing": [
-        "#gpc-banner-container"
       ]
     },
     "auctionet": {
@@ -3106,7 +3098,8 @@
     },
     "cookieconsent3": {
       "present": [
-        "#cc-main .cm-wrapper"
+        "#cc-main .cm-wrapper",
+        "#cc-main .cm .cm__btn[data-role=necessary], #cc-main .cm .cm__btn[data-role=show], #cc-main .cm [data-cc=show-preferencesModal]"
       ],
       "showing": [
         "#cc-main .cm-wrapper"
@@ -3955,11 +3948,9 @@
       ]
     },
     "deliveroo": {
-      "present": [
-        "div[role=\"dialog\"][class*=\"CustomCookieBanner\"]"
-      ],
+      "present": [],
       "showing": [
-        "div[role=\"dialog\"][class*=\"CustomCookieBanner\"]"
+        "#__next > div[role=\"dialog\"][class*=\"_banner\"]"
       ]
     },
     "depop": {
@@ -6425,6 +6416,14 @@
         "#hs-eu-cookie-confirmation"
       ]
     },
+    "hubspotgpc": {
+      "present": [
+        "#hs-banner-gpc #hs-banner-gpc-close-button"
+      ],
+      "showing": [
+        "#hs-banner-gpc"
+      ]
+    },
     "hudoc": {
       "present": [
         "#CookieMessage .closeCookieMessageButton"
@@ -8302,17 +8301,6 @@
         "#lta-cookies-banner"
       ]
     },
-    "lucozade_com": {
-      "present": [
-        "#cookiePopup"
-      ],
-      "showing": [
-        "#cookiePopup"
-      ],
-      "domains": [
-        "lucozade.com"
-      ]
-    },
     "lucua_jp": {
       "present": [
         "#floating-popup-cookie-notice"
@@ -8349,6 +8337,14 @@
       ],
       "showing": [
         ".cookies-notice-container .cookies-notice-button"
+      ]
+    },
+    "macaron": {
+      "present": [
+        "#macaron_cookie_box"
+      ],
+      "showing": [
+        "#macaron_cookie_box .macaronbtn"
       ]
     },
     "onetrust": {
