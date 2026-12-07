@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics Extended
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (extended - all sources)
-! Version: 2026-12-06
-! Last modified: 2026-12-06T08:59:49.418Z
-! Entries: 165501
+! Version: 2026-12-07
+! Last modified: 2026-12-07T09:57:17.416Z
+! Entries: 165509
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -4485,6 +4485,7 @@
 ||adx-dre.op.hicloud.com^$third-party
 ||adx-drru.op.dbankcloud.com^$third-party
 ||adx-drru.op.hicloud.com^$third-party
+||adx-open-service.youku.com^$third-party
 ||adx.com.ru^$third-party
 ||adx.red^$third-party
 ||adx.tv.mi.com^$third-party
@@ -6146,9 +6147,7 @@
 ||analytics-paterzell.fwty.de^$third-party
 ||analytics-pbl.vivino.com^$third-party
 ||analytics-phi-nba.yinzcam.com^$third-party
-||analytics-phi-nfl.yinzcam.com^$third-party
 ||analytics-pillarfour-1105396686.us-east-1.elb.amazonaws.com^$third-party
-||analytics-pit-nfl.yinzcam.com^$third-party
 ||analytics-por-nba.yinzcam.com^$third-party
 ||analytics-portal.inspiresleep.net^$third-party
 ||analytics-portals.com^$third-party
@@ -19483,6 +19482,7 @@
 ||api-crm.miele.com^$third-party
 ||api-data-collection.insta360.cn^$third-party
 ||api-diagmon.samsungdm.com^$third-party
+||api-diagnostics.revenuecat.com^$third-party
 ||api-engage-us.sitecorecloud.io^$third-party
 ||api-erica.pannon.hu^$third-party
 ||api-exp.dfs.uk^$third-party
@@ -23082,7 +23082,6 @@
 ||beacon.kmi-us.com^$third-party
 ||beacon.lycos.com^$third-party
 ||beacon.mitremedia.org^$third-party
-||beacon.my.salesforce.com^$third-party
 ||beacon.nc-net.or.jp^$third-party
 ||beacon.necotracks.jp^$third-party
 ||beacon.newrelic.com^$third-party
@@ -23208,6 +23207,7 @@
 ||begging.vintageaksesuar.com^$third-party
 ||begintrain.com^$third-party
 ||beginupfluence.com^$third-party
+||begoniaflora.com^$third-party
 ||behave.sn.at^$third-party
 ||behavior-tracking-event-gateway.imweb.me^$third-party
 ||behavior.com^$third-party
@@ -39728,6 +39728,7 @@
 ||dubcdn.com^$third-party
 ||dubodfpd.irtish-honey.kz^$third-party
 ||ducenit.com^$third-party
+||duckshelf.com^$third-party
 ||ducoa.inthecompanyofdogs.com^$third-party
 ||dudu.umzugradar.de^$third-party
 ||duedil.com^$third-party
@@ -40434,6 +40435,7 @@
 ||eastcapelots.com^$third-party
 ||easter-analytics.com^$third-party
 ||eastpalms.com^$third-party
+||eaststanders.com^$third-party
 ||eastus-0.in.applicationinsights.azure.com^$third-party
 ||eastus-1.in.applicationinsights.azure.com^$third-party
 ||eastus-2.in.applicationinsights.azure.com^$third-party
@@ -41129,6 +41131,7 @@
 ||eifjk.bookpinch.com^$third-party
 ||eiftfa.fashionette.de^$third-party
 ||eigenx.com^$third-party
+||eightcolor.com^$third-party
 ||eighty20.co.za^$third-party
 ||eihtu.happiestbaby.com^$third-party
 ||eikwax.marmot.com^$third-party
@@ -41247,6 +41250,7 @@
 ||elinks.dice.com^$third-party
 ||elisi.anunciojuridico.com.br^$third-party
 ||elissa.nelipresson.com^$third-party
+||elitealb.com^$third-party
 ||elitechnology.com^$third-party
 ||eliteclng.ericksonbuilt.com^$third-party
 ||eliteshoppe.one^$third-party
@@ -42960,6 +42964,7 @@
 ||events.anokha-indian.com^$third-party
 ||events.api.faire.com^$third-party
 ||events.api.secureserver.net^$third-party
+||events.apizones.com^$third-party
 ||events.asurion.com^$third-party
 ||events.ato.santander.co.uk^$third-party
 ||events.attentivemobile.com^$third-party
@@ -102594,6 +102599,7 @@
 ||s232.theintelligencer.com^$third-party
 ||s24-analytics.com^$third-party
 ||s2448.sc.origins.en25.com^$third-party
+||s2837020.t.eloqua.com^$third-party
 ||s2l.sendtonews.com^$third-party
 ||s2s.astrotowing.ca^$third-party
 ||s2s.astrotransport.ca^$third-party
@@ -112848,6 +112854,7 @@
 ||silkysoda.com^$third-party
 ||sillyscrew.com^$third-party
 ||silo.sygnifi.com^$third-party
+||silo60.p7cloud.net^$third-party
 ||silva-siho.com^$third-party
 ||silverbullet-external-ats.itunes.apple.com^$third-party
 ||silverfish.djordjevanjek.com^$third-party
@@ -154492,6 +154499,7 @@
 ||umami.realbus.fr^$third-party
 ||umami.realmart.com^$third-party
 ||umami.reh.vision^$third-party
+||umami.relusch.com^$third-party
 ||umami.rhoekath.fr^$third-party
 ||umami.rochacbruno.com^$third-party
 ||umami.s4ku.com^$third-party
@@ -157863,7 +157871,6 @@
 ||websdk.makro.es^$third-party
 ||websdk.metro.de^$third-party
 ||websdk.metro.fr^$third-party
-||websdk.moengage.com^$third-party
 ||websdk.questrade.com^$third-party
 ||websdkmetrics.blackrock.com^$third-party
 ||websecurity.norton.com^$third-party
@@ -164833,6 +164840,7 @@
 ||terrific.live/shopify-analytics-sdk.min.js^
 ||tes-game.ru/stat/^
 ||tetori-colorme.com/share/js/tracking.js^
+||tgalileo.com/collect^
 ||th.bing.com/th/*&riu=^
 ||thairath.co.th/event/^
 ||the-group.net/aether/^
