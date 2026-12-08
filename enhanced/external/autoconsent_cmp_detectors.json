@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-07",
+  "version": "2026-12-08",
   "type": "cmp_detectors",
-  "generated": "2026-12-07T14:10:28.911Z",
+  "generated": "2026-12-08T14:53:34.303Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "304d96dbe77dc927",
+  "autoconsent_tree_hash": "a5ceb14085e14170",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -3099,7 +3099,7 @@
     "cookieconsent3": {
       "present": [
         "#cc-main .cm-wrapper",
-        "#cc-main .cm .cm__btn[data-role=necessary], #cc-main .cm .cm__btn[data-role=show], #cc-main .cm [data-cc=show-preferencesModal]"
+        "#cc-main .cm .cm__btn, #cc-main .cm [data-cc]"
       ],
       "showing": [
         "#cc-main .cm-wrapper"
@@ -6237,6 +6237,14 @@
         "[aria-labelledby=cookieModalTitle] .cookie-bar-buttons"
       ]
     },
+    "heyzine": {
+      "present": [
+        ".cookies .btnAcceptCookies"
+      ],
+      "showing": [
+        ".cookies .btnAcceptCookies"
+      ]
+    },
     "hgprivacy": {
       "present": [
         "hg-privacy #Cookies_Decline"
@@ -7291,6 +7299,14 @@
         ".js-cp-box"
       ]
     },
+    "jquerygdprcookie": {
+      "present": [
+        ".gdprcookie .gdprcookie-buttons"
+      ],
+      "showing": [
+        ".gdprcookie .gdprcookie-buttons"
+      ]
+    },
     "jscookiepolicy": {
       "present": [
         ".cookie-policy .js-cookie-policy__button",
@@ -8329,22 +8345,6 @@
       ],
       "showing": [
         "app-cookie-modal .top-info-cookie"
-      ]
-    },
-    "maariv_co_il": {
-      "present": [
-        ".cookies-notice-container .cookies-notice-button"
-      ],
-      "showing": [
-        ".cookies-notice-container .cookies-notice-button"
-      ]
-    },
-    "macaron": {
-      "present": [
-        "#macaron_cookie_box"
-      ],
-      "showing": [
-        "#macaron_cookie_box .macaronbtn"
       ]
     },
     "onetrust": {

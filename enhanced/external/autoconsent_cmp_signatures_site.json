@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-07",
+  "version": "2026-12-08",
   "type": "cmp_site",
-  "generated": "2026-12-07T14:10:28.895Z",
+  "generated": "2026-12-08T14:53:34.291Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "304d96dbe77dc927",
+  "autoconsent_tree_hash": "a5ceb14085e14170",
   "cmp_count": 865,
   "signatures": {
     "123inkt": {
@@ -3693,7 +3693,7 @@
       "detectors": {
         "present": [
           "#cc-main .cm-wrapper",
-          "#cc-main .cm .cm__btn[data-role=necessary], #cc-main .cm .cm__btn[data-role=show], #cc-main .cm [data-cc=show-preferencesModal]"
+          "#cc-main .cm .cm__btn, #cc-main .cm [data-cc]"
         ],
         "showing": [
           "#cc-main .cm-wrapper"
@@ -7267,6 +7267,17 @@
         ]
       }
     },
+    "heyzine": {
+      "selector": ".cookies",
+      "detectors": {
+        "present": [
+          ".cookies .btnAcceptCookies"
+        ],
+        "showing": [
+          ".cookies .btnAcceptCookies"
+        ]
+      }
+    },
     "hgprivacy": {
       "selector": "hg-privacy",
       "detectors": {
@@ -8499,6 +8510,17 @@
         ],
         "showing": [
           ".js-cp-box"
+        ]
+      }
+    },
+    "jquerygdprcookie": {
+      "selector": ".gdprcookie",
+      "detectors": {
+        "present": [
+          ".gdprcookie .gdprcookie-buttons"
+        ],
+        "showing": [
+          ".gdprcookie .gdprcookie-buttons"
         ]
       }
     },
@@ -9743,28 +9765,6 @@
       "domains": [
         "ludzie.nauka.gov.pl"
       ]
-    },
-    "maariv_co_il": {
-      "selector": ".cookies-notice-container",
-      "detectors": {
-        "present": [
-          ".cookies-notice-container .cookies-notice-button"
-        ],
-        "showing": [
-          ".cookies-notice-container .cookies-notice-button"
-        ]
-      }
-    },
-    "macaron": {
-      "selector": "#macaron_cookie_box",
-      "detectors": {
-        "present": [
-          "#macaron_cookie_box"
-        ],
-        "showing": [
-          "#macaron_cookie_box .macaronbtn"
-        ]
-      }
     },
     "tumblr": {
       "selector": "#cmp-app-container",
