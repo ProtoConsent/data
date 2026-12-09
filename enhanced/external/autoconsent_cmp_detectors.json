@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-09",
   "type": "cmp_detectors",
-  "generated": "2026-12-08T14:53:34.303Z",
+  "generated": "2026-12-09T17:20:06.724Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "a5ceb14085e14170",
+  "autoconsent_tree_hash": "a01d49ac752bd22e",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -1745,14 +1745,6 @@
         ".keks-privacy-layer[open]"
       ]
     },
-    "bricklink": {
-      "present": [
-        ".blp-necessary-cookies-banner"
-      ],
-      "showing": [
-        ".blp-necessary-cookies-banner"
-      ]
-    },
     "bringatrailer": {
       "present": [
         "#banner-terms-dismiss"
@@ -2364,6 +2356,14 @@
         "#cksModal #cks"
       ]
     },
+    "clarip": {
+      "present": [
+        ".cc-window.cc-type-opt-in[aria-label=\"Clarip Cookie Consent Banner\"]"
+      ],
+      "showing": [
+        ".cc-window.cc-type-opt-in[aria-label=\"Clarip Cookie Consent Banner\"]:not(.cc-invisible)"
+      ]
+    },
     "clasohlson_com": {
       "present": [
         "#js-cookie-notification .js-reject-cookie"
@@ -2680,10 +2680,10 @@
     },
     "complianz_optin": {
       "present": [
-        ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]"
+        ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not([aria-label=\"Clarip Cookie Consent Banner\"])"
       ],
       "showing": [
-        ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not(.cc-invisible)"
+        ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not(.cc-invisible):not([aria-label=\"Clarip Cookie Consent Banner\"])"
       ]
     },
     "compricer": {
@@ -2862,14 +2862,6 @@
       ],
       "showing": [
         "csm-cookie-consent"
-      ]
-    },
-    "consentstudio": {
-      "present": [
-        ".consent-studio [cs-role=consent-banner]"
-      ],
-      "showing": [
-        ".consent-studio [cs-role=consent-banner]"
       ]
     },
     "consiliumeuropaeu": {
@@ -3878,17 +3870,6 @@
       ],
       "showing": [
         "[data-module=cookie-consent-banner] .cookie-consent-banner"
-      ]
-    },
-    "darkounity_com": {
-      "present": [
-        "gdpr-consent-popup"
-      ],
-      "showing": [
-        "gdpr-consent-popup"
-      ],
-      "domains": [
-        "darkounity.com"
       ]
     },
     "databaycookieselect": {
@@ -8345,6 +8326,22 @@
       ],
       "showing": [
         "app-cookie-modal .top-info-cookie"
+      ]
+    },
+    "maariv_co_il": {
+      "present": [
+        ".cookies-notice-container .cookies-notice-button"
+      ],
+      "showing": [
+        ".cookies-notice-container .cookies-notice-button"
+      ]
+    },
+    "macaron": {
+      "present": [
+        "#macaron_cookie_box"
+      ],
+      "showing": [
+        "#macaron_cookie_box .macaronbtn"
       ]
     },
     "onetrust": {

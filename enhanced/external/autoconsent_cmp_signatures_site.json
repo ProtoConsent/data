@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-09",
   "type": "cmp_site",
-  "generated": "2026-12-08T14:53:34.291Z",
+  "generated": "2026-12-09T17:20:06.713Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "a5ceb14085e14170",
-  "cmp_count": 865,
+  "autoconsent_tree_hash": "a01d49ac752bd22e",
+  "cmp_count": 866,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -2077,17 +2077,6 @@
         ]
       }
     },
-    "bricklink": {
-      "selector": ".blp-necessary-cookies-banner",
-      "detectors": {
-        "present": [
-          ".blp-necessary-cookies-banner"
-        ],
-        "showing": [
-          ".blp-necessary-cookies-banner"
-        ]
-      }
-    },
     "bristangroup": {
       "selector": ".cookie-banner:has(.cookie-banner--content-basic)",
       "detectors": {
@@ -2848,6 +2837,17 @@
         ]
       }
     },
+    "clarip": {
+      "selector": ".cc-window.cc-type-opt-in[aria-label=\"Clarip Cookie Consent Banner\"]",
+      "detectors": {
+        "present": [
+          ".cc-window.cc-type-opt-in[aria-label=\"Clarip Cookie Consent Banner\"]"
+        ],
+        "showing": [
+          ".cc-window.cc-type-opt-in[aria-label=\"Clarip Cookie Consent Banner\"]:not(.cc-invisible)"
+        ]
+      }
+    },
     "clasohlson_com": {
       "selector": ".cookie-bar-backdrop",
       "detectors": {
@@ -3197,10 +3197,10 @@
       "selector": ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]",
       "detectors": {
         "present": [
-          ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]"
+          ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not([aria-label=\"Clarip Cookie Consent Banner\"])"
         ],
         "showing": [
-          ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not(.cc-invisible)"
+          ".cc-type-opt-in[aria-describedby=\"cookieconsent:desc\"]:not(.cc-invisible):not([aria-label=\"Clarip Cookie Consent Banner\"])"
         ]
       }
     },
@@ -3429,15 +3429,7 @@
       }
     },
     "consentstudio": {
-      "selector": ".consent-studio .cookie-banner, .consent-studio .consent-banner",
-      "detectors": {
-        "present": [
-          ".consent-studio [cs-role=consent-banner]"
-        ],
-        "showing": [
-          ".consent-studio [cs-role=consent-banner]"
-        ]
-      }
+      "selector": ".consent-studio .cookie-banner, .consent-studio .consent-banner, #cs-banner-host .cs-banner"
     },
     "contaoeclipsecookiebar": {
       "selector": "div.cookiebar.open",
@@ -4632,20 +4624,6 @@
           "[data-module=cookie-consent-banner] .cookie-consent-banner"
         ]
       }
-    },
-    "darkounity_com": {
-      "selector": "gdpr-consent-popup",
-      "detectors": {
-        "present": [
-          "gdpr-consent-popup"
-        ],
-        "showing": [
-          "gdpr-consent-popup"
-        ]
-      },
-      "domains": [
-        "darkounity.com"
-      ]
     },
     "databaycookieselect": {
       "selector": ".dbayCookieSelect .cookieConsentMessage",
@@ -9765,6 +9743,28 @@
       "domains": [
         "ludzie.nauka.gov.pl"
       ]
+    },
+    "maariv_co_il": {
+      "selector": ".cookies-notice-container",
+      "detectors": {
+        "present": [
+          ".cookies-notice-container .cookies-notice-button"
+        ],
+        "showing": [
+          ".cookies-notice-container .cookies-notice-button"
+        ]
+      }
+    },
+    "macaron": {
+      "selector": "#macaron_cookie_box",
+      "detectors": {
+        "present": [
+          "#macaron_cookie_box"
+        ],
+        "showing": [
+          "#macaron_cookie_box .macaronbtn"
+        ]
+      }
     },
     "tumblr": {
       "selector": "#cmp-app-container",
