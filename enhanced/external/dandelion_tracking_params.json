@@ -1,10 +1,13 @@
 {
-  "version": "2026-12-07",
-  "generated": "2026-12-07T14:10:29.361Z",
+  "version": "2026-12-10",
+  "generated": "2026-12-10T18:53:40.097Z",
   "type": "tracking_params_sites",
   "domain_count": 1013,
-  "param_count": 2051,
+  "param_count": 2052,
   "sites": {
+    "homes.co.jp": [
+      "referral_content"
+    ],
     "flugladen.de": [
       "af",
       "ci",
@@ -706,9 +709,6 @@
     ],
     "carviewform.yahoo.co.jp": [
       "src"
-    ],
-    "mynoise.net": [
-      "l"
     ],
     "kaigonoshigoto.jp": [
       "scid"
