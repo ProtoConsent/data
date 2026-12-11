@@ -1,7 +1,7 @@
 {
   "name": "ProtoConsent Personalization",
-  "version": "2026-12-02",
-  "generated": "2026-12-02T22:50:28.994Z",
+  "version": "2026-12-11",
+  "generated": "2026-12-11T16:31:32.240Z",
   "description": "Content/UX personalization, recommendations, profiling and behavioural A/B testing (curated - high-confidence sources)",
   "homepage": "https://github.com/ProtoConsent/data",
   "license": "GPL-3.0-or-later",
@@ -10,7 +10,6 @@
     "acxiom.com",
     "ad.crwdcntrl.net",
     "api.rlcdn.com",
-    "api.sail-personalize.com",
     "api.trueaudience.io",
     "appcues.com",
     "apptegic.com",
@@ -35,7 +34,6 @@
     "cuebiq.com",
     "di.rlcdn.com",
     "dmp.brand-display.com",
-    "dmp.sbermarketing.ru",
     "dstillery.com",
     "dynamicyield.com",
     "emarsys.com",
@@ -86,7 +84,6 @@
     "sail-personalize.com",
     "sailthru.com",
     "scarabresearch.com",
-    "sdk-cdn.optimove.net",
     "segmentify.com",
     "semasio.com",
     "sirdata.com",
@@ -104,7 +101,7 @@
     "useinsider.com",
     "zeotap.com"
   ],
-  "domain_count": 97,
+  "domain_count": 94,
   "paths": [
     "||ak.sail-horizon.com/",
     "||bcp.crwdcntrl.net/",

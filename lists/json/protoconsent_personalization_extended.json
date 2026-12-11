@@ -1,7 +1,7 @@
 {
   "name": "ProtoConsent Personalization Extended",
-  "version": "2026-12-02",
-  "generated": "2026-12-02T22:50:28.994Z",
+  "version": "2026-12-11",
+  "generated": "2026-12-11T16:31:32.240Z",
   "description": "Content/UX personalization, recommendations, profiling and behavioural A/B testing (extended - all sources)",
   "homepage": "https://github.com/ProtoConsent/data",
   "license": "GPL-3.0-or-later",
@@ -161,7 +161,6 @@
     "api.permutive.com",
     "api.personali.com",
     "api.rlcdn.com",
-    "api.sail-personalize.com",
     "api.trueaudience.io",
     "api4.optimove.net",
     "appcues.com",
@@ -354,7 +353,6 @@
     "sailthru.com",
     "sb.monetate.net",
     "scarabresearch.com",
-    "sdk-cdn.optimove.net",
     "sdk.optimove.net",
     "sdkuaservice.optimove.net",
     "se.monetate.net",
@@ -420,7 +418,7 @@
     "xml.audiencedevelopers.com",
     "zeotap.com"
   ],
-  "domain_count": 413,
+  "domain_count": 411,
   "paths": [
     "||ak.sail-horizon.com/",
     "||bcp.crwdcntrl.net/",
