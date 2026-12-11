@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-09",
+  "version": "2026-12-11",
   "type": "cmp_detectors",
-  "generated": "2026-12-09T17:20:06.724Z",
+  "generated": "2026-12-11T20:04:15.333Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "a01d49ac752bd22e",
+  "autoconsent_tree_hash": "1f971ac053c99f20",
   "cmp_count": 994,
   "detectors": {
     "123inkt": {
@@ -1189,6 +1189,14 @@
         "#barraaceptacion"
       ]
     },
+    "barstoolsportsvppa": {
+      "present": [
+        ".banner button.btn.secondary"
+      ],
+      "showing": [
+        ".banner button.btn.secondary"
+      ]
+    },
     "bathnescookiebanner": {
       "present": [
         "[id$=\"bathnes-cookie-consent-banner\"] #cookie-banner"
@@ -1432,6 +1440,14 @@
       ],
       "showing": [
         "#bigidcmp-banner-widget"
+      ]
+    },
+    "bildirt": {
+      "present": [
+        "#bc-shadow-host"
+      ],
+      "showing": [
+        "#bc-shadow-host"
       ]
     },
     "bing_com": {
@@ -6996,6 +7012,17 @@
         "#cookieChoiceInfo.bannerStyle"
       ]
     },
+    "itau_com_br": {
+      "present": [
+        "itau-cookie-consent-banner"
+      ],
+      "showing": [
+        "itau-cookie-consent-banner"
+      ],
+      "domains": [
+        "itau.com.br"
+      ]
+    },
     "itemsatis_com": {
       "present": [
         "#cookieConsent [data-cc-save]"
@@ -8318,30 +8345,6 @@
       ],
       "domains": [
         "ludzie.nauka.gov.pl"
-      ]
-    },
-    "luxmed": {
-      "present": [
-        "app-cookie-modal .top-info-cookie"
-      ],
-      "showing": [
-        "app-cookie-modal .top-info-cookie"
-      ]
-    },
-    "maariv_co_il": {
-      "present": [
-        ".cookies-notice-container .cookies-notice-button"
-      ],
-      "showing": [
-        ".cookies-notice-container .cookies-notice-button"
-      ]
-    },
-    "macaron": {
-      "present": [
-        "#macaron_cookie_box"
-      ],
-      "showing": [
-        "#macaron_cookie_box .macaronbtn"
       ]
     },
     "onetrust": {

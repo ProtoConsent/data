@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-09",
+  "version": "2026-12-11",
   "type": "cmp_site",
-  "generated": "2026-12-09T17:20:06.713Z",
+  "generated": "2026-12-11T20:04:15.316Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "a01d49ac752bd22e",
+  "autoconsent_tree_hash": "1f971ac053c99f20",
   "cmp_count": 866,
   "signatures": {
     "123inkt": {
@@ -1700,6 +1700,17 @@
         ],
         "showing": [
           "#bigidcmp-banner-widget"
+        ]
+      }
+    },
+    "bildirt": {
+      "selector": "#bc-shadow-host",
+      "detectors": {
+        "present": [
+          "#bc-shadow-host"
+        ],
+        "showing": [
+          "#bc-shadow-host"
         ]
       }
     },
@@ -8148,6 +8159,20 @@
         ]
       }
     },
+    "itau_com_br": {
+      "selector": "itau-cookie-consent-banner",
+      "detectors": {
+        "present": [
+          "itau-cookie-consent-banner"
+        ],
+        "showing": [
+          "itau-cookie-consent-banner"
+        ]
+      },
+      "domains": [
+        "itau.com.br"
+      ]
+    },
     "itemsatis_com": {
       "selector": "#cookieConsent",
       "detectors": {
@@ -9743,28 +9768,6 @@
       "domains": [
         "ludzie.nauka.gov.pl"
       ]
-    },
-    "maariv_co_il": {
-      "selector": ".cookies-notice-container",
-      "detectors": {
-        "present": [
-          ".cookies-notice-container .cookies-notice-button"
-        ],
-        "showing": [
-          ".cookies-notice-container .cookies-notice-button"
-        ]
-      }
-    },
-    "macaron": {
-      "selector": "#macaron_cookie_box",
-      "detectors": {
-        "present": [
-          "#macaron_cookie_box"
-        ],
-        "showing": [
-          "#macaron_cookie_box .macaronbtn"
-        ]
-      }
     },
     "tumblr": {
       "selector": "#cmp-app-container",
