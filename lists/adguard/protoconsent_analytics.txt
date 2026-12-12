@@ -2,9 +2,9 @@
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-11T16:31:32.240Z
+! Last modified: 2026-12-12T15:41:53.665Z
 ! Format: AdGuard
-! Entries: 14763
+! Entries: 14762
 !
 ||0.myikas.com^$third-party
 ||0stats.com^$third-party
@@ -1948,6 +1948,7 @@
 ||analytics.churnzero.net^$third-party
 ||analytics.cibcrewards.com^$third-party
 ||analytics.cincopa.com^$third-party
+||analytics.cinecat.eu^$third-party
 ||analytics.cirroenergy.com^$third-party
 ||analytics.clientify.net^$third-party
 ||analytics.cloud.unity3d.com^$third-party
@@ -2029,7 +2030,6 @@
 ||analytics.fgr.design^$third-party
 ||analytics.files.fm^$third-party
 ||analytics.firespring.com^$third-party
-||analytics.firstbankcardcenter.com^$third-party
 ||analytics.flexclip.com^$third-party
 ||analytics.fneno.com^$third-party
 ||analytics.fontwerk.com^$third-party
@@ -2574,7 +2574,6 @@
 ||aspa8.ozmall.co.jp^$third-party
 ||assets.9gtb.com^$third-party
 ||assets.taghtia.com^$third-party
-||association.locktonaffinity.net^$third-party
 ||ast.techbook.de^$third-party
 ||astat.nikkei.co.jp^$third-party
 ||astat.nikkei.com^$third-party
@@ -4607,7 +4606,6 @@
 ||fptls.com^$third-party
 ||fptls3.com^$third-party
 ||fr-log.vietnamplus.vn^$third-party
-||franchising.pizzapizza.ca^$third-party
 ||freakywacko.com^$third-party
 ||free-counters.co.uk^$third-party
 ||free-counters.net^$third-party
@@ -5467,7 +5465,6 @@
 ||lighteatery.com^$third-party
 ||lightning.cnn.com^$third-party
 ||lightstep.medium.systems^$third-party
-||lightwars.com^$third-party
 ||lilydreamer.com^$third-party
 ||lilystyle.ai^$third-party
 ||limone.iltrovatore.it^$third-party
@@ -5802,13 +5799,13 @@
 ||mandrill.yellowfruit.co^$third-party
 ||mangamad.com^$third-party
 ||mantis-intelligence.com^$third-party
+||manus-analytics.com^$third-party
 ||maploco.com^$third-party
 ||marker.konograma.com^$third-party
 ||market-keyade.macif.fr^$third-party
 ||marketing.acumenehr.com^$third-party
 ||marketing.alibaba.com^$third-party
 ||marketing.biz.mynavi.jp^$third-party
-||marketing.computerguidance.com^$third-party
 ||marketing.digitalwarehouse.com^$third-party
 ||marketing.dropbox.com^$third-party
 ||marketing.iloveny.com^$third-party
@@ -5883,7 +5880,6 @@
 ||matomo.qpon^$third-party
 ||matomo.qtz.berlin^$third-party
 ||matomo.quan.hoabinh.vn^$third-party
-||matomo.ramsalt.com^$third-party
 ||matomo.shac.vn^$third-party
 ||matomo.similarweb.io^$third-party
 ||matomo.spektrum-server.de^$third-party
@@ -6112,6 +6108,7 @@
 ||metrics.radissonhotels.com^$third-party
 ||metrics.rapidedge.io^$third-party
 ||metrics.rewe.de^$third-party
+||metrics.robeco.com^$third-party
 ||metrics.roblox.com^$third-party
 ||metrics.royalmail.com^$third-party
 ||metrics.samsclub.com^$third-party
@@ -6397,7 +6394,6 @@
 ||news-app-events.apple.com^$third-party
 ||news-events.apple.com^$third-party
 ||news-sports-events.apple.com^$third-party
-||news.lvb.com^$third-party
 ||news.masslawyersweekly.com^$third-party
 ||news.njbiz.com^$third-party
 ||news.valawyersweekly.com^$third-party
@@ -6821,6 +6817,7 @@
 ||pixel.biano.ro^$third-party
 ||pixel.blivenyc.com^$third-party
 ||pixel.blog.hu^$third-party
+||pixel.blokid.com^$third-party
 ||pixel.byspotify.com^$third-party
 ||pixel.clutter.com^$third-party
 ||pixel.coccoc.com^$third-party
@@ -7004,6 +7001,7 @@
 ||prisma-tr.prismamedia.com^$third-party
 ||privacy-analytics-proxy.cookiebot.com^$third-party
 ||privacy.outdoorsg.com^$third-party
+||privacyconsentmgmt.storable.com^$third-party
 ||private.roche.com^$third-party
 ||privatestats.whatsapp.net^$third-party
 ||privymktg.com^$third-party
@@ -7570,7 +7568,6 @@
 ||secure-sg.imrworldwide.com^$third-party
 ||secure-stats.pingdom.com^$third-party
 ||secure-uk.imrworldwide.com^$third-party
-||secure.ifbyphone.com^$third-party
 ||secure.merchantadvantage.com^$third-party
 ||secure.perk0mean.com^$third-party
 ||secure.statcounter.com^$third-party
@@ -8660,6 +8657,7 @@
 ||sstats.truistleadershipinstitute.com^$third-party
 ||sstats.truistsecurities.com^$third-party
 ||sstats.uascrubs.com^$third-party
+||sstats.vattenfall.se^$third-party
 ||st-a8.tscubic.com^$third-party
 ||st.cdnco.us^$third-party
 ||st.hbrd.io^$third-party
@@ -8965,12 +8963,12 @@
 ||stats.techinate.com^$third-party
 ||stats.tehila.gov.il^$third-party
 ||stats.temptcdn.com^$third-party
-||stats.traffective.cloud^$third-party
 ||stats.united-domains.de^$third-party
 ||stats.unsere-zeit.de^$third-party
 ||stats.us-light-edge.com^$third-party
 ||stats.uscreen.io^$third-party
 ||stats.varrando.com^$third-party
+||stats.vattenfall.se^$third-party
 ||stats.video.globo.com^$third-party
 ||stats.videodelivery.net^$third-party
 ||stats.videoseyred.in^$third-party
@@ -9018,6 +9016,7 @@
 ||stattrax.com^$third-party
 ||statwup.huya.com^$third-party
 ||statystyki.panelek.com^$third-party
+||stbg.standardbank.co.za^$third-party
 ||stbg.standardbank.com^$third-party
 ||stetic.com^$third-party
 ||sticketsmetrics.masters.com^$third-party
