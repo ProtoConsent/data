@@ -2,9 +2,9 @@
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-13T14:32:11.789Z
+! Last modified: 2026-12-14T15:49:45.497Z
 ! Format: AdGuard
-! Entries: 14763
+! Entries: 14783
 !
 ||0.myikas.com^$third-party
 ||0stats.com^$third-party
@@ -1557,6 +1557,7 @@
 ||adebis.toushi-up.com^$third-party
 ||adebis.tspot.co.jp^$third-party
 ||adebis.zenyaku-hbshop.com^$third-party
+||adeptmind.ai^$third-party
 ||adeventtrackermonitoring.spotify.com^$third-party
 ||adfenix.com^$third-party
 ||adfree-stat.p3g.hu^$third-party
@@ -1870,6 +1871,7 @@
 ||analytics.3c5.com^$third-party
 ||analytics.4444.com^$third-party
 ||analytics.a-f.io^$third-party
+||analytics.ableton.com^$third-party
 ||analytics.academy.com^$third-party
 ||analytics.admon.com.vn^$third-party
 ||analytics.adobe.io^$third-party
@@ -2077,6 +2079,7 @@
 ||analytics.hostiran.net^$third-party
 ||analytics.hub-js.com^$third-party
 ||analytics.idfnet.net^$third-party
+||analytics.ietf.org^$third-party
 ||analytics.ifanrusercontent.com^$third-party
 ||analytics.ifood.tv^$third-party
 ||analytics.ihg.com^$third-party
@@ -3175,6 +3178,7 @@
 ||clarity.ms^$third-party
 ||clarium.global.ssl.fastly.net^$third-party
 ||clarivoy.com^$third-party
+||claycandle.com^$third-party
 ||claydar.com^$third-party
 ||clb.yahoo.co.jp^$third-party
 ||clck.dzen.ru^$third-party
@@ -4037,6 +4041,7 @@
 ||do-not-tracker.org^$third-party
 ||doceree.com^$third-party
 ||docomo-analytics.com^$third-party
+||doeeyeddear.com^$third-party
 ||dog.christinamoore.us^$third-party
 ||dog.rejuvenateyouohio.com^$third-party
 ||dog.streameon.com^$third-party
@@ -4150,6 +4155,7 @@
 ||earthyfarm.com^$third-party
 ||earwig.architecturesofhiding.com^$third-party
 ||earwig.oofi.es^$third-party
+||eastcapelots.com^$third-party
 ||easter-analytics.com^$third-party
 ||easy-hit-counter.com^$third-party
 ||easy-hit-counters.com^$third-party
@@ -5751,6 +5757,9 @@
 ||louse.seanconnolly.dev^$third-party
 ||louse.shredit.app^$third-party
 ||louse.sigle.io^$third-party
+||lovesbooks.com^$third-party
+||lowlatencydata.com^$third-party
+||lowvolumes.com^$third-party
 ||lp.kumamoto4510.com^$third-party
 ||lp4.io^$third-party
 ||lporirxe.com^$third-party
@@ -5892,6 +5901,8 @@
 ||matomo.unicaf.org^$third-party
 ||matomo.vepg.vn^$third-party
 ||matomo.weser-ems-hallen.de^$third-party
+||matomo.y8.com^$third-party
+||matomo.yppcdn.com^$third-party
 ||matomonuedigi.mediendesign.de^$third-party
 ||matomotj.cc^$third-party
 ||maxclientstatapi.com^$third-party
@@ -6173,6 +6184,7 @@
 ||microcounter.de^$third-party
 ||midas-i.com^$third-party
 ||migstat.com^$third-party
+||milkymouse.com^$third-party
 ||millhouses.com^$third-party
 ||mindtake.com^$third-party
 ||minerva.devices.a2z.com^$third-party
@@ -6551,7 +6563,6 @@
 ||onioncomic.com^$third-party
 ||onlinemediahelper.com^$third-party
 ||onlinesucces.nl^$third-party
-||onlinewebstat.com^$third-party
 ||onlinewebstats.com^$third-party
 ||onlystreets.com^$third-party
 ||onsitestats.bluecore.com^$third-party
@@ -6780,6 +6791,7 @@
 ||pirsch.io^$third-party
 ||piwik.agglo-larochelle.fr^$third-party
 ||piwik.astiga.com^$third-party
+||piwik.auswaertiges-amt.de^$third-party
 ||piwik.bistum-essen.de^$third-party
 ||piwik.bluegras.de^$third-party
 ||piwik.f7.de^$third-party
@@ -7195,8 +7207,10 @@
 ||rdrctgoweb.com^$third-party
 ||reachforce.com^$third-party
 ||reachgeneric.co.uk^$third-party
+||reachhumans.com^$third-party
 ||reachmax.cn^$third-party
 ||reactful.com^$third-party
+||reactwizard.com^$third-party
 ||readingguilt.com^$third-party
 ||readnotify.com^$third-party
 ||readymoon.com^$third-party
@@ -7663,6 +7677,7 @@
 ||sgtm.mon-maire.fr^$third-party
 ||sgtm.mycall.no^$third-party
 ||sgtm.myprotein.jp^$third-party
+||sgtm.nature.com^$third-party
 ||sgtm.nisulaforest.com^$third-party
 ||sgtm.nordicbranch.com^$third-party
 ||sgtm.onecall.no^$third-party
@@ -8732,6 +8747,7 @@
 ||stat.pravdafrance.com^$third-party
 ||stat.pubhtml5.com^$third-party
 ||stat.rare.ru^$third-party
+||stat.re^$third-party
 ||stat.ringier.sk^$third-party
 ||stat.rum.cdnvideo.ru^$third-party
 ||stat.s.ee^$third-party
@@ -8878,6 +8894,7 @@
 ||stats.harpercollins.com^$third-party
 ||stats.helsingborg.se^$third-party
 ||stats.hitwebcloud.de^$third-party
+||stats.hot.com^$third-party
 ||stats.how.wtf^$third-party
 ||stats.hstatic.net^$third-party
 ||stats.ibtimes.co.in^$third-party
@@ -9265,6 +9282,7 @@
 ||tagging.conde.digital^$third-party
 ||tagging.shiftdigitalapps.io^$third-party
 ||tagging.veda.ch^$third-party
+||tagging.wetransfer.com^$third-party
 ||taggrs.io^$third-party
 ||taggstar.com^$third-party
 ||taghike.com^$third-party
@@ -10252,6 +10270,8 @@
 ||upapi.net^$third-party
 ||upsales.com^$third-party
 ||upscore.com^$third-party
+||upsidebeauty.com^$third-party
+||upsidehair.com^$third-party
 ||upstackified.com^$third-party
 ||upstats.yadro.ru^$third-party
 ||upstory.it^$third-party
