@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-15",
+  "version": "2026-12-16",
   "type": "cmp_site",
-  "generated": "2026-12-15T23:46:50.687Z",
+  "generated": "2026-12-16T14:50:35.616Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "5b3c1d55fc78de22",
+  "autoconsent_tree_hash": "a7e5484de39c2b62",
   "cmp_count": 864,
   "signatures": {
     "123inkt": {
@@ -2698,6 +2698,17 @@
         ],
         "showing": [
           ".cfGdprCookieConsentPopup #cfGdprCookieConsentPopupSettings"
+        ]
+      }
+    },
+    "cgbarracookies": {
+      "selector": "#cg-barra-cookies",
+      "detectors": {
+        "present": [
+          "#cg-barra-cookies .cg-cookies-ok"
+        ],
+        "showing": [
+          "#cg-barra-cookies .cg-cookies-ok"
         ]
       }
     },
@@ -5600,6 +5611,18 @@
         ]
       }
     },
+    "ecncookienotice": {
+      "selector": ".js-cookie-notice",
+      "detectors": {
+        "present": [
+          ".js-cookie-notice .js-cookie-input",
+          ".js-cookie-notice .js-cookie-notice-button"
+        ],
+        "showing": [
+          ".js-cookie-notice.is-visible .js-cookie-notice-button"
+        ]
+      }
+    },
     "econdapp2": {
       "selector": "#econda-pp2-banner, #econda-pp2-banner-modal",
       "detectors": {
@@ -6230,6 +6253,17 @@
         ],
         "showing": [
           "#cookieBanner.extra-cookie-banner"
+        ]
+      }
+    },
+    "eyecframework": {
+      "selector": "#eyec-cookie-banner",
+      "detectors": {
+        "present": [
+          "#eyec-cookie-banner"
+        ],
+        "showing": [
+          "#eyec-cookie-banner"
         ]
       }
     },
@@ -7878,6 +7912,17 @@
         ],
         "showing": [
           "#ck_dv"
+        ]
+      }
+    },
+    "hiprestacookiebanner": {
+      "selector": ".hi-cookie-banner",
+      "detectors": {
+        "present": [
+          ".hi-cookie-banner .hi-cookie-btn-accept-necessary"
+        ],
+        "showing": [
+          ".hi-cookie-banner"
         ]
       }
     },
@@ -9680,50 +9725,6 @@
         ],
         "showing": [
           ".print-hidden > div.fixed.shadow-elevated:has(svg.lucide-cookie)"
-        ]
-      }
-    },
-    "kulturitccm": {
-      "selector": "#kit-ccm",
-      "detectors": {
-        "present": [
-          "#kit-ccm"
-        ],
-        "showing": [
-          "#kit-ccm"
-        ]
-      }
-    },
-    "kunstmaancookiebar": {
-      "selector": "#kmcc-cookie-bar",
-      "detectors": {
-        "present": [
-          "#kmcc-cookie-bar"
-        ],
-        "showing": [
-          "#kmcc-cookie-bar.kmcc-cookie-bar--visible"
-        ]
-      }
-    },
-    "kupujemprodajem": {
-      "selector": "#__next [role=\"dialog\"][aria-label=\"Podešavanja kolačića\"]",
-      "detectors": {
-        "present": [
-          "#__next [role=\"dialog\"][aria-label=\"Podešavanja kolačića\"] button[aria-label=\"Samo neophodni\"]"
-        ],
-        "showing": [
-          "#__next [role=\"dialog\"][aria-label=\"Podešavanja kolačića\"]"
-        ]
-      }
-    },
-    "kwikfit": {
-      "selector": ".cookie-settings-message, .cookie-settings-background",
-      "detectors": {
-        "present": [
-          ".cookie-settings-message #frmCookiesBanner"
-        ],
-        "showing": [
-          ".cookie-settings-message .cookie-settings-message-close-link"
         ]
       }
     },

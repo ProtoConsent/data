@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-15",
+  "version": "2026-12-16",
   "type": "cmp_detectors",
-  "generated": "2026-12-15T23:46:50.701Z",
+  "generated": "2026-12-16T14:50:35.625Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "5b3c1d55fc78de22",
+  "autoconsent_tree_hash": "a7e5484de39c2b62",
   "cmp_count": 995,
   "detectors": {
     "123inkt": {
@@ -2257,6 +2257,14 @@
       ],
       "showing": [
         ".cfGdprCookieConsentPopup #cfGdprCookieConsentPopupSettings"
+      ]
+    },
+    "cgbarracookies": {
+      "present": [
+        "#cg-barra-cookies .cg-cookies-ok"
+      ],
+      "showing": [
+        "#cg-barra-cookies .cg-cookies-ok"
       ]
     },
     "cgovcookiebanner": {
@@ -4739,6 +4747,15 @@
         "#eccm-shadow-host"
       ]
     },
+    "ecncookienotice": {
+      "present": [
+        ".js-cookie-notice .js-cookie-input",
+        ".js-cookie-notice .js-cookie-notice-button"
+      ],
+      "showing": [
+        ".js-cookie-notice.is-visible .js-cookie-notice-button"
+      ]
+    },
     "econdapp2": {
       "present": [
         "#econda-pp2-banner, #econda-pp2-banner-modal"
@@ -5303,6 +5320,14 @@
       ],
       "showing": [
         "#cookieBanner.extra-cookie-banner"
+      ]
+    },
+    "eyecframework": {
+      "present": [
+        "#eyec-cookie-banner"
+      ],
+      "showing": [
+        "#eyec-cookie-banner"
       ]
     },
     "ezoic": {
@@ -6755,6 +6780,14 @@
       ],
       "showing": [
         "#ck_dv"
+      ]
+    },
+    "hiprestacookiebanner": {
+      "present": [
+        ".hi-cookie-banner .hi-cookie-btn-accept-necessary"
+      ],
+      "showing": [
+        ".hi-cookie-banner"
       ]
     },
     "hipsy": {
@@ -8306,38 +8339,6 @@
       ],
       "showing": [
         ".print-hidden > div.fixed.shadow-elevated:has(svg.lucide-cookie)"
-      ]
-    },
-    "kulturitccm": {
-      "present": [
-        "#kit-ccm"
-      ],
-      "showing": [
-        "#kit-ccm"
-      ]
-    },
-    "kunstmaancookiebar": {
-      "present": [
-        "#kmcc-cookie-bar"
-      ],
-      "showing": [
-        "#kmcc-cookie-bar.kmcc-cookie-bar--visible"
-      ]
-    },
-    "kupujemprodajem": {
-      "present": [
-        "#__next [role=\"dialog\"][aria-label=\"Podešavanja kolačića\"] button[aria-label=\"Samo neophodni\"]"
-      ],
-      "showing": [
-        "#__next [role=\"dialog\"][aria-label=\"Podešavanja kolačića\"]"
-      ]
-    },
-    "kwikfit": {
-      "present": [
-        ".cookie-settings-message #frmCookiesBanner"
-      ],
-      "showing": [
-        ".cookie-settings-message .cookie-settings-message-close-link"
       ]
     },
     "onetrust": {
