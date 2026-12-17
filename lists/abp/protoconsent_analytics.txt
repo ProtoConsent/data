@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
-! Version: 2026-12-16
-! Last modified: 2026-12-16T12:32:59.735Z
-! Entries: 14911
+! Version: 2026-12-17
+! Last modified: 2026-12-17T07:24:58.364Z
+! Entries: 14909
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -1348,7 +1348,6 @@
 ||a8redirect.cart.ec-sites.jp^$third-party
 ||a8shop.nihon-trim.co.jp^$third-party
 ||a8sup.chapup.jp^$third-party
-||a8tag.emprorm.com^$third-party
 ||a8tag.suplinx.com^$third-party
 ||a8tatoo.ike-sunshine.co.jp^$third-party
 ||a8tra.altana-design.com^$third-party
@@ -1692,6 +1691,7 @@
 ||agentanalytics.com^$third-party
 ||aghtag.tech^$third-party
 ||agi-static.indiatimes.com^$third-party
+||agilesrv.com^$third-party
 ||agillic.eu^$third-party
 ||agilone.com^$third-party
 ||agma-analytics.de^$third-party
@@ -3044,6 +3044,7 @@
 ||bws.airwallex.com^$third-party
 ||bwstatistics.sapoapps.vn^$third-party
 ||bxtag.com^$third-party
+||bydata.com^$third-party
 ||byoviral.com^$third-party
 ||bytebrew.io^$third-party
 ||bzclk.baidu.com^$third-party
@@ -5455,6 +5456,7 @@
 ||la2.vnecdn.net^$third-party
 ||labelsensor.com^$third-party
 ||ladybug.ficabo.com^$third-party
+||laivue.xyz^$third-party
 ||lakeofficepros.com^$third-party
 ||lamprey.discoform.com^$third-party
 ||lamprey.seagyndavis.com^$third-party
@@ -5722,7 +5724,6 @@
 ||log.tossinvest.com^$third-party
 ||log.tosspayments.com^$third-party
 ||log.tpns.gz2.tencent.com^$third-party
-||log.ttbc-hcm.gov.vn^$third-party
 ||log.tv.zing.vn^$third-party
 ||log.tv360.vn^$third-party
 ||log.vava.com^$third-party
@@ -6767,7 +6768,6 @@
 ||pbcs.nypost.com^$third-party
 ||pbcs.realtor.com^$third-party
 ||pbgrd.com^$third-party
-||pbjs-stream.bydata.com^$third-party
 ||pcapp-data-collect.youku.com^$third-party
 ||pclog.3u.com^$third-party
 ||pco-sm-log.tantanapp.com^$third-party
@@ -8665,7 +8665,6 @@
 ||spinnaker-js.com^$third-party
 ||spiny.ai^$third-party
 ||spirebaboon.com^$third-party
-||splicebook.com^$third-party
 ||splitbee.io^$third-party
 ||splkmobile.com^$third-party
 ||spoonballoon.com^$third-party
@@ -9569,7 +9568,6 @@
 ||telemetry.art19.com^$third-party
 ||telemetry.battle.net^$third-party
 ||telemetry.business.githubcopilot.com^$third-party
-||telemetry.bydata.com^$third-party
 ||telemetry.canva.com^$third-party
 ||telemetry.chrobinson.com^$third-party
 ||telemetry.commonspirit.org^$third-party
