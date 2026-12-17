@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-16",
+  "version": "2026-12-17",
   "type": "cmp_site",
-  "generated": "2026-12-16T14:50:35.616Z",
+  "generated": "2026-12-17T10:30:22.433Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "a7e5484de39c2b62",
-  "cmp_count": 864,
+  "autoconsent_tree_hash": "709d142d3db2333a",
+  "cmp_count": 862,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -136,6 +136,17 @@
         ],
         "showing": [
           "#gdpr-banner-component"
+        ]
+      }
+    },
+    "abicart": {
+      "selector": "tws-accept-cookies, .tws-accept-cookies--modal",
+      "detectors": {
+        "present": [
+          "tws-accept-cookies #consentAllButton"
+        ],
+        "showing": [
+          "tws-accept-cookies #consentAllButton"
         ]
       }
     },
@@ -857,6 +868,17 @@
         ]
       }
     },
+    "argusconsent": {
+      "selector": "div[data-argus-consent]",
+      "detectors": {
+        "present": [
+          "div[data-argus-consent]"
+        ],
+        "showing": [
+          "div[data-argus-consent]"
+        ]
+      }
+    },
     "armatec": {
       "selector": "#cookie-container #cookie-banner",
       "detectors": {
@@ -881,6 +903,17 @@
       "domains": [
         "artfund.org"
       ]
+    },
+    "artglassvista": {
+      "selector": ".cookie_warning",
+      "detectors": {
+        "present": [
+          ".cookie_warning .cookie_adapt"
+        ],
+        "showing": [
+          ".cookie_warning .cookie_adapt"
+        ]
+      }
     },
     "arto": {
       "selector": ".Dialog:has(.ConsentManager)",
@@ -1578,6 +1611,17 @@
         ],
         "showing": [
           "#overlay-policy #policy_pop_close"
+        ]
+      }
+    },
+    "beautyamoracomau": {
+      "selector": ".cookie-policy-notification",
+      "detectors": {
+        "present": [
+          ".cookie-policy-notification #cookienotify-close-btn"
+        ],
+        "showing": [
+          ".cookie-policy-notification"
         ]
       }
     },
@@ -2920,6 +2964,17 @@
         ]
       }
     },
+    "cinemafrontiernet": {
+      "selector": ".ck-banner",
+      "detectors": {
+        "present": [
+          ".ck-banner .ck-btn"
+        ],
+        "showing": [
+          ".ck-banner"
+        ]
+      }
+    },
     "cinemaplus": {
       "selector": "section[role=\"alert\"]:has(button[aria-label=\"close cookie message\"])",
       "detectors": {
@@ -3340,6 +3395,17 @@
         ],
         "showing": [
           "#cookie-banner"
+        ]
+      }
+    },
+    "compassmatematyka": {
+      "selector": ".cc-wrap",
+      "detectors": {
+        "present": [
+          ".cc-wrap .cc-box .cc-gear"
+        ],
+        "showing": [
+          ".cc-wrap .cc-box"
         ]
       }
     },
@@ -3835,6 +3901,19 @@
         ]
       }
     },
+    "cookiebareuv1": {
+      "selector": "#cookie-bar:has(> #cookie-bar-button-no)",
+      "detectors": {
+        "present": [
+          "#cookie-bar > #cookie-bar-button-no",
+          "#cookie-bar-prompt #cookie-bar-browsers",
+          "#cookiebar-save-customized"
+        ],
+        "showing": [
+          "#cookie-bar"
+        ]
+      }
+    },
     "cookiebarframe": {
       "selector": "#cookie-bar",
       "detectors": {
@@ -4244,6 +4323,17 @@
         ]
       }
     },
+    "cookienoticeagreeclosejp": {
+      "selector": "#cookieNotice:has(#cookieNoticeClose[aria-label=\"同意して閉じる\"])",
+      "detectors": {
+        "present": [
+          "#cookieNotice #cookieNoticeClose[aria-label=\"同意して閉じる\"]"
+        ],
+        "showing": [
+          "#cookieNotice"
+        ]
+      }
+    },
     "cookienoticecheckboxes": {
       "selector": "#cookie-notice:has(#cookie-notice-accept.cookie-notice__accept--custom)",
       "detectors": {
@@ -4453,6 +4543,28 @@
         ]
       }
     },
+    "cookieseubanner": {
+      "selector": "#cookies-eu-banner",
+      "detectors": {
+        "present": [
+          "#cookies-eu-banner #cookies-eu-accept"
+        ],
+        "showing": [
+          "#cookies-eu-banner"
+        ]
+      }
+    },
+    "cookiesformnotice": {
+      "selector": "#cookiesForm",
+      "detectors": {
+        "present": [
+          "form#cookiesForm input[type=checkbox][name=groups]"
+        ],
+        "showing": [
+          "form#cookiesForm"
+        ]
+      }
+    },
     "cookiesinfo": {
       "selector": ".cookies-info:has(.js-cookies-info-reject, .js-cookie-reject-all)",
       "detectors": {
@@ -4497,6 +4609,17 @@
         ]
       }
     },
+    "cookiesmsgclose": {
+      "selector": ".cookies-msg",
+      "detectors": {
+        "present": [
+          ".cookies-msg a[cookies-close] > span"
+        ],
+        "showing": [
+          ".cookies-msg"
+        ]
+      }
+    },
     "cookiesnotificationprogress": {
       "selector": ".js-cookies-notification",
       "detectors": {
@@ -4516,6 +4639,17 @@
         ],
         "showing": [
           "#cookiesplus-modal"
+        ]
+      }
+    },
+    "cookiespopupxicon": {
+      "selector": ".cookies_popup",
+      "detectors": {
+        "present": [
+          ".cookies_popup > .cookies_popup_inner > .cookies_popup_info + .cookies_popup_close > .x_icon"
+        ],
+        "showing": [
+          ".cookies_popup > .cookies_popup_inner > .cookies_popup_close"
         ]
       }
     },
@@ -4778,6 +4912,20 @@
         ]
       }
     },
+    "creative_com": {
+      "selector": ".ck-notiz",
+      "detectors": {
+        "present": [
+          ".ck-notiz .cookie-action.accept"
+        ],
+        "showing": [
+          ".ck-notiz.open"
+        ]
+      },
+      "domains": [
+        "creative.com"
+      ]
+    },
     "creativesuspectscookieconsent": {
       "selector": "#cc_window[data-cc-window], .cc-window[class*=\"cc-layout-\"][aria-describedby=\"cookieconsent:desc\"]"
     },
@@ -4872,6 +5020,20 @@
         ]
       }
     },
+    "cskejsaren_se": {
+      "selector": "div[role='region'][aria-label='Cookiesamtycke']",
+      "detectors": {
+        "present": [
+          "body.cske-cookie-consent-open div[role='region'][aria-label='Cookiesamtycke']"
+        ],
+        "showing": [
+          "body.cske-cookie-consent-open div[role='region'][aria-label='Cookiesamtycke']"
+        ]
+      },
+      "domains": [
+        "cskejsaren.se"
+      ]
+    },
     "cstudios": {
       "selector": "#CookiesWindow",
       "detectors": {
@@ -4899,6 +5061,17 @@
       "detectors": {
         "present": [
           "#ct-ultimate-gdpr-cookie-popup"
+        ]
+      }
+    },
+    "cuboss": {
+      "selector": ".cb_privacy_options",
+      "detectors": {
+        "present": [
+          ".cb_privacy_options .pr-done"
+        ],
+        "showing": [
+          ".cb_privacy_options"
         ]
       }
     },
@@ -5180,6 +5353,17 @@
         ]
       }
     },
+    "digitalrepublicch": {
+      "selector": "#dr-chn",
+      "detectors": {
+        "present": [
+          "#dr-chn"
+        ],
+        "showing": [
+          "#dr-chn"
+        ]
+      }
+    },
     "digst": {
       "selector": "#cookiesMessage",
       "detectors": {
@@ -5373,9 +5557,6 @@
       "detectors": {
         "present": [
           ".cookiebanner > .cookiebanner-close"
-        ],
-        "showing": [
-          ".cookiebanner > .cookiebanner-close"
         ]
       }
     },
@@ -5509,6 +5690,17 @@
         ],
         "showing": [
           "#dsgvoBox"
+        ]
+      }
+    },
+    "dtmuicookiespopup": {
+      "selector": "dtm-ui-cookies-popup",
+      "detectors": {
+        "present": [
+          "dtm-ui-cookies-popup button.button-icon"
+        ],
+        "showing": [
+          "dtm-ui-cookies-popup button.button-icon"
         ]
       }
     },
@@ -6322,6 +6514,17 @@
         ]
       }
     },
+    "fantaskdk": {
+      "selector": "#cookieOverlay",
+      "detectors": {
+        "present": [
+          "#cookieOverlay #cookieBtn"
+        ],
+        "showing": [
+          "#cookieOverlay"
+        ]
+      }
+    },
     "faphouse": {
       "selector": "#cookie-wall-short",
       "detectors": {
@@ -6374,6 +6577,17 @@
         ],
         "showing": [
           "button[name=\"gdpr_agree_btn\"]"
+        ]
+      }
+    },
+    "fdcpcojp": {
+      "selector": "#layer_board_area:has(.cookieInfo)",
+      "detectors": {
+        "present": [
+          "#layer_board_area .cookieInfo"
+        ],
+        "showing": [
+          "#layer_board_area .cookieInfo"
         ]
       }
     },
@@ -6766,6 +6980,17 @@
       "domains": [
         "freak.no"
       ]
+    },
+    "friggcookiewarning": {
+      "selector": ".frigg-cookiewarning-container",
+      "detectors": {
+        "present": [
+          ".frigg-cookiewarning-container .frigg-cookiewarning-btn-close"
+        ],
+        "showing": [
+          ".frigg-cookiewarning-container"
+        ]
+      }
     },
     "ftmo": {
       "selector": "#ftmo-cookie-layer, #ftmo-cookie-bar",
@@ -7672,6 +7897,17 @@
         ]
       }
     },
+    "hakoprojp": {
+      "selector": "#hk-cookie-banner",
+      "detectors": {
+        "present": [
+          "#hk-cookie-banner #hk-cookie-accept"
+        ],
+        "showing": [
+          "#hk-cookie-banner"
+        ]
+      }
+    },
     "halfpriceeu": {
       "selector": "o-cookie-consent-manager",
       "detectors": {
@@ -7870,6 +8106,9 @@
           "[aria-labelledby=cookieModalTitle] .cookie-bar-buttons"
         ]
       }
+    },
+    "heuristiccmspl": {
+      "selector": "#cookies:has(> .cookies-text)"
     },
     "heyzine": {
       "selector": ".cookies",
@@ -8544,6 +8783,17 @@
         ]
       }
     },
+    "insertprivacypolicy": {
+      "selector": ".privacyAndCookiePolicy_wrapper, .modal:has(> .modal-dialog > #privacyAndCookiePolicy)",
+      "detectors": {
+        "present": [
+          "#privacyAndCookiePolicy .more_settings"
+        ],
+        "showing": [
+          "#privacyAndCookiePolicy .accept_all_settings_button"
+        ]
+      }
+    },
     "insided": {
       "selector": "[data-preact=\"cookie-banner/index\"] .js-cookiebar",
       "detectors": {
@@ -8843,6 +9093,17 @@
         ],
         "showing": [
           "#rti-privacy-open-modal-btn-id"
+        ]
+      }
+    },
+    "ivideon": {
+      "selector": ".iv-my-persistent-notification:has(a[href*='/go/privacy/'])",
+      "detectors": {
+        "present": [
+          ".iv-my-persistent-notification a[href*='/go/privacy/']"
+        ],
+        "showing": [
+          ".iv-my-persistent-notification a[href*='/go/privacy/']"
         ]
       }
     },
@@ -9330,6 +9591,20 @@
         ]
       }
     },
+    "kangurmat_pl": {
+      "selector": "#cookie_info",
+      "detectors": {
+        "present": [
+          "#cookie_info a[onclick^='submit']"
+        ],
+        "showing": [
+          "#cookie_info a[onclick^='submit']"
+        ]
+      },
+      "domains": [
+        "kangurmat.pl"
+      ]
+    },
     "kartverket": {
       "selector": "#root > .chakra-stack:has(> div > p > a[href=\"/cookies\"])",
       "detectors": {
@@ -9395,336 +9670,12 @@
         "keurig.com"
       ]
     },
-    "kickstarter_com": {
-      "selector": "#react-consent-modal",
-      "detectors": {
-        "present": [
-          "#react-consent-modal .flex.flex-column"
-        ],
-        "showing": [
-          "#react-consent-modal .flex.flex-column"
-        ]
-      },
-      "domains": [
-        "kickstarter.com"
-      ]
-    },
-    "kimpex": {
-      "selector": ".cookie_container, .cookie_background",
-      "detectors": {
-        "present": [
-          ".cookie_container .cookie_custom"
-        ],
-        "showing": [
-          ".cookie_container .cookie_flex_container"
-        ]
-      }
-    },
-    "kingrecordscojp": {
-      "selector": ".cookie:has(.cookie__inner .cookie__button)",
-      "detectors": {
-        "present": [
-          ".cookie > .cookie__inner > .cookie__button > a"
-        ],
-        "showing": [
-          ".cookie > .cookie__inner > .cookie__button > a"
-        ]
-      }
-    },
-    "kiwi_com": {
-      "selector": "#cookie_consent",
-      "detectors": {
-        "present": [
-          "#cookie_consent #cookies_accept"
-        ],
-        "showing": [
-          "#cookie_consent [role=dialog]"
-        ]
-      },
-      "domains": [
-        "kiwi.com"
-      ]
-    },
-    "kiwico": {
-      "selector": "#ccpa-request-consent",
-      "detectors": {
-        "present": [
-          "#ccpa-request-consent .settings button"
-        ],
-        "showing": [
-          "#ccpa-request-consent.ccpa-banner--visible .settings button"
-        ]
-      }
-    },
-    "kixell": {
-      "selector": "#kixell_st .kstoverlay, #kixell_st .kstp",
-      "detectors": {
-        "present": [
-          "#kixell_st .kstp .stno"
-        ],
-        "showing": [
-          "#kixell_st .kstp .stno"
-        ]
-      }
-    },
     "klaro": {
       "selector": ".klaro",
       "detectors": {
         "present": [
           ".klaro > .cookie-modal",
           ".klaro > .cookie-notice"
-        ]
-      }
-    },
-    "klaxitcookieconsent": {
-      "selector": ".cc-container.cc-noselect",
-      "detectors": {
-        "present": [
-          ".cc-container .cc-box .cc-section-landing .cc-btn-reject"
-        ],
-        "showing": [
-          ".cc-container.displayed .cc-section-landing"
-        ]
-      }
-    },
-    "klimatabelle_com": {
-      "selector": "#cookie-notice",
-      "detectors": {
-        "present": [
-          "#cookie-notice #close-notice"
-        ],
-        "showing": [
-          "#cookie-notice #close-notice"
-        ]
-      },
-      "domains": [
-        "klimatabelle.com"
-      ]
-    },
-    "klpcookiebanner": {
-      "selector": "#xp-cookie-banner-root dialog.xp-cookie-banner",
-      "detectors": {
-        "present": [
-          "#xp-cookie-banner-root dialog.xp-cookie-banner"
-        ],
-        "showing": [
-          "#xp-cookie-banner-root dialog.xp-cookie-banner[open]"
-        ]
-      }
-    },
-    "knowunity": {
-      "selector": "[data-cy=\"kn-consent-sheet\"]",
-      "detectors": {
-        "present": [
-          "[data-cy=\"kn-consent-sheet\"] button[data-cy=\"accept-all\"]"
-        ],
-        "showing": [
-          "[data-cy=\"kn-consent-sheet\"]"
-        ]
-      }
-    },
-    "knuz_nl": {
-      "selector": "#cookie-opt-in-footer",
-      "detectors": {
-        "present": [
-          "#cookie-opt-in-footer"
-        ],
-        "showing": [
-          "#cookie-opt-in-footer"
-        ]
-      },
-      "domains": [
-        "knuz.nl"
-      ]
-    },
-    "kodixcookieconsent": {
-      "selector": "#kcc-modal, #kcc-overlay",
-      "detectors": {
-        "present": [
-          "#kcc-modal #kcc-btn-accept"
-        ],
-        "showing": [
-          "#kcc-modal:not(.kcc-hidden)"
-        ]
-      }
-    },
-    "kolada_se": {
-      "selector": ".cookie-warning",
-      "detectors": {
-        "present": [
-          ".cookie-warning .cookie-warning--button"
-        ],
-        "showing": [
-          ".cookie-warning .snackbar--open"
-        ]
-      },
-      "domains": [
-        "kolada.se"
-      ]
-    },
-    "kolibricookiewidget": {
-      "selector": "body.kolibri [data-testid=\"cookie-widget\"]",
-      "detectors": {
-        "present": [
-          "body.kolibri [data-testid=\"cookie-widget\"]"
-        ],
-        "showing": [
-          "body.kolibri [data-testid=\"cookie-widget\"]"
-        ]
-      }
-    },
-    "koodomobile": {
-      "selector": "[role=\"dialog\"][aria-modal=\"true\"]:has(> button[aria-label=\"Close banner\"])",
-      "detectors": {
-        "present": [
-          "[role=\"dialog\"][aria-modal=\"true\"] > button[aria-label=\"Close banner\"]"
-        ],
-        "showing": [
-          "[role=\"dialog\"][aria-modal=\"true\"]:has(> button[aria-label=\"Close banner\"])"
-        ]
-      }
-    },
-    "koreanair": {
-      "selector": "kc-global-cookie-banner",
-      "detectors": {
-        "present": [
-          "kc-global-cookie-banner"
-        ],
-        "showing": [
-          "kc-global-cookie-banner"
-        ]
-      }
-    },
-    "kosazukari": {
-      "selector": "[data-cookie-notice]",
-      "detectors": {
-        "present": [
-          "[data-cookie-notice]"
-        ],
-        "showing": [
-          "[data-cookie-notice]"
-        ]
-      }
-    },
-    "kraemerpferdesport": {
-      "selector": "#consentLayer",
-      "detectors": {
-        "present": [
-          "#consentLayer [onclick^='uncheckAllCheckboxes']"
-        ],
-        "showing": [
-          "#consentLayer"
-        ]
-      }
-    },
-    "krankenkassen_ch": {
-      "selector": "[class*='Footer_cookieWrap__']",
-      "detectors": {
-        "present": [
-          "[class*='Footer_cookieHolder__']"
-        ],
-        "showing": [
-          "[class*='Footer_cookieHolder__']"
-        ]
-      },
-      "domains": [
-        "krankenkassen.ch"
-      ]
-    },
-    "kredittbanken": {
-      "selector": "kb-cookie-consent-dialog",
-      "detectors": {
-        "present": [
-          "kb-cookie-consent-dialog"
-        ],
-        "showing": [
-          "kb-cookie-consent-dialog"
-        ]
-      }
-    },
-    "kriegerconsentform": {
-      "selector": ".consentForm__container",
-      "detectors": {
-        "present": [
-          ".consentForm__root .consentForm__acceptButton[data-accept-action=selected]"
-        ],
-        "showing": [
-          ".consentForm__root"
-        ]
-      }
-    },
-    "krillion_to": {
-      "selector": ".bandeau-cookies",
-      "detectors": {
-        "present": [
-          ".bandeau-cookies .bandeau-cookies-choix"
-        ],
-        "showing": [
-          ".bandeau-cookies"
-        ]
-      }
-    },
-    "kristinehamn_se": {
-      "selector": "#cookie-consent-container",
-      "detectors": {
-        "present": [
-          "#cookie-consent-container #cookie-button-settings"
-        ],
-        "showing": [
-          "#cookie-consent-container"
-        ]
-      },
-      "domains": [
-        "kristinehamn.se"
-      ]
-    },
-    "krogguiden_se": {
-      "selector": ".bottom-dialog",
-      "detectors": {
-        "present": [
-          ".bottom-dialog .buttons a.button.bordered"
-        ],
-        "showing": [
-          ".bottom-dialog .buttons"
-        ]
-      },
-      "domains": [
-        "krogguiden.se"
-      ]
-    },
-    "krowncookiebanner": {
-      "selector": "modal-box[data-options*=\"cookies\"] .modal-object--cookie",
-      "detectors": {
-        "present": [
-          ".modal-object--cookie [data-js-cookies-decline]"
-        ],
-        "showing": [
-          ".modal-object--cookie [data-js-cookies-decline]"
-        ]
-      }
-    },
-    "kuendigung_org": {
-      "selector": "#cookie-notice-full-consent",
-      "detectors": {
-        "present": [
-          "#cookie-notice-full-consent .cn-accept-all-cookies"
-        ],
-        "showing": [
-          "#cookie-notice-full-consent"
-        ]
-      },
-      "domains": [
-        "kuendigung.org"
-      ]
-    },
-    "kuhteilen": {
-      "selector": ".print-hidden > div.fixed.shadow-elevated:has(svg.lucide-cookie)",
-      "detectors": {
-        "present": [
-          ".print-hidden > div.fixed.shadow-elevated:has(svg.lucide-cookie)"
-        ],
-        "showing": [
-          ".print-hidden > div.fixed.shadow-elevated:has(svg.lucide-cookie)"
         ]
       }
     },
