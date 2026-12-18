@@ -2,7 +2,7 @@
 ! Description: Sharing or combining data with third parties, partners or group companies beyond the core service (extended - all sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-14T15:49:45.497Z
+! Last modified: 2026-12-18T06:45:40.031Z
 ! Format: AdGuard
 ! Entries: 840
 !
@@ -626,7 +626,6 @@
 ||ws.zoominfo.com^$third-party
 ||wshareit.com^$third-party
 ||wurren.iad-03.braze.com^$third-party
-||www.academy.hubspot.com^$third-party
 ||www.addthis.com^$third-party
 ||www.demandbase.com^$third-party
 ||www.marketo.com^$third-party
@@ -804,6 +803,7 @@
 ||scribol.com/traffix/widget_tracker/^
 ||sdk.beamer.io/^
 ||seafood.media/fis/shared/banner.asp?^
+||searchenginejournal.com/wp-content/plugins/abm-sej/includes/hello-bar/^
 ||shbarcelona.com/img/socialnetwork/^
 ||sportrecs.com/redirect/embed/^
 ||spotify.com/follow/^

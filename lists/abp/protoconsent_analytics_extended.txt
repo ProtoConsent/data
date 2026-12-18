@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics Extended
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (extended - all sources)
-! Version: 2026-12-17
-! Last modified: 2026-12-17T07:24:58.364Z
-! Entries: 165765
+! Version: 2026-12-18
+! Last modified: 2026-12-18T06:45:40.031Z
+! Entries: 165776
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -11354,6 +11354,7 @@
 ||analytics.iamvdo.me^$third-party
 ||analytics.iankumu.com^$third-party
 ||analytics.iatiseguros.com^$third-party
+||analytics.iatitools.com^$third-party
 ||analytics.ibc-hamburg.de^$third-party
 ||analytics.ibetder.com^$third-party
 ||analytics.ibj.com^$third-party
@@ -46705,6 +46706,7 @@
 ||get.labster.com^$third-party
 ||get.learnworlds.com^$third-party
 ||get.meetgeek.ai^$third-party
+||get.megastarfinancial.com^$third-party
 ||get.nl.ukg.be^$third-party
 ||get.noknok.co^$third-party
 ||get.nuapay.com^$third-party
@@ -98270,6 +98272,7 @@
 ||px.derstandard.at^$third-party
 ||px.dmp.zaloapp.com^$third-party
 ||px.effirst.com^$third-party
+||px.f4pz.com^$third-party
 ||px.foehnlabs.dev^$third-party
 ||px.leadexpert.pl^$third-party
 ||px.marchex.io^$third-party
@@ -146745,6 +146748,7 @@
 ||titomacia.net.anwalt.de^$third-party
 ||tittendestages.net.anwalt.de^$third-party
 ||tivan.naver.com^$third-party
+||tivan.video.yahoo.com^$third-party
 ||tivipdd.buscamed.com^$third-party
 ||tivixv.nutribullet.com^$third-party
 ||tivo.gtm.agencia241.com^$third-party
@@ -161641,6 +161645,7 @@
 ||apibaza.com/pixel/^
 ||apigw.scmp.com/metrics/monitoring^
 ||apigw.scmp.com/pwa-v2-unleash-proxy/proxy/client/metrics^
+||apis.roblox.com/beacon-api/v1/measurements^
 ||aplus.qwen.ai/aplus.monitor.load_cna_success?^
 ||aplus.qwen.ai/aplus.monitor.log_arrival_rate^
 ||app-bnkr.b-cdn.net/js/lv.js^
@@ -162116,6 +162121,7 @@
 ||chartsurfer.de/js/mtm.js^
 ||chartsurfer.de/uscoll.php?^
 ||chat.deepseek.com/api/v0/telemetry^
+||chat.deepseek.com/static/fp.min.js^
 ||chat.groq.com/global_stats^
 ||chat.vica.gov.sg/api/v1/unleash/proxy/client/metrics^
 ||chatfuel.com/cf-analytics/^
@@ -162742,6 +162748,8 @@
 ||fewo-direkt.de/tagging-client^
 ||fideuram.it/js/cookie-manager/tracking-scripts.js^
 ||figma.com/api/figment-proxy/^
+||figma.com/api/figment-proxy/monitor^
+||figma.com/api/figment-proxy/user-support?^
 ||figma.com/api/web_logger/^
 ||filesonic.com/referral/^
 ||filext.com/pageview^
@@ -163095,6 +163103,7 @@
 ||hoo.be/api/hoobe/analytics^
 ||hopper.com/api/v0/tracking/event^
 ||horairesdouverture24.fr/ar.js^
+||hostelworld.com/metrics/^
 ||hostinger.com/api-proxy/api/sentry/^
 ||hotels.com/api/bucketing/v1/evaluateExperimentsAndLog^
 ||hotels.com/cl/data/omgpixel.json?^
@@ -165102,6 +165111,7 @@
 ||the-group.net/aether/^
 ||theav.xyz/anyalytics^
 ||theblock.co/api/analytics^
+||theblock.co/metrics/^
 ||thebookseller.com/AfoSiteAnalysis/^
 ||theconversation.com/javascripts/lib/content_tracker_hook.js^
 ||thedailybeast.com/metrics/^
@@ -165297,6 +165307,7 @@
 ||tyler-brown.com/api/stats?^
 ||typeform.com/*/insights/events^
 ||typepad.com/t/stats?^
+||u.hwstatic.com/hw/hotjar/^
 ||u.tetas.pt/script.js^
 ||ua.financialexpress.com/api/capture^
 ||uadblocker.com/pixel1.php?^
