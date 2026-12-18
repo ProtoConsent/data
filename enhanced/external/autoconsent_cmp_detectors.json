@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "type": "cmp_detectors",
-  "generated": "2026-12-17T10:30:22.444Z",
+  "generated": "2026-12-18T10:01:31.926Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "709d142d3db2333a",
-  "cmp_count": 994,
+  "autoconsent_tree_hash": "b28ce8caa8e8bb4c",
+  "cmp_count": 995,
   "detectors": {
     "123inkt": {
       "present": [
@@ -1315,6 +1315,17 @@
         "#cookie.modal #btn_cookie_submit"
       ]
     },
+    "bb_com_br": {
+      "present": [
+        "bb-cookies-wc"
+      ],
+      "showing": [
+        "bb-cookies-wc .bb-cookies"
+      ],
+      "domains": [
+        "bb.com.br"
+      ]
+    },
     "bbb_org": {
       "present": [
         "iabbb-cookies-message"
@@ -1577,6 +1588,14 @@
         "#binogi_cookie_notice"
       ]
     },
+    "bipcookiesinfo": {
+      "present": [
+        "#cookies-info > button.close-cookies-info"
+      ],
+      "showing": [
+        "#cookies-info > button.close-cookies-info"
+      ]
+    },
     "bitauto": {
       "present": [
         ".authorize .lnk-disagree"
@@ -1682,6 +1701,14 @@
       ],
       "showing": [
         "#cookies.c-modal-cookies .o-modal__footer"
+      ]
+    },
+    "bobswatches": {
+      "present": [
+        ".consent-overlay > .consent-card[role=dialog]"
+      ],
+      "showing": [
+        ".consent-overlay > .consent-card[role=dialog]"
       ]
     },
     "bokadirekt_se": {
@@ -1972,10 +1999,10 @@
     },
     "bundesarchivcookiebanner": {
       "present": [
-        ".cookiebanner [data-consent=\"acceptSelection\"]"
+        ".cookiebanner [data-consent=\"acceptSelection\"], .cookiebanner .cookiebanner__buttons [data-consent=\"deny\"]"
       ],
       "showing": [
-        ".cookiebanner [data-consent=\"acceptSelection\"]"
+        ".cookiebanner [data-consent=\"acceptSelection\"], .cookiebanner .cookiebanner__buttons [data-consent=\"deny\"]"
       ]
     },
     "bundesregierung_de": {
@@ -2000,7 +2027,8 @@
     "burpee_com": {
       "present": [
         "#notice-cookie-block",
-        "#notice-cookie-block #cm-selectSpecific"
+        "#notice-cookie-block #cm-selectSpecific",
+        ".pr-cookie-notice-wrap"
       ],
       "showing": [
         "#html-body #notice-cookie-block"
@@ -2444,6 +2472,14 @@
       ],
       "showing": [
         ".cookiesInfo .closeCookiesInfo"
+      ]
+    },
+    "christianiateaterscene": {
+      "present": [
+        ".cts-cookie-banner"
+      ],
+      "showing": [
+        ".cts-cookie-banner"
       ]
     },
     "chrono24": {
@@ -4455,6 +4491,14 @@
         "dialog.js-cookie-bar .js-reject-all"
       ]
     },
+    "dhgate": {
+      "present": [
+        ".gdpr-context-wrap .gdpr-wrapper-operate-disable, .j-one-cookie .j-oneCookieDisable"
+      ],
+      "showing": [
+        ".gdpr-context-wrap .gdpr-bg, .j-one-cookie"
+      ]
+    },
     "diag_pl": {
       "present": [
         ".MuiDialog-root [role=dialog] button[aria-label^=\"Odrzuć wszystkie i zamknij popup\"]"
@@ -5247,6 +5291,14 @@
         "#emgCookieConsentInitialPopup"
       ]
     },
+    "erlenbachch": {
+      "present": [
+        "#cookie-info .use-of-cookie--no"
+      ],
+      "showing": [
+        "#cookie-info"
+      ]
+    },
     "erlipl": {
       "present": [
         "xpath///div[h2[normalize-space()=\"Ustawienia prywatności i cookies\"]][.//button[normalize-space()=\"Zgadzam się\"]]"
@@ -5559,10 +5611,10 @@
     },
     "faphouse": {
       "present": [
-        "#cw-controls #cwc-accept"
+        "#cw-controls #cwc-accept, .manage-cookie-sticky-banner .icon_close"
       ],
       "showing": [
-        "#cw-controls #cwc-accept"
+        "#cw-controls #cwc-accept, .manage-cookie-sticky-banner"
       ]
     },
     "fascicolosanitariolombardia": {
@@ -8255,53 +8307,6 @@
       ],
       "showing": [
         "button[aria-label^=\"Tilpass informasjonskap\"]"
-      ]
-    },
-    "kasperskycookiesnotification": {
-      "present": [
-        "script#kasp-cookie-alert-js",
-        ".gdprPopup > .gdprPopupContainer > .gdprButton"
-      ],
-      "showing": [
-        ".gdprPopup > .gdprPopupContainer > .gdprButton"
-      ]
-    },
-    "kathmandunl": {
-      "present": [
-        "#cookie_monster [onclick*='CookieMonster.denyAll']"
-      ],
-      "showing": [
-        "#cookie_monster.is-show [onclick*='CookieMonster.denyAll']"
-      ]
-    },
-    "kela_fi": {
-      "present": [
-        "#kela-cookie-banner"
-      ],
-      "showing": [
-        "#kela-cookie-banner"
-      ],
-      "domains": [
-        "kela.fi"
-      ]
-    },
-    "kenstechtips": {
-      "present": [
-        ".cookie-alert .cookie-alert-container .accept-cookies"
-      ],
-      "showing": [
-        ".cookie-alert.show .accept-cookies"
-      ]
-    },
-    "keurig_com": {
-      "present": [
-        "#cookies-banner"
-      ],
-      "showing": [
-        "#cookies-banner"
-      ],
-      "domains": [
-        "keurig.com"
       ]
     },
     "klaro": {

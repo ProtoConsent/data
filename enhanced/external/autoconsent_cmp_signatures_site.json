@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-17",
+  "version": "2026-12-18",
   "type": "cmp_site",
-  "generated": "2026-12-17T10:30:22.433Z",
+  "generated": "2026-12-18T10:01:31.912Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "709d142d3db2333a",
+  "autoconsent_tree_hash": "b28ce8caa8e8bb4c",
   "cmp_count": 862,
   "signatures": {
     "123inkt": {
@@ -1525,6 +1525,20 @@
         ]
       }
     },
+    "bb_com_br": {
+      "selector": "bb-cookies-wc .bb-cookies",
+      "detectors": {
+        "present": [
+          "bb-cookies-wc"
+        ],
+        "showing": [
+          "bb-cookies-wc .bb-cookies"
+        ]
+      },
+      "domains": [
+        "bb.com.br"
+      ]
+    },
     "bbb_org": {
       "selector": "iabbb-cookies-message > section",
       "detectors": {
@@ -1875,6 +1889,17 @@
         ]
       }
     },
+    "bipcookiesinfo": {
+      "selector": "#cookies-info:has(> button.close-cookies-info)",
+      "detectors": {
+        "present": [
+          "#cookies-info > button.close-cookies-info"
+        ],
+        "showing": [
+          "#cookies-info > button.close-cookies-info"
+        ]
+      }
+    },
     "bitauto": {
       "selector": ".authorize",
       "detectors": {
@@ -2018,6 +2043,17 @@
         ],
         "showing": [
           "#cookies.c-modal-cookies .o-modal__footer"
+        ]
+      }
+    },
+    "bobswatches": {
+      "selector": ".consent-overlay:has(> .consent-card[role=dialog])",
+      "detectors": {
+        "present": [
+          ".consent-overlay > .consent-card[role=dialog]"
+        ],
+        "showing": [
+          ".consent-overlay > .consent-card[role=dialog]"
         ]
       }
     },
@@ -2325,13 +2361,13 @@
       }
     },
     "bundesarchivcookiebanner": {
-      "selector": ".cookiebanner--tablist, #cookiebanner[data-cookiebanner]",
+      "selector": ".cookiebanner--tablist, .cookiebanner--minimal, #cookiebanner[data-cookiebanner]",
       "detectors": {
         "present": [
-          ".cookiebanner [data-consent=\"acceptSelection\"]"
+          ".cookiebanner [data-consent=\"acceptSelection\"], .cookiebanner .cookiebanner__buttons [data-consent=\"deny\"]"
         ],
         "showing": [
-          ".cookiebanner [data-consent=\"acceptSelection\"]"
+          ".cookiebanner [data-consent=\"acceptSelection\"], .cookiebanner .cookiebanner__buttons [data-consent=\"deny\"]"
         ]
       }
     },
@@ -2365,7 +2401,8 @@
       "detectors": {
         "present": [
           "#notice-cookie-block",
-          "#notice-cookie-block #cm-selectSpecific"
+          "#notice-cookie-block #cm-selectSpecific",
+          ".pr-cookie-notice-wrap"
         ],
         "showing": [
           "#html-body #notice-cookie-block"
@@ -5317,6 +5354,17 @@
         ]
       }
     },
+    "dhgate": {
+      "selector": ".gdpr-context-wrap, .j-one-cookie",
+      "detectors": {
+        "present": [
+          ".gdpr-context-wrap .gdpr-wrapper-operate-disable, .j-one-cookie .j-oneCookieDisable"
+        ],
+        "showing": [
+          ".gdpr-context-wrap .gdpr-bg, .j-one-cookie"
+        ]
+      }
+    },
     "dicklovett": {
       "selector": ".cookie-banner__wrapper",
       "detectors": {
@@ -6202,6 +6250,17 @@
         ]
       }
     },
+    "erlenbachch": {
+      "selector": "#cookie-info",
+      "detectors": {
+        "present": [
+          "#cookie-info .use-of-cookie--no"
+        ],
+        "showing": [
+          "#cookie-info"
+        ]
+      }
+    },
     "ernesto": {
       "selector": "#footer-cookies",
       "detectors": {
@@ -6529,10 +6588,10 @@
       "selector": "#cookie-wall-short",
       "detectors": {
         "present": [
-          "#cw-controls #cwc-accept"
+          "#cw-controls #cwc-accept, .manage-cookie-sticky-banner .icon_close"
         ],
         "showing": [
-          "#cw-controls #cwc-accept"
+          "#cw-controls #cwc-accept, .manage-cookie-sticky-banner"
         ]
       }
     },
@@ -9615,60 +9674,6 @@
           "button[aria-label^=\"Tilpass informasjonskap\"]"
         ]
       }
-    },
-    "kasperskycookiesnotification": {
-      "selector": ".gdprPopup:has(> .gdprPopupContainer > .gdprButton)",
-      "detectors": {
-        "present": [
-          "script#kasp-cookie-alert-js",
-          ".gdprPopup > .gdprPopupContainer > .gdprButton"
-        ],
-        "showing": [
-          ".gdprPopup > .gdprPopupContainer > .gdprButton"
-        ]
-      }
-    },
-    "kela_fi": {
-      "selector": "#kela-cookie-banner",
-      "detectors": {
-        "present": [
-          "#kela-cookie-banner"
-        ],
-        "showing": [
-          "#kela-cookie-banner"
-        ]
-      },
-      "domains": [
-        "kela.fi"
-      ]
-    },
-    "kenstechtips": {
-      "selector": ".cookie-alert:has(> .cookie-alert-container)",
-      "detectors": {
-        "present": [
-          ".cookie-alert .cookie-alert-container .accept-cookies"
-        ],
-        "showing": [
-          ".cookie-alert.show .accept-cookies"
-        ]
-      }
-    },
-    "ketch": {
-      "selector": "#lanyard_root div[role='dialog'], #ketch-banner, #ketch-modal"
-    },
-    "keurig_com": {
-      "selector": "#cookies-banner",
-      "detectors": {
-        "present": [
-          "#cookies-banner"
-        ],
-        "showing": [
-          "#cookies-banner"
-        ]
-      },
-      "domains": [
-        "keurig.com"
-      ]
     },
     "klaro": {
       "selector": ".klaro",
