@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-18",
+  "version": "2026-12-19",
   "type": "cmp_site",
-  "generated": "2026-12-18T10:01:31.912Z",
+  "generated": "2026-12-19T09:38:00.344Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "b28ce8caa8e8bb4c",
-  "cmp_count": 862,
+  "autoconsent_tree_hash": "86d5dd772b09e7e7",
+  "cmp_count": 860,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -1038,17 +1038,6 @@
         ]
       }
     },
-    "astrocookienoticefzbxxtek": {
-      "selector": "div[role=\"region\"][aria-label=\"Cookie notice\"][data-astro-cid-fzbxxtek]",
-      "detectors": {
-        "present": [
-          "div[role=\"region\"][aria-label=\"Cookie notice\"][data-astro-cid-fzbxxtek] > button[data-astro-cid-fzbxxtek]"
-        ],
-        "showing": [
-          "div[role=\"region\"][aria-label=\"Cookie notice\"][data-astro-cid-fzbxxtek]"
-        ]
-      }
-    },
     "asus": {
       "selector": "#cookie-policy-info,#cookie-policy-info-bg",
       "detectors": {
@@ -1389,17 +1378,6 @@
       "domains": [
         "azurpromilia.jp"
       ]
-    },
-    "b1ngcc": {
-      "selector": "#b1ng-cc",
-      "detectors": {
-        "present": [
-          "#b1ng-cc .b1ng-cc-no"
-        ],
-        "showing": [
-          "#b1ng-cc .b1ng-cc-no"
-        ]
-      }
     },
     "babylist": {
       "selector": "[data-react-class=\"CookieNotice\"], .cc-window[aria-describedby=\"cookieconsent:desc\"]",
@@ -2589,17 +2567,6 @@
         "carre.nl"
       ]
     },
-    "casasrurales": {
-      "selector": "#cookiesLayer",
-      "detectors": {
-        "present": [
-          "#cookiesLayerInn .act-cook[data-cook='2']"
-        ],
-        "showing": [
-          "#cookiesLayerInn"
-        ]
-      }
-    },
     "casierjudiciairejusticegouvfr": {
       "selector": "#cookie_banner #myModal",
       "detectors": {
@@ -3037,9 +3004,6 @@
     "civiccookiecontrol": {
       "selector": "#ccc-module,#ccc-overlay,#ccc",
       "detectors": {
-        "present": [
-          "#ccc-module,#ccc-notify"
-        ],
         "showing": [
           "#ccc",
           "#ccc-module,#ccc-notify"
@@ -3535,17 +3499,6 @@
         ]
       }
     },
-    "concordiach": {
-      "selector": ".cookieconsent[data-init=cookieConsent]",
-      "detectors": {
-        "present": [
-          ".cookieconsent[data-init=cookieConsent]"
-        ],
-        "showing": [
-          ".cookieconsent.cookieconsent--active"
-        ]
-      }
-    },
     "concretegdprcookienotice": {
       "selector": ".gdpr_cookie_notice",
       "detectors": {
@@ -3918,8 +3871,7 @@
       "selector": "#cookiebanner.cookiebanner",
       "detectors": {
         "present": [
-          "#cookiebanner.cookiebanner > a.schliessen",
-          ".fc-consent-root"
+          "#cookiebanner.cookiebanner > a.schliessen"
         ],
         "showing": [
           "#cookiebanner.cookiebanner"
@@ -4044,7 +3996,6 @@
       "selector": "#cc--main #cc_div, #cc_div:has(#s-cnt)",
       "detectors": {
         "present": [
-          "#cc--main #cc_div, #cc_div #s-cnt",
           "#s-rall-bn, #cm #c-s-bn, #cm [data-cc=\"c-settings\"], #s-bl input.c-tgl:not(:disabled)"
         ]
       }
@@ -4843,20 +4794,6 @@
     },
     "cornerstonebrands": {
       "selector": ".c-cookie-banner.c-custom-sheet, [id^=\"monetate_selectorHTML\"] > .gdprCookieBanner"
-    },
-    "coronainzahlen_de": {
-      "selector": ".cookiealert",
-      "detectors": {
-        "present": [
-          ".cookiealert"
-        ],
-        "showing": [
-          ".cookiealert"
-        ]
-      },
-      "domains": [
-        "coronainzahlen.de"
-      ]
     },
     "correosaduanas_es": {
       "selector": "#msg_cookiePanel",
@@ -5866,9 +5803,6 @@
     "econdapp2": {
       "selector": "#econda-pp2-banner, #econda-pp2-banner-modal",
       "detectors": {
-        "present": [
-          "#econda-pp2-banner, #econda-pp2-banner-modal"
-        ],
         "showing": [
           "#econda-pp2-banner-reject-all-channels-button"
         ]
@@ -5990,20 +5924,6 @@
         ]
       }
     },
-    "ekd_de": {
-      "selector": "#huk_cookie_prefernce_panel",
-      "detectors": {
-        "present": [
-          "#huk_cookie_prefernce_panel #EU_OPIN_REJECT"
-        ],
-        "showing": [
-          "#huk_cookie_prefernce_panel"
-        ]
-      },
-      "domains": [
-        "ekd.de"
-      ]
-    },
     "ekulpl": {
       "selector": ".cookie-alert",
       "detectors": {
@@ -6023,17 +5943,6 @@
         ],
         "showing": [
           ".widget.cookies"
-        ]
-      }
-    },
-    "elektromaterialch": {
-      "selector": ".cookie-bar__wrapper:has(.cookie-bar__message--top)",
-      "detectors": {
-        "present": [
-          ".cookie-bar__wrapper .cookie-bar__message--top"
-        ],
-        "showing": [
-          ".cookie-bar__wrapper .cookie-bar__container"
         ]
       }
     },
@@ -7108,9 +7017,6 @@
       "detectors": {
         "present": [
           ".fc-ccpa-root"
-        ],
-        "showing": [
-          ".fc-ccpa-root .fc-dns-link"
         ]
       }
     },
@@ -8959,6 +8865,7 @@
       "selector": "#elGuestTerms[data-role=\"guestTermsBar\"]",
       "detectors": {
         "present": [
+          "div#elGuestTerms",
           "xpath///div[@id='elGuestTerms'][@data-role='guestTermsBar'][.//a[@data-action='dismissTerms']][not(.//form)][count(.//a[contains(@class,'ipsButton')] | .//button) <= 1][contains(translate(., 'COKIE', 'cokie'), 'cookie')]"
         ],
         "showing": [
@@ -9674,6 +9581,60 @@
           "button[aria-label^=\"Tilpass informasjonskap\"]"
         ]
       }
+    },
+    "kasperskycookiesnotification": {
+      "selector": ".gdprPopup:has(> .gdprPopupContainer > .gdprButton)",
+      "detectors": {
+        "present": [
+          "script#kasp-cookie-alert-js",
+          ".gdprPopup > .gdprPopupContainer > .gdprButton"
+        ],
+        "showing": [
+          ".gdprPopup > .gdprPopupContainer > .gdprButton"
+        ]
+      }
+    },
+    "kela_fi": {
+      "selector": "#kela-cookie-banner",
+      "detectors": {
+        "present": [
+          "#kela-cookie-banner"
+        ],
+        "showing": [
+          "#kela-cookie-banner"
+        ]
+      },
+      "domains": [
+        "kela.fi"
+      ]
+    },
+    "kenstechtips": {
+      "selector": ".cookie-alert:has(> .cookie-alert-container)",
+      "detectors": {
+        "present": [
+          ".cookie-alert .cookie-alert-container .accept-cookies"
+        ],
+        "showing": [
+          ".cookie-alert.show .accept-cookies"
+        ]
+      }
+    },
+    "ketch": {
+      "selector": "#lanyard_root div[role='dialog'], #ketch-banner, #ketch-modal"
+    },
+    "keurig_com": {
+      "selector": "#cookies-banner",
+      "detectors": {
+        "present": [
+          "#cookies-banner"
+        ],
+        "showing": [
+          "#cookies-banner"
+        ]
+      },
+      "domains": [
+        "keurig.com"
+      ]
     },
     "klaro": {
       "selector": ".klaro",
