@@ -2,9 +2,9 @@
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-19T06:26:48.199Z
+! Last modified: 2026-12-20T06:33:55.405Z
 ! Format: AdGuard
-! Entries: 14912
+! Entries: 14910
 !
 ||0.myikas.com^$third-party
 ||0stats.com^$third-party
@@ -1766,6 +1766,7 @@
 ||amunx.de^$third-party
 ||an.mail.ru^$third-party
 ||an.mlb.com^$third-party
+||an.yesnetwork.com^$third-party
 ||ana.3751chat.com^$third-party
 ||ana.chat.shalove.net^$third-party
 ||ana.gomtv.com^$third-party
@@ -2127,7 +2128,6 @@
 ||analytics.keepassxc.org^$third-party
 ||analytics.keepstreams.com^$third-party
 ||analytics.kemlu.go.id^$third-party
-||analytics.kidoz.net^$third-party
 ||analytics.kkb.com.tr^$third-party
 ||analytics.kode.co.kr^$third-party
 ||analytics.koeco.net^$third-party
@@ -2231,7 +2231,6 @@
 ||analytics.pixels.ai^$third-party
 ||analytics.plaid.com^$third-party
 ||analytics.planintel.ie^$third-party
-||analytics.plasmic.app^$third-party
 ||analytics.platzhalterabcd.de^$third-party
 ||analytics.plex.tv^$third-party
 ||analytics.pnc.com^$third-party
@@ -2642,6 +2641,7 @@
 ||at.cbsi.com^$third-party
 ||at.db-finanzberatung.de^$third-party
 ||at.maxblue.de^$third-party
+||at.mclaren.com^$third-party
 ||at.norisbank.de^$third-party
 ||at.pagesjaunes.fr^$third-party
 ||atanx.alicdn.com^$third-party
@@ -3206,7 +3206,6 @@
 ||chilipiper.com^$third-party
 ||chillingtofu.com^$third-party
 ||chimpanzee.designerdailyreport.com^$third-party
-||chinchilla.68keys.io^$third-party
 ||chipcardice.com^$third-party
 ||chipmunk.sqltoapi.com^$third-party
 ||chloro.trip.com^$third-party
@@ -3597,7 +3596,6 @@
 ||coyote.pbnbuilds.com^$third-party
 ||coyote.txet.ch^$third-party
 ||cp.filext.com^$third-party
-||cp.official-deals.co.uk^$third-party
 ||cpatrk.net^$third-party
 ||cpmktg.com^$third-party
 ||cpro.baidustatic.com^$third-party
@@ -4714,7 +4712,6 @@
 ||fwpixel.com^$third-party
 ||fyrsbckgi-c.global.ssl.fastly.net^$third-party
 ||fzlnk.com^$third-party
-||g-stats.openhost.es^$third-party
 ||g.ezodn.com^$third-party
 ||g.ign.com^$third-party
 ||g.mashable.com^$third-party
@@ -4880,7 +4877,6 @@
 ||gooo.al^$third-party
 ||goose.accountsjs.com^$third-party
 ||goose.markerchase.com^$third-party
-||goose.surfboardpayments.com^$third-party
 ||gopher.mina.ca^$third-party
 ||gopjn.com^$third-party
 ||goprediction.com^$third-party
@@ -5949,7 +5945,6 @@
 ||matomo.promobil.de^$third-party
 ||matomo.protectli.com^$third-party
 ||matomo.qgiv.com^$third-party
-||matomo.qpon^$third-party
 ||matomo.qtz.berlin^$third-party
 ||matomo.quan.hoabinh.vn^$third-party
 ||matomo.remstal.de^$third-party
@@ -6039,7 +6034,6 @@
 ||metric.trulia.com^$third-party
 ||metric.vodacom.co.za^$third-party
 ||metric.volkswagen.com^$third-party
-||metrica-yandex.com^$third-party
 ||metricfresh.com^$third-party
 ||metricode.com^$third-party
 ||metricreceiver.cellrebel.com^$third-party
@@ -6095,6 +6089,7 @@
 ||metrics.creditacceptance.com^$third-party
 ||metrics.cs.money^$third-party
 ||metrics.csmonitor.com^$third-party
+||metrics.cycleworld.com^$third-party
 ||metrics.dailytelegraph.com.au^$third-party
 ||metrics.delicious.com.au^$third-party
 ||metrics.diy.com^$third-party
@@ -6363,6 +6358,7 @@
 ||msg.qy.net^$third-party
 ||msgapp.com^$third-party
 ||mspy.com^$third-party
+||mssfv.aspinaloflondon.com^$third-party
 ||mstat.acestream.net^$third-party
 ||mstcs.info^$third-party
 ||mstm.motorsport.com^$third-party
@@ -6519,7 +6515,6 @@
 ||nr-beacon.movingimage.com^$third-party
 ||nr-data.net^$third-party
 ||nr.static.mmcdn.com^$third-party
-||nra.locktonaffinity.net^$third-party
 ||nresystems.com^$third-party
 ||ns.rvmkitt.com^$third-party
 ||nsm.dell.com^$third-party
@@ -6734,6 +6729,7 @@
 ||pagesense.io^$third-party
 ||pagesocket.glam.com^$third-party
 ||pageviews.tray.com.br^$third-party
+||pagoda56.com^$third-party
 ||panda.kasika.io^$third-party
 ||panda.moritz-petersen.de^$third-party
 ||panda.mvhphotoproject.org^$third-party
@@ -7274,7 +7270,6 @@
 ||rake.11st.co.kr^$third-party
 ||ramp.purch.com^$third-party
 ||rampanel.com^$third-party
-||rampjs-cdn.system1.com^$third-party
 ||rampmetrics.com^$third-party
 ||ranking-links.de^$third-party
 ||rankinteractive.com^$third-party
@@ -7373,6 +7368,7 @@
 ||responsetap.com^$third-party
 ||rest.wildstar-online.com^$third-party
 ||resulticks.com^$third-party
+||resultsmedia.com^$third-party
 ||retail-client-events-service.internal.salsify.com^$third-party
 ||retargeting.biz^$third-party
 ||retentionscience.com^$third-party
@@ -8322,6 +8318,7 @@
 ||smetrics.petco.com^$third-party
 ||smetrics.pfa.dk^$third-party
 ||smetrics.plumbenefits.com^$third-party
+||smetrics.pods.com^$third-party
 ||smetrics.politico.com^$third-party
 ||smetrics.politicopro.com^$third-party
 ||smetrics.pordentrodaesclerodermia.com.br^$third-party
@@ -8531,7 +8528,6 @@
 ||smetrics.worldbank.org^$third-party
 ||smetrics.wradio.com.mx^$third-party
 ||smetrics.wyndham.com^$third-party
-||smetrics.wyndhamhotelgroup.com^$third-party
 ||smetrics.wyndhamhotels.com^$third-party
 ||smetrics.ybs.co.uk^$third-party
 ||smetrics.zales.com^$third-party
@@ -8742,6 +8738,7 @@
 ||sstats.cafo.com^$third-party
 ||sstats.coop.dk^$third-party
 ||sstats.deluxe.com^$third-party
+||sstats.dignityhealth.org^$third-party
 ||sstats.extendedstayhotels.com^$third-party
 ||sstats.grandbridge.com^$third-party
 ||sstats.investors.com^$third-party
@@ -8763,6 +8760,7 @@
 ||sstats.truistleadershipinstitute.com^$third-party
 ||sstats.truistsecurities.com^$third-party
 ||sstats.uascrubs.com^$third-party
+||sstats.yourchi.org^$third-party
 ||st-a8.tscubic.com^$third-party
 ||st.cdnco.us^$third-party
 ||st.hbrd.io^$third-party
@@ -8852,7 +8850,6 @@
 ||stat.tildacdn.com^$third-party
 ||stat.tvigle.ru^$third-party
 ||stat.u.sb^$third-party
-||stat.valica.it^$third-party
 ||stat.ws.126.net^$third-party
 ||stat.y.qq.com^$third-party
 ||stat.youpin.mi.com^$third-party
@@ -8880,6 +8877,7 @@
 ||statistics.fppressa.ru^$third-party
 ||statistics.jfmedier.dk^$third-party
 ||statistics.klicktel.de^$third-party
+||statistics.rbi-nl.com^$third-party
 ||statistics.riskommunal.net^$third-party
 ||statistics.tattermedia.com^$third-party
 ||statistics.tu-darmstadt.de^$third-party
@@ -8918,6 +8916,7 @@
 ||stats.americafirst.com^$third-party
 ||stats.ammonavis.net^$third-party
 ||stats.artixlinux.org^$third-party
+||stats.askmen.com^$third-party
 ||stats.asp24.pl^$third-party
 ||stats.avast.com^$third-party
 ||stats.avito.ru^$third-party
@@ -8943,12 +8942,12 @@
 ||stats.cardschat.com^$third-party
 ||stats.cartoonnetwork.com^$third-party
 ||stats.cguru.org^$third-party
-||stats.christianpost.com^$third-party
 ||stats.clear-media.com^$third-party
 ||stats.clickforknowledge.com^$third-party
 ||stats.cloudcity.fi^$third-party
 ||stats.cn.ronghub.com^$third-party
 ||stats.codeur.com^$third-party
+||stats.commonspirit.org^$third-party
 ||stats.computecmedia.de^$third-party
 ||stats.concierge.com^$third-party
 ||stats.coronalabs.com^$third-party
@@ -8977,7 +8976,6 @@
 ||stats.fifthstarlabs.io^$third-party
 ||stats.firedrive.com^$third-party
 ||stats.flixcloud.cc^$third-party
-||stats.flixhq.live^$third-party
 ||stats.fluorescent.co^$third-party
 ||stats.fr^$third-party
 ||stats.framasoft.org^$third-party
@@ -9414,7 +9412,6 @@
 ||tags.op-palvelut.fi^$third-party
 ||tags.premiumads.com.br^$third-party
 ||tags.pw.adn.cloud^$third-party
-||tagservice.maximus.mobkoi.com^$third-party
 ||tagsrvcs.com^$third-party
 ||tagtracking.vibescm.com^$third-party
 ||tahr.happydev.fm^$third-party
@@ -9862,6 +9859,7 @@
 ||track.uc.cn^$third-party
 ||track.ugamezone.com^$third-party
 ||track.ultimate-guitar.com^$third-party
+||track.unidata.ai^$third-party
 ||track.untd.com^$third-party
 ||track.uppromote.com^$third-party
 ||track.us.org^$third-party
