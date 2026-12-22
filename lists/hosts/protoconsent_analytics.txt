@@ -1,8 +1,8 @@
 # Title: ProtoConsent Analytics
 # Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
-# Version: 2026-12-21
-# Last modified: 2026-12-21T07:23:53.613Z
-# Entries: 10898
+# Version: 2026-12-22
+# Last modified: 2026-12-22T07:39:40.404Z
+# Entries: 10935
 # Homepage: https://github.com/ProtoConsent/data
 # License: GPL-3.0-or-later
 #
@@ -1425,6 +1425,7 @@
 0.0.0.0 abt.nike.com
 0.0.0.0 abt.s3.yandex.net
 0.0.0.0 abtasty.com
+0.0.0.0 abtesting.roblox.com
 0.0.0.0 ac-3.mix.tokyo
 0.0.0.0 ac-ebis-otrk.usen.com
 0.0.0.0 ac-ebis-uhome.usen.com
@@ -1565,6 +1566,8 @@
 0.0.0.0 aditude.cloud
 0.0.0.0 adktracking-1671721947.eu-west-3.elb.amazonaws.com
 0.0.0.0 adlc-exchange.toast.com
+0.0.0.0 adlog.foxitcloud.com
+0.0.0.0 adlog.ifood.tv
 0.0.0.0 adlog.vivo.com.cn
 0.0.0.0 adlpo.com
 0.0.0.0 admantx.com
@@ -1748,6 +1751,7 @@
 0.0.0.0 amazingcounters.com
 0.0.0.0 amc.yandex.ru
 0.0.0.0 amcdn.vn
+0.0.0.0 amd-athena-rs-install-logs.s3.amazonaws.com
 0.0.0.0 amethyst.6pm.com
 0.0.0.0 amethyst.zappos.com
 0.0.0.0 ametrics.lumen.com
@@ -2051,6 +2055,7 @@
 0.0.0.0 analytics.foresee.com
 0.0.0.0 analytics.formstack.com
 0.0.0.0 analytics.foroslens.gr
+0.0.0.0 analytics.fosrv.com
 0.0.0.0 analytics.freemake.com
 0.0.0.0 analytics.freetubeapp.io
 0.0.0.0 analytics.fridaysforfuture.berlin
@@ -2120,6 +2125,7 @@
 0.0.0.0 analytics.jazel.net
 0.0.0.0 analytics.jodelapis.com
 0.0.0.0 analytics.jst.ai
+0.0.0.0 analytics.jumboprivacy.com
 0.0.0.0 analytics.junia.ai
 0.0.0.0 analytics.kaggle.io
 0.0.0.0 analytics.kaltura.com
@@ -2141,6 +2147,7 @@
 0.0.0.0 analytics.lekumo.jp
 0.0.0.0 analytics.lendio.com
 0.0.0.0 analytics.lexisnexisrisk.com
+0.0.0.0 analytics.libertymutual.com.edgekey.net
 0.0.0.0 analytics.liine.com
 0.0.0.0 analytics.live.com
 0.0.0.0 analytics.liveact.cri-mw.jp
@@ -2235,6 +2242,7 @@
 0.0.0.0 analytics.plex.tv
 0.0.0.0 analytics.pnc.com
 0.0.0.0 analytics.poferries.com
+0.0.0.0 analytics.pokki.com
 0.0.0.0 analytics.polymarkt.de
 0.0.0.0 analytics.pop2watch.com
 0.0.0.0 analytics.popita.fr
@@ -2248,6 +2256,7 @@
 0.0.0.0 analytics.propensity.com
 0.0.0.0 analytics.prosites.com
 0.0.0.0 analytics.proxer.me
+0.0.0.0 analytics.publitas.com
 0.0.0.0 analytics.purelovers.com
 0.0.0.0 analytics.pyksid.com
 0.0.0.0 analytics.python.org
@@ -2979,7 +2988,6 @@
 0.0.0.0 botdetector.ru
 0.0.0.0 botfaqtor.ru
 0.0.0.0 botsvisit.com
-0.0.0.0 bouncepilot.com
 0.0.0.0 boundlessargument.com
 0.0.0.0 bowlershut.com
 0.0.0.0 boxandcover.com
@@ -3311,6 +3319,7 @@
 0.0.0.0 clouderrorreporting.googleapis.com
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 cloudfront-labs.amazonaws.com
+0.0.0.0 clovehall.com
 0.0.0.0 clownfish.elihorne.com
 0.0.0.0 clownfish.onvard.de
 0.0.0.0 clownfish.philipkiely.com
@@ -3368,6 +3377,7 @@
 0.0.0.0 coldcallpro.com
 0.0.0.0 collect-v6.51.la
 0.0.0.0 collect.adplogger.no
+0.0.0.0 collect.adsorb.com
 0.0.0.0 collect.alphastream.io
 0.0.0.0 collect.analyse.lnearn.com
 0.0.0.0 collect.asics.com
@@ -4224,6 +4234,7 @@
 0.0.0.0 ebis.yumeyakata.com
 0.0.0.0 ebisfracora.fracora.com
 0.0.0.0 ec-concier.com
+0.0.0.0 ec.moengage.com
 0.0.0.0 ec.thredup.com
 0.0.0.0 ec.walkme.com
 0.0.0.0 echoturkey.com
@@ -4410,6 +4421,7 @@
 0.0.0.0 eventlog.chatlead.com
 0.0.0.0 eventlog.gryphline.com
 0.0.0.0 eventlog.jackpot.de
+0.0.0.0 events-analytics.hotstar.com
 0.0.0.0 events-collector-api.viacom.tech
 0.0.0.0 events-collector.spot.im
 0.0.0.0 events-drcn.op.dbankcloud.cn
@@ -4584,7 +4596,6 @@
 0.0.0.0 fido.xhamster.com
 0.0.0.0 figpii.com
 0.0.0.0 filament-stats.herokuapp.com
-0.0.0.0 filebulldog.com
 0.0.0.0 fileshareengine.com
 0.0.0.0 filitrac.com
 0.0.0.0 finaloptics.com
@@ -4679,6 +4690,7 @@
 0.0.0.0 freeweblogger.com
 0.0.0.0 freshatl.azurewebsites.net
 0.0.0.0 freshcounter.com
+0.0.0.0 freshoutlook.net
 0.0.0.0 fresnel-events.vimeocdn.com
 0.0.0.0 friendbuy.com
 0.0.0.0 friendlyfold.com
@@ -5080,6 +5092,7 @@
 0.0.0.0 horse.zwei-bags.com
 0.0.0.0 host-tracker.com
 0.0.0.0 hostcontent.live
+0.0.0.0 hosted.stats.com.edgesuite.net
 0.0.0.0 hostip.info
 0.0.0.0 hotjar.com
 0.0.0.0 hotjar.io
@@ -5143,6 +5156,7 @@
 0.0.0.0 idsmodules.com
 0.0.0.0 idstatus.sky.com
 0.0.0.0 igodigital.com
+0.0.0.0 igrid.org
 0.0.0.0 iguana.delbaoliveira.com
 0.0.0.0 iguazu.doordash.com
 0.0.0.0 ihi.flowplayer.com
@@ -5574,6 +5588,7 @@
 0.0.0.0 load.sstrk.green-acres.co.uk
 0.0.0.0 loantrck.com
 0.0.0.0 loc.sexymilfspics.com
+0.0.0.0 local-analytics.uberinternal.com
 0.0.0.0 locate.pricespider.com
 0.0.0.0 lockview.cn
 0.0.0.0 locust.ausrebellion.earth
@@ -6052,11 +6067,13 @@
 0.0.0.0 metrics.accuweather.com
 0.0.0.0 metrics.adelaidenow.com.au
 0.0.0.0 metrics.aetn.com
+0.0.0.0 metrics.al.com
 0.0.0.0 metrics.aohostels.com
 0.0.0.0 metrics.apartments.com
 0.0.0.0 metrics.armstrongceilings.com
 0.0.0.0 metrics.asos.com
 0.0.0.0 metrics.atlascopco.com
+0.0.0.0 metrics.att.com
 0.0.0.0 metrics.audius.co
 0.0.0.0 metrics.aviasales.ru
 0.0.0.0 metrics.baitoru.com
@@ -6144,6 +6161,7 @@
 0.0.0.0 metrics.ktvb.com
 0.0.0.0 metrics.labcorp.com
 0.0.0.0 metrics.landolakes.com
+0.0.0.0 metrics.lhj.com
 0.0.0.0 metrics.li
 0.0.0.0 metrics.ma500.co.uk
 0.0.0.0 metrics.makemytrip.com
@@ -6166,6 +6184,7 @@
 0.0.0.0 metrics.nrma.com.au
 0.0.0.0 metrics.onewegg.com
 0.0.0.0 metrics.onshape.com
+0.0.0.0 metrics.oregonlive.com
 0.0.0.0 metrics.pacsun.com
 0.0.0.0 metrics.penton.com
 0.0.0.0 metrics.pepboys.com
@@ -6202,6 +6221,7 @@
 0.0.0.0 metrics.thefa.com
 0.0.0.0 metrics.thelott.com
 0.0.0.0 metrics.thenation.com
+0.0.0.0 metrics.theweathernetwork.com
 0.0.0.0 metrics.three.co.uk
 0.0.0.0 metrics.ticketmaster.com
 0.0.0.0 metrics.timewarnercable.com
@@ -6375,6 +6395,7 @@
 0.0.0.0 mtrace.qq.com
 0.0.0.0 mule.caddyserver.com
 0.0.0.0 mule.pricelessai.com
+0.0.0.0 muleoutlaw.com
 0.0.0.0 multicounter.de
 0.0.0.0 multifbpixels.website
 0.0.0.0 mushroomgods.com
@@ -7649,6 +7670,7 @@
 0.0.0.0 sdiapi.com
 0.0.0.0 sdk.51.la
 0.0.0.0 sdk.appsflyer.com
+0.0.0.0 sdk.stat.foreign.nearme.com.cn
 0.0.0.0 sdqoi2d.com
 0.0.0.0 sdrive.skoda-auto.com
 0.0.0.0 sea-nov-1.com
@@ -7733,6 +7755,7 @@
 0.0.0.0 sessioncam.com
 0.0.0.0 sessions.embeddables.com
 0.0.0.0 sessionstack.com
+0.0.0.0 settings-analytics.hotstar.com
 0.0.0.0 sexystat.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sfcv.chinavi-shop.jp
@@ -8794,6 +8817,8 @@
 0.0.0.0 stat-ssl.tabelog.com
 0.0.0.0 stat-ssl.xn--pckua2a7gp15o89zb.com
 0.0.0.0 stat-track.com
+0.0.0.0 stat-y.xywy.com
+0.0.0.0 stat-z.xywy.com
 0.0.0.0 stat.24liveplus.com
 0.0.0.0 stat.4u.pl
 0.0.0.0 stat.5-tv.ru
@@ -8923,6 +8948,7 @@
 0.0.0.0 stats.avito.ru
 0.0.0.0 stats.aztechsol.com
 0.0.0.0 stats.badcode.be
+0.0.0.0 stats.becu.org
 0.0.0.0 stats.betternet.de
 0.0.0.0 stats.big-boards.com
 0.0.0.0 stats.bitgravity.com
@@ -8974,6 +9000,7 @@
 0.0.0.0 stats.externulls.com
 0.0.0.0 stats.fairmont.com
 0.0.0.0 stats.fangstrapport.se
+0.0.0.0 stats.fastcompany.com
 0.0.0.0 stats.fifthstarlabs.io
 0.0.0.0 stats.firedrive.com
 0.0.0.0 stats.flixcloud.cc
@@ -8987,6 +9014,7 @@
 0.0.0.0 stats.gateio.ch
 0.0.0.0 stats.getaim.org
 0.0.0.0 stats.gifs.com
+0.0.0.0 stats.gioneemobile.net
 0.0.0.0 stats.grafana.org
 0.0.0.0 stats.greenparty.org.uk
 0.0.0.0 stats.habr.com
@@ -8998,6 +9026,7 @@
 0.0.0.0 stats.hot.com
 0.0.0.0 stats.how.wtf
 0.0.0.0 stats.hstatic.net
+0.0.0.0 stats.huuuge.net
 0.0.0.0 stats.ibtimes.co.in
 0.0.0.0 stats.ibtimes.co.uk
 0.0.0.0 stats.img2go.com
@@ -9033,6 +9062,7 @@
 0.0.0.0 stats.mos.ru
 0.0.0.0 stats.mpthemes.net
 0.0.0.0 stats.museumderdinge.de
+0.0.0.0 stats.myibtimes.com
 0.0.0.0 stats.nebula.fi
 0.0.0.0 stats.netbopdev.co.uk
 0.0.0.0 stats.newsweek.com
@@ -9088,6 +9118,7 @@
 0.0.0.0 stats.tehila.gov.il
 0.0.0.0 stats.temptcdn.com
 0.0.0.0 stats.tib1848ev.de
+0.0.0.0 stats.ultimate-webservices.com
 0.0.0.0 stats.united-domains.de
 0.0.0.0 stats.unsere-zeit.de
 0.0.0.0 stats.us-light-edge.com
@@ -9804,6 +9835,7 @@
 0.0.0.0 track.iegcom.com
 0.0.0.0 track.juno.com
 0.0.0.0 track.kiafudousan.com
+0.0.0.0 track.knlob.com
 0.0.0.0 track.kueez.com
 0.0.0.0 track.kyna.vn
 0.0.0.0 track.kyoads.com
@@ -9940,6 +9972,7 @@
 0.0.0.0 tracker.multisearch.io
 0.0.0.0 tracker.myth.dev
 0.0.0.0 tracker.nbcuas.com
+0.0.0.0 tracker.netklix.com
 0.0.0.0 tracker.oval.id
 0.0.0.0 tracker.phunusuckhoe.vn
 0.0.0.0 tracker.phunuvagiadinh.vn
@@ -9970,6 +10003,7 @@
 0.0.0.0 tracker.uprinting.com
 0.0.0.0 tracker.vneconomy.vn
 0.0.0.0 tracker.wigzopush.com
+0.0.0.0 tracker.winudf.com
 0.0.0.0 tracker.wordstream.com
 0.0.0.0 tracker.wpserveur.net
 0.0.0.0 tracker.xgen.dev
@@ -9998,6 +10032,7 @@
 0.0.0.0 tracking-secure.csob.cz
 0.0.0.0 tracking-web.smobgame.com
 0.0.0.0 tracking.adalyser.com
+0.0.0.0 tracking.admarketplace.net.edgekey.net
 0.0.0.0 tracking.adp.com
 0.0.0.0 tracking.adweb.co.kr
 0.0.0.0 tracking.aegpresents.com
@@ -10282,6 +10317,7 @@
 0.0.0.0 truehits3.gits.net.th
 0.0.0.0 truenat.bid
 0.0.0.0 trueroas.io
+0.0.0.0 truescuba.com
 0.0.0.0 trueselfkeys.com
 0.0.0.0 trugaze.io
 0.0.0.0 trust.titanhq.com
@@ -10708,6 +10744,7 @@
 0.0.0.0 webvisor.ru
 0.0.0.0 wecantrack.com
 0.0.0.0 weligillysies.com
+0.0.0.0 wentasunder.com
 0.0.0.0 westsideglobe.com
 0.0.0.0 wf.typesquare.com
 0.0.0.0 wgs.wgs-static.com

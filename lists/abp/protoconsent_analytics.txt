@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (curated - high-confidence sources)
-! Version: 2026-12-21
-! Last modified: 2026-12-21T07:23:53.613Z
-! Entries: 14912
+! Version: 2026-12-22
+! Last modified: 2026-12-22T07:39:40.404Z
+! Entries: 14949
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -1426,6 +1426,7 @@
 ||abt.nike.com^$third-party
 ||abt.s3.yandex.net^$third-party
 ||abtasty.com^$third-party
+||abtesting.roblox.com^$third-party
 ||ac-3.mix.tokyo^$third-party
 ||ac-ebis-otrk.usen.com^$third-party
 ||ac-ebis-uhome.usen.com^$third-party
@@ -1566,6 +1567,8 @@
 ||aditude.cloud^$third-party
 ||adktracking-1671721947.eu-west-3.elb.amazonaws.com^$third-party
 ||adlc-exchange.toast.com^$third-party
+||adlog.foxitcloud.com^$third-party
+||adlog.ifood.tv^$third-party
 ||adlog.vivo.com.cn^$third-party
 ||adlpo.com^$third-party
 ||admantx.com^$third-party
@@ -1749,6 +1752,7 @@
 ||amazingcounters.com^$third-party
 ||amc.yandex.ru^$third-party
 ||amcdn.vn^$third-party
+||amd-athena-rs-install-logs.s3.amazonaws.com^$third-party
 ||amethyst.6pm.com^$third-party
 ||amethyst.zappos.com^$third-party
 ||ametrics.lumen.com^$third-party
@@ -2052,6 +2056,7 @@
 ||analytics.foresee.com^$third-party
 ||analytics.formstack.com^$third-party
 ||analytics.foroslens.gr^$third-party
+||analytics.fosrv.com^$third-party
 ||analytics.freemake.com^$third-party
 ||analytics.freetubeapp.io^$third-party
 ||analytics.fridaysforfuture.berlin^$third-party
@@ -2121,6 +2126,7 @@
 ||analytics.jazel.net^$third-party
 ||analytics.jodelapis.com^$third-party
 ||analytics.jst.ai^$third-party
+||analytics.jumboprivacy.com^$third-party
 ||analytics.junia.ai^$third-party
 ||analytics.kaggle.io^$third-party
 ||analytics.kaltura.com^$third-party
@@ -2142,6 +2148,7 @@
 ||analytics.lekumo.jp^$third-party
 ||analytics.lendio.com^$third-party
 ||analytics.lexisnexisrisk.com^$third-party
+||analytics.libertymutual.com.edgekey.net^$third-party
 ||analytics.liine.com^$third-party
 ||analytics.live.com^$third-party
 ||analytics.liveact.cri-mw.jp^$third-party
@@ -2236,6 +2243,7 @@
 ||analytics.plex.tv^$third-party
 ||analytics.pnc.com^$third-party
 ||analytics.poferries.com^$third-party
+||analytics.pokki.com^$third-party
 ||analytics.polymarkt.de^$third-party
 ||analytics.pop2watch.com^$third-party
 ||analytics.popita.fr^$third-party
@@ -2249,6 +2257,7 @@
 ||analytics.propensity.com^$third-party
 ||analytics.prosites.com^$third-party
 ||analytics.proxer.me^$third-party
+||analytics.publitas.com^$third-party
 ||analytics.purelovers.com^$third-party
 ||analytics.pyksid.com^$third-party
 ||analytics.python.org^$third-party
@@ -2980,7 +2989,6 @@
 ||botdetector.ru^$third-party
 ||botfaqtor.ru^$third-party
 ||botsvisit.com^$third-party
-||bouncepilot.com^$third-party
 ||boundlessargument.com^$third-party
 ||bowlershut.com^$third-party
 ||boxandcover.com^$third-party
@@ -3312,6 +3320,7 @@
 ||clouderrorreporting.googleapis.com^$third-party
 ||cloudflareinsights.com^$third-party
 ||cloudfront-labs.amazonaws.com^$third-party
+||clovehall.com^$third-party
 ||clownfish.elihorne.com^$third-party
 ||clownfish.onvard.de^$third-party
 ||clownfish.philipkiely.com^$third-party
@@ -3369,6 +3378,7 @@
 ||coldcallpro.com^$third-party
 ||collect-v6.51.la^$third-party
 ||collect.adplogger.no^$third-party
+||collect.adsorb.com^$third-party
 ||collect.alphastream.io^$third-party
 ||collect.analyse.lnearn.com^$third-party
 ||collect.asics.com^$third-party
@@ -4225,6 +4235,7 @@
 ||ebis.yumeyakata.com^$third-party
 ||ebisfracora.fracora.com^$third-party
 ||ec-concier.com^$third-party
+||ec.moengage.com^$third-party
 ||ec.thredup.com^$third-party
 ||ec.walkme.com^$third-party
 ||echoturkey.com^$third-party
@@ -4411,6 +4422,7 @@
 ||eventlog.chatlead.com^$third-party
 ||eventlog.gryphline.com^$third-party
 ||eventlog.jackpot.de^$third-party
+||events-analytics.hotstar.com^$third-party
 ||events-collector-api.viacom.tech^$third-party
 ||events-collector.spot.im^$third-party
 ||events-drcn.op.dbankcloud.cn^$third-party
@@ -4585,7 +4597,6 @@
 ||fido.xhamster.com^$third-party
 ||figpii.com^$third-party
 ||filament-stats.herokuapp.com^$third-party
-||filebulldog.com^$third-party
 ||fileshareengine.com^$third-party
 ||filitrac.com^$third-party
 ||finaloptics.com^$third-party
@@ -4680,6 +4691,7 @@
 ||freeweblogger.com^$third-party
 ||freshatl.azurewebsites.net^$third-party
 ||freshcounter.com^$third-party
+||freshoutlook.net^$third-party
 ||fresnel-events.vimeocdn.com^$third-party
 ||friendbuy.com^$third-party
 ||friendlyfold.com^$third-party
@@ -5081,6 +5093,7 @@
 ||horse.zwei-bags.com^$third-party
 ||host-tracker.com^$third-party
 ||hostcontent.live^$third-party
+||hosted.stats.com.edgesuite.net^$third-party
 ||hostip.info^$third-party
 ||hotjar.com^$third-party
 ||hotjar.io^$third-party
@@ -5144,6 +5157,7 @@
 ||idsmodules.com^$third-party
 ||idstatus.sky.com^$third-party
 ||igodigital.com^$third-party
+||igrid.org^$third-party
 ||iguana.delbaoliveira.com^$third-party
 ||iguazu.doordash.com^$third-party
 ||ihi.flowplayer.com^$third-party
@@ -5575,6 +5589,7 @@
 ||load.sstrk.green-acres.co.uk^$third-party
 ||loantrck.com^$third-party
 ||loc.sexymilfspics.com^$third-party
+||local-analytics.uberinternal.com^$third-party
 ||locate.pricespider.com^$third-party
 ||lockview.cn^$third-party
 ||locust.ausrebellion.earth^$third-party
@@ -6053,11 +6068,13 @@
 ||metrics.accuweather.com^$third-party
 ||metrics.adelaidenow.com.au^$third-party
 ||metrics.aetn.com^$third-party
+||metrics.al.com^$third-party
 ||metrics.aohostels.com^$third-party
 ||metrics.apartments.com^$third-party
 ||metrics.armstrongceilings.com^$third-party
 ||metrics.asos.com^$third-party
 ||metrics.atlascopco.com^$third-party
+||metrics.att.com^$third-party
 ||metrics.audius.co^$third-party
 ||metrics.aviasales.ru^$third-party
 ||metrics.baitoru.com^$third-party
@@ -6145,6 +6162,7 @@
 ||metrics.ktvb.com^$third-party
 ||metrics.labcorp.com^$third-party
 ||metrics.landolakes.com^$third-party
+||metrics.lhj.com^$third-party
 ||metrics.li^$third-party
 ||metrics.ma500.co.uk^$third-party
 ||metrics.makemytrip.com^$third-party
@@ -6167,6 +6185,7 @@
 ||metrics.nrma.com.au^$third-party
 ||metrics.onewegg.com^$third-party
 ||metrics.onshape.com^$third-party
+||metrics.oregonlive.com^$third-party
 ||metrics.pacsun.com^$third-party
 ||metrics.penton.com^$third-party
 ||metrics.pepboys.com^$third-party
@@ -6203,6 +6222,7 @@
 ||metrics.thefa.com^$third-party
 ||metrics.thelott.com^$third-party
 ||metrics.thenation.com^$third-party
+||metrics.theweathernetwork.com^$third-party
 ||metrics.three.co.uk^$third-party
 ||metrics.ticketmaster.com^$third-party
 ||metrics.timewarnercable.com^$third-party
@@ -6376,6 +6396,7 @@
 ||mtrace.qq.com^$third-party
 ||mule.caddyserver.com^$third-party
 ||mule.pricelessai.com^$third-party
+||muleoutlaw.com^$third-party
 ||multicounter.de^$third-party
 ||multifbpixels.website^$third-party
 ||mushroomgods.com^$third-party
@@ -7650,6 +7671,7 @@
 ||sdiapi.com^$third-party
 ||sdk.51.la^$third-party
 ||sdk.appsflyer.com^$third-party
+||sdk.stat.foreign.nearme.com.cn^$third-party
 ||sdqoi2d.com^$third-party
 ||sdrive.skoda-auto.com^$third-party
 ||sea-nov-1.com^$third-party
@@ -7734,6 +7756,7 @@
 ||sessioncam.com^$third-party
 ||sessions.embeddables.com^$third-party
 ||sessionstack.com^$third-party
+||settings-analytics.hotstar.com^$third-party
 ||sexystat.com^$third-party
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com^$third-party
 ||sfcv.chinavi-shop.jp^$third-party
@@ -8795,6 +8818,8 @@
 ||stat-ssl.tabelog.com^$third-party
 ||stat-ssl.xn--pckua2a7gp15o89zb.com^$third-party
 ||stat-track.com^$third-party
+||stat-y.xywy.com^$third-party
+||stat-z.xywy.com^$third-party
 ||stat.24liveplus.com^$third-party
 ||stat.4u.pl^$third-party
 ||stat.5-tv.ru^$third-party
@@ -8924,6 +8949,7 @@
 ||stats.avito.ru^$third-party
 ||stats.aztechsol.com^$third-party
 ||stats.badcode.be^$third-party
+||stats.becu.org^$third-party
 ||stats.betternet.de^$third-party
 ||stats.big-boards.com^$third-party
 ||stats.bitgravity.com^$third-party
@@ -8975,6 +9001,7 @@
 ||stats.externulls.com^$third-party
 ||stats.fairmont.com^$third-party
 ||stats.fangstrapport.se^$third-party
+||stats.fastcompany.com^$third-party
 ||stats.fifthstarlabs.io^$third-party
 ||stats.firedrive.com^$third-party
 ||stats.flixcloud.cc^$third-party
@@ -8988,6 +9015,7 @@
 ||stats.gateio.ch^$third-party
 ||stats.getaim.org^$third-party
 ||stats.gifs.com^$third-party
+||stats.gioneemobile.net^$third-party
 ||stats.grafana.org^$third-party
 ||stats.greenparty.org.uk^$third-party
 ||stats.habr.com^$third-party
@@ -8999,6 +9027,7 @@
 ||stats.hot.com^$third-party
 ||stats.how.wtf^$third-party
 ||stats.hstatic.net^$third-party
+||stats.huuuge.net^$third-party
 ||stats.ibtimes.co.in^$third-party
 ||stats.ibtimes.co.uk^$third-party
 ||stats.img2go.com^$third-party
@@ -9034,6 +9063,7 @@
 ||stats.mos.ru^$third-party
 ||stats.mpthemes.net^$third-party
 ||stats.museumderdinge.de^$third-party
+||stats.myibtimes.com^$third-party
 ||stats.nebula.fi^$third-party
 ||stats.netbopdev.co.uk^$third-party
 ||stats.newsweek.com^$third-party
@@ -9089,6 +9119,7 @@
 ||stats.tehila.gov.il^$third-party
 ||stats.temptcdn.com^$third-party
 ||stats.tib1848ev.de^$third-party
+||stats.ultimate-webservices.com^$third-party
 ||stats.united-domains.de^$third-party
 ||stats.unsere-zeit.de^$third-party
 ||stats.us-light-edge.com^$third-party
@@ -9805,6 +9836,7 @@
 ||track.iegcom.com^$third-party
 ||track.juno.com^$third-party
 ||track.kiafudousan.com^$third-party
+||track.knlob.com^$third-party
 ||track.kueez.com^$third-party
 ||track.kyna.vn^$third-party
 ||track.kyoads.com^$third-party
@@ -9941,6 +9973,7 @@
 ||tracker.multisearch.io^$third-party
 ||tracker.myth.dev^$third-party
 ||tracker.nbcuas.com^$third-party
+||tracker.netklix.com^$third-party
 ||tracker.oval.id^$third-party
 ||tracker.phunusuckhoe.vn^$third-party
 ||tracker.phunuvagiadinh.vn^$third-party
@@ -9971,6 +10004,7 @@
 ||tracker.uprinting.com^$third-party
 ||tracker.vneconomy.vn^$third-party
 ||tracker.wigzopush.com^$third-party
+||tracker.winudf.com^$third-party
 ||tracker.wordstream.com^$third-party
 ||tracker.wpserveur.net^$third-party
 ||tracker.xgen.dev^$third-party
@@ -9999,6 +10033,7 @@
 ||tracking-secure.csob.cz^$third-party
 ||tracking-web.smobgame.com^$third-party
 ||tracking.adalyser.com^$third-party
+||tracking.admarketplace.net.edgekey.net^$third-party
 ||tracking.adp.com^$third-party
 ||tracking.adweb.co.kr^$third-party
 ||tracking.aegpresents.com^$third-party
@@ -10283,6 +10318,7 @@
 ||truehits3.gits.net.th^$third-party
 ||truenat.bid^$third-party
 ||trueroas.io^$third-party
+||truescuba.com^$third-party
 ||trueselfkeys.com^$third-party
 ||trugaze.io^$third-party
 ||trust.titanhq.com^$third-party
@@ -10709,6 +10745,7 @@
 ||webvisor.ru^$third-party
 ||wecantrack.com^$third-party
 ||weligillysies.com^$third-party
+||wentasunder.com^$third-party
 ||westsideglobe.com^$third-party
 ||wf.typesquare.com^$third-party
 ||wgs.wgs-static.com^$third-party
