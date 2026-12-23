@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Analytics Extended
 ! Description: Measurement, statistics and usage analytics, even when not directly linked to marketing (extended - all sources)
-! Version: 2026-12-22
-! Last modified: 2026-12-22T07:39:40.404Z
-! Entries: 165842
+! Version: 2026-12-23
+! Last modified: 2026-12-23T07:22:43.284Z
+! Entries: 165851
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -22144,12 +22144,14 @@
 ||auto.boostpouchco.com^$third-party
 ||auto.econmailer.com^$third-party
 ||autoaffiliatenetwork.com^$third-party
+||autoanew.com^$third-party
 ||autoappearancetraining.com^$third-party
 ||autoaudience.com^$third-party
 ||autoaudiencenetwork.com^$third-party
 ||autobloglicensing.com^$third-party
 ||autoclubgroup.tt.omtrdc.net^$third-party
 ||autocounter.idealmedia.io^$third-party
+||autoeffort.com^$third-party
 ||autoid.com^$third-party
 ||autoimmunity.thermo.com^$third-party
 ||autoimmunity.thermofisher.com^$third-party
@@ -22174,6 +22176,7 @@
 ||automotive.balluff.com^$third-party
 ||autonavi.com^$third-party
 ||autonomous-analytics-qffztaoryq-uc.a.run.app^$third-party
+||autoowns.com^$third-party
 ||autoretain.com^$third-party
 ||autoshun.org^$third-party
 ||autotrack.ebay.at^$third-party
@@ -28632,6 +28635,7 @@
 ||cohbjtqd.parfium.bg^$third-party
 ||cohesion.bankrate.com^$third-party
 ||cohesionapps.com^$third-party
+||cohesivemind.com^$third-party
 ||cohfp.chairish.com^$third-party
 ||coikujte.g-heat.com^$third-party
 ||coin-have.com^$third-party
@@ -39251,6 +39255,7 @@
 ||dog.rejuvenateyouohio.com^$third-party
 ||dog.streameon.com^$third-party
 ||dogcollarfavourbluff.com^$third-party
+||doghunter.net^$third-party
 ||dogo.intel.cn^$third-party
 ||dogo.intel.co.jp^$third-party
 ||dogo.intel.co.kr^$third-party
@@ -44667,6 +44672,7 @@
 ||flagcounter.com^$third-party
 ||flaghit.com^$third-party
 ||flags.es^$third-party
+||flagsflyforever.com^$third-party
 ||flagship.io^$third-party
 ||flakyfeast.com^$third-party
 ||flamingo.abihome.de^$third-party
@@ -100464,7 +100470,6 @@
 ||referer.org^$third-party
 ||referer.pixplug.in^$third-party
 ||referforex.com^$third-party
-||refericon.pl^$third-party
 ||referralfetch.herokuapp.com^$third-party
 ||referralmagic.co^$third-party
 ||referralrock.com^$third-party
@@ -161739,6 +161744,8 @@
 ||app.posthog.com/static/recorder-v2.js^
 ||app.qualified.com/*/sentry/^
 ||app.qualified.com/*/visitor_events^
+||app.refericon.pl/api/campaigns/*/event^
+||app.refericon.pl/api/campaigns/*/visit^
 ||app.revenuehero.io/logs/ingest^
 ||app.smartemailing.cz/js/tracking/tracker.js^
 ||app.tag-plus.com/ja/api/v1/unison_planet/heat_map^
@@ -161809,6 +161816,7 @@
 ||assets.engoo-static.com/tracking.js^
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.^
 ||assets.jimstatic.com/at.js^
+||assets.mailerlite.com/jsonp/*/track-view^
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-^
 ||assets.minutemediacdn.com/mm-cwv-tracker/^
 ||assets.moneymade.io/js/fp.min.js^
@@ -162493,6 +162501,7 @@
 ||deine-tierwelt.de/ajax/responsive/stats.php?^
 ||dejure.org/cgi-bin/sitzung.fcgi?^
 ||delfi.lv/t/p.js^
+||delivery.consentmanager.net/delivery/consent.php?id=^
 ||delivery.satr.jp/event/^
 ||deliveryrank.com/drapp070eb2deb1932e2101e6.js^
 ||delivra.com/tracking/^
