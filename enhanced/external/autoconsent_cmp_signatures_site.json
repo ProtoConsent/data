@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "type": "cmp_site",
-  "generated": "2026-12-22T10:45:25.968Z",
+  "generated": "2026-12-23T10:52:02.697Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "faaad5a91a2f03e7",
+  "autoconsent_tree_hash": "ede356cc23e078ea",
   "cmp_count": 860,
   "signatures": {
     "123inkt": {
@@ -160,6 +160,20 @@
           "tws-accept-cookies #consentAllButton"
         ]
       }
+    },
+    "abt_com": {
+      "selector": "#privacy-act-overlay",
+      "detectors": {
+        "present": [
+          "#privacy-act-overlay"
+        ],
+        "showing": [
+          "#privacy-act-overlay"
+        ]
+      },
+      "domains": [
+        "abt.com"
+      ]
     },
     "acceptcookiebox": {
       "selector": "div[id$=\"_cookie_box\"]:has(a[onclick^=\"accept_\"][onclick*=\"_cookie_box()\"])",
@@ -2944,6 +2958,17 @@
         ],
         "showing": [
           "div[role=\"dialog\"][aria-label=\"Cookie settings\"]"
+        ]
+      }
+    },
+    "chinaairlines": {
+      "selector": "[role=dialog]:has(button[aria-expanded]):has(input[type=checkbox][aria-readonly=true]:disabled)",
+      "detectors": {
+        "present": [
+          "[role=dialog]:has(button[aria-expanded]):has(input[type=checkbox][aria-readonly=true]:disabled)"
+        ],
+        "showing": [
+          "[role=dialog]:has(button[aria-expanded]):has(input[type=checkbox][aria-readonly=true]:disabled)"
         ]
       }
     },
@@ -9611,29 +9636,6 @@
       "domains": [
         "kangurmat.pl"
       ]
-    },
-    "kartverket": {
-      "selector": "#root > .chakra-stack:has(> div > p > a[href=\"/cookies\"])",
-      "detectors": {
-        "present": [
-          "button[aria-label^=\"Tilpass informasjonskap\"]"
-        ],
-        "showing": [
-          "button[aria-label^=\"Tilpass informasjonskap\"]"
-        ]
-      }
-    },
-    "kasperskycookiesnotification": {
-      "selector": ".gdprPopup:has(> .gdprPopupContainer > .gdprButton)",
-      "detectors": {
-        "present": [
-          "script#kasp-cookie-alert-js",
-          ".gdprPopup > .gdprPopupContainer > .gdprButton"
-        ],
-        "showing": [
-          ".gdprPopup > .gdprPopupContainer > .gdprButton"
-        ]
-      }
     },
     "klaro": {
       "selector": ".klaro",
