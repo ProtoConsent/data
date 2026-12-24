@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-14",
-  "generated": "2026-12-14T19:59:48.527Z",
+  "version": "2026-12-24",
+  "generated": "2026-12-24T10:54:25.990Z",
   "type": "tracking_params_sites",
   "domain_count": 1013,
-  "param_count": 2051,
+  "param_count": 2052,
   "sites": {
     "homes.co.jp": [
       "referral_content"
@@ -428,6 +428,7 @@
     "github.com": [
       "email_source",
       "email_token",
+      "notification_id",
       "ref_cta",
       "ref_loc",
       "ref_page",

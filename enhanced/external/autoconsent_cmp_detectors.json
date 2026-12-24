@@ -1,9 +1,9 @@
 {
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "type": "cmp_detectors",
-  "generated": "2026-12-23T10:52:02.709Z",
+  "generated": "2026-12-24T10:54:25.701Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "ede356cc23e078ea",
+  "autoconsent_tree_hash": "b27680b2a7316cb1",
   "cmp_count": 995,
   "detectors": {
     "123inkt": {
@@ -1870,14 +1870,6 @@
         "#cconsent-bar:not(.ccb--hidden) .consent-give, #cconsent-modal.ccm--visible #ccm__footer__consent-modal-submit"
       ]
     },
-    "brandfetch": {
-      "present": [
-        "[role='dialog'][aria-label='Cookie preferences']"
-      ],
-      "showing": [
-        "[role='dialog'][aria-label='Cookie preferences']"
-      ]
-    },
     "brandsforstudents_ch": {
       "present": [
         ".cookiebanner-container [data-test=adjust-cookies]"
@@ -3382,6 +3374,14 @@
         "xpath///div[contains(@class,'cookie-box__in')]//*[contains(concat(' ',normalize-space(@class),' '),' cookie-box__btn ')][normalize-space()='同意' or normalize-space()='同意する']"
       ]
     },
+    "cookieboxppaccepted": {
+      "present": [
+        "#cookie-box #cookie_box_accept_button"
+      ],
+      "showing": [
+        "#cookie-box:has(#cookie_box_accept_button)"
+      ]
+    },
     "cookiebuttonbasic": {
       "present": [
         ".cookie-container #cookie-button-basic"
@@ -4267,6 +4267,14 @@
       ],
       "showing": [
         ".cb_privacy_options"
+      ]
+    },
+    "culturealberta": {
+      "present": [
+        "xpath///div[contains(@class, 'fixed')][.//a[@href='/privacy-policy']][.//button[normalize-space(.)='Decline']]"
+      ],
+      "showing": [
+        "xpath///div[contains(@class, 'fixed')][.//a[@href='/privacy-policy']][.//button[normalize-space(.)='Decline']]"
       ]
     },
     "curseforge": {
@@ -7487,6 +7495,14 @@
         ".base-footer > .cookie-policy"
       ]
     },
+    "imyfonecmp": {
+      "present": [
+        ".cookie_policy_cmp .cookie-btn-setting"
+      ],
+      "showing": [
+        ".cookie_policy_cmp"
+      ]
+    },
     "in2cookiemodal": {
       "present": [
         "[data-in2-modal-root-node]"
@@ -8281,25 +8297,6 @@
       ],
       "showing": [
         ".content-container.gdpr-banner, .content-container.non-gdpr-banner"
-      ]
-    },
-    "kapeusercentrics": {
-      "present": [
-        "#shadowHost"
-      ],
-      "showing": [
-        "#shadowHost"
-      ]
-    },
-    "kartotekaonline_pl": {
-      "present": [
-        "xpath///div[contains(@class, 'ui-pnotify ')][.//h4[contains(., 'plikach cookies')]]"
-      ],
-      "showing": [
-        "xpath///div[contains(@class, 'ui-pnotify ')][.//h4[contains(., 'plikach cookies')]]"
-      ],
-      "domains": [
-        "kartotekaonline.pl"
       ]
     },
     "klaro": {

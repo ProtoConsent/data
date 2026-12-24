@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-23",
+  "version": "2026-12-24",
   "type": "cmp_site",
-  "generated": "2026-12-23T10:52:02.697Z",
+  "generated": "2026-12-24T10:54:25.689Z",
   "source": "Autoconsent (duckduckgo/autoconsent) MPL-2.0",
-  "autoconsent_tree_hash": "ede356cc23e078ea",
-  "cmp_count": 860,
+  "autoconsent_tree_hash": "b27680b2a7316cb1",
+  "cmp_count": 862,
   "signatures": {
     "123inkt": {
       "selector": ".c-simple-popup:has(.c-cookie-popup)",
@@ -4016,6 +4016,17 @@
       "domains": [
         "cookiebot.be"
       ]
+    },
+    "cookieboxppaccepted": {
+      "selector": "#cookie-box:has(#cookie_box_accept_button)",
+      "detectors": {
+        "present": [
+          "#cookie-box #cookie_box_accept_button"
+        ],
+        "showing": [
+          "#cookie-box:has(#cookie_box_accept_button)"
+        ]
+      }
     },
     "cookiebuttonbasic": {
       "selector": ".cookie-container:has(#cookie-button-basic)",
@@ -8712,6 +8723,17 @@
         ],
         "showing": [
           ".base-footer > .cookie-policy"
+        ]
+      }
+    },
+    "imyfonecmp": {
+      "selector": ".cookie_policy_cmp",
+      "detectors": {
+        "present": [
+          ".cookie_policy_cmp .cookie-btn-setting"
+        ],
+        "showing": [
+          ".cookie_policy_cmp"
         ]
       }
     },
