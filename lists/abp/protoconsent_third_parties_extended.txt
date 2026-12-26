@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Third Parties Extended
 ! Description: Sharing or combining data with third parties, partners or group companies beyond the core service (extended - all sources)
-! Version: 2026-12-22
-! Last modified: 2026-12-22T07:39:40.404Z
-! Entries: 879
+! Version: 2026-12-26
+! Last modified: 2026-12-26T07:24:00.220Z
+! Entries: 880
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
 !
@@ -686,6 +686,7 @@
 ||api.getdrip.com/^
 ||api.sided.co/embed/registerDebateEvent^
 ||api.sided.co/embed/updateSession^
+||api.tagembed.com/embed/log-uri^
 ||apis.google.com/js/platform.js^
 ||apis.google.com/js/plusone.js^
 ||app.getbeamer.com/js/^

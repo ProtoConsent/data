@@ -1,7 +1,7 @@
 {
   "name": "ProtoConsent Third Parties Extended",
-  "version": "2026-12-22",
-  "generated": "2026-12-22T07:39:40.404Z",
+  "version": "2026-12-26",
+  "generated": "2026-12-26T07:24:00.220Z",
   "description": "Sharing or combining data with third parties, partners or group companies beyond the core service (extended - all sources)",
   "homepage": "https://github.com/ProtoConsent/data",
   "license": "GPL-3.0-or-later",
@@ -688,6 +688,7 @@
     "||api.getdrip.com/",
     "||api.sided.co/embed/registerDebateEvent",
     "||api.sided.co/embed/updateSession",
+    "||api.tagembed.com/embed/log-uri",
     "||apis.google.com/js/platform.js",
     "||apis.google.com/js/plusone.js",
     "||app.getbeamer.com/js/",
@@ -889,5 +890,5 @@
     "||youtube.com/subscribe_widget",
     "||zextit.com/partners/"
   ],
-  "path_count": 207
+  "path_count": 208
 }
