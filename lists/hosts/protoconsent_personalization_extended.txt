@@ -1,7 +1,7 @@
 # Title: ProtoConsent Personalization Extended
 # Description: Content/UX personalization, recommendations, profiling and behavioural A/B testing (extended - all sources)
-# Version: 2026-12-11
-# Last modified: 2026-12-11T16:31:32.240Z
+# Version: 2026-12-28
+# Last modified: 2026-12-28T08:19:31.188Z
 # Entries: 411
 # Homepage: https://github.com/ProtoConsent/data
 # License: GPL-3.0-or-later
@@ -278,6 +278,7 @@
 0.0.0.0 idsync.rlcdn.com
 0.0.0.0 image.richrelevance.com
 0.0.0.0 immediatemedia.amp.permutive.com
+0.0.0.0 indrive-api.exponea.com
 0.0.0.0 integration.richrelevance.com
 0.0.0.0 integration2tracksdk-stg.optimove.net
 0.0.0.0 integration6atracksdk-stg.optimove.net
@@ -382,7 +383,6 @@
 0.0.0.0 static.audience.media
 0.0.0.0 static.mediarithmics.com
 0.0.0.0 static.scarabresearch.com
-0.0.0.0 stats.sirdata.com
 0.0.0.0 stats.sirdata.eu
 0.0.0.0 suite61.emarsys.net
 0.0.0.0 superficial.crwdcntrl.net

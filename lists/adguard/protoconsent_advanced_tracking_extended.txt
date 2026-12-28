@@ -2,7 +2,7 @@
 ! Description: Advanced or non-cookie techniques to identify or track devices across sites or sessions (extended - all sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-27T07:23:17.114Z
+! Last modified: 2026-12-28T08:19:31.188Z
 ! Format: AdGuard
 ! Entries: 11110
 !
@@ -1919,6 +1919,7 @@
 ||bmpool.org^$third-party
 ||bmpx.pw^$third-party
 ||bmrbpdnuvvbkpluajbll.com^$third-party
+||bmst.pw^$third-party
 ||bmtracks.com^$third-party
 ||bnbc-onay-sayfasi-global.smtp-host.de^$third-party
 ||bnbn.jp^$third-party
@@ -9918,7 +9919,6 @@
 ||toplov.com^$third-party
 ||toponlinedeals.click^$third-party
 ||toprevenuenetwork.com^$third-party
-||topshineauto.no^$third-party
 ||topthrowbacks.com^$third-party
 ||torchestanreason.com^$third-party
 ||torontostar.demdex.net^$third-party

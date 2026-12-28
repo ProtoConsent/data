@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: ProtoConsent Personalization Extended
 ! Description: Content/UX personalization, recommendations, profiling and behavioural A/B testing (extended - all sources)
-! Version: 2026-12-11
-! Last modified: 2026-12-11T16:31:32.240Z
+! Version: 2026-12-28
+! Last modified: 2026-12-28T08:19:31.188Z
 ! Entries: 426
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
@@ -279,6 +279,7 @@
 ||idsync.rlcdn.com^$third-party
 ||image.richrelevance.com^$third-party
 ||immediatemedia.amp.permutive.com^$third-party
+||indrive-api.exponea.com^$third-party
 ||integration.richrelevance.com^$third-party
 ||integration2tracksdk-stg.optimove.net^$third-party
 ||integration6atracksdk-stg.optimove.net^$third-party
@@ -383,7 +384,6 @@
 ||static.audience.media^$third-party
 ||static.mediarithmics.com^$third-party
 ||static.scarabresearch.com^$third-party
-||stats.sirdata.com^$third-party
 ||stats.sirdata.eu^$third-party
 ||suite61.emarsys.net^$third-party
 ||superficial.crwdcntrl.net^$third-party
