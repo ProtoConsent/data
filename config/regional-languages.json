@@ -80,27 +80,27 @@
         "name": "EasyList China",
         "url": "https://easylist.to/",
         "slug": "easylist",
-        "blocking_version": "2026-12-29",
-        "blocking_domains": 5749,
-        "blocking_paths": 3310,
+        "blocking_version": "2026-12-30",
+        "blocking_domains": 5760,
+        "blocking_paths": 3311,
         "cosmetic_version": "2026-12-27",
         "cosmetic_generic": 770,
         "cosmetic_domain_rules": 6336,
-        "blocking_generated": "2026-12-29T11:37:16.421Z",
+        "blocking_generated": "2026-12-30T11:14:30.412Z",
         "cosmetic_generated": "2026-12-27T10:42:21.623Z"
       },
       {
         "name": "AdGuard Chinese",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-29",
-        "blocking_domains": 5945,
-        "blocking_paths": 3680,
-        "cosmetic_version": "2026-12-29",
+        "blocking_version": "2026-12-30",
+        "blocking_domains": 5958,
+        "blocking_paths": 3681,
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 783,
-        "cosmetic_domain_rules": 7973,
-        "blocking_generated": "2026-12-29T11:37:16.439Z",
-        "cosmetic_generated": "2026-12-29T11:37:16.440Z"
+        "cosmetic_domain_rules": 7974,
+        "blocking_generated": "2026-12-30T11:14:30.431Z",
+        "cosmetic_generated": "2026-12-30T11:14:30.432Z"
       }
     ]
   },
@@ -194,13 +194,13 @@
         "name": "AdGuard Spanish/Portuguese",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-22",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 172,
-        "blocking_paths": 467,
+        "blocking_paths": 468,
         "cosmetic_version": "2026-12-29",
         "cosmetic_generic": 93,
         "cosmetic_domain_rules": 4064,
-        "blocking_generated": "2026-12-22T10:45:35.961Z",
+        "blocking_generated": "2026-12-30T11:14:48.553Z",
         "cosmetic_generated": "2026-12-29T11:37:23.298Z"
       }
     ]
@@ -333,11 +333,11 @@
         "blocking_version": "2026-12-09",
         "blocking_domains": 66,
         "blocking_paths": 56,
-        "cosmetic_version": "2026-12-21",
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 5,
-        "cosmetic_domain_rules": 1379,
+        "cosmetic_domain_rules": 1385,
         "blocking_generated": "2026-12-09T17:20:23.187Z",
-        "cosmetic_generated": "2026-12-21T11:10:39.750Z"
+        "cosmetic_generated": "2026-12-30T11:15:04.360Z"
       },
       {
         "name": "EasyList Hebrew uBO supplement",
@@ -375,27 +375,27 @@
         "name": "AdGuard Hindi",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-29",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 21,
-        "blocking_paths": 4244,
-        "cosmetic_version": "2026-12-29",
+        "blocking_paths": 4245,
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 0,
-        "cosmetic_domain_rules": 11260,
-        "blocking_generated": "2026-12-29T11:37:32.183Z",
-        "cosmetic_generated": "2026-12-29T11:37:32.185Z"
+        "cosmetic_domain_rules": 11267,
+        "blocking_generated": "2026-12-30T11:15:06.527Z",
+        "cosmetic_generated": "2026-12-30T11:15:06.529Z"
       },
       {
         "name": "IndianList",
         "url": "https://github.com/mediumkreation/IndianList",
         "slug": "indianlist",
-        "blocking_version": "2026-12-29",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 21,
-        "blocking_paths": 4244,
-        "cosmetic_version": "2026-12-29",
+        "blocking_paths": 4245,
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 0,
-        "cosmetic_domain_rules": 11260,
-        "blocking_generated": "2026-12-29T11:37:32.208Z",
-        "cosmetic_generated": "2026-12-29T11:37:32.209Z"
+        "cosmetic_domain_rules": 11267,
+        "blocking_generated": "2026-12-30T11:15:06.551Z",
+        "cosmetic_generated": "2026-12-30T11:15:06.554Z"
       }
     ]
   },
@@ -525,14 +525,14 @@
         "name": "AdGuard Japanese",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-27",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 419,
-        "blocking_paths": 1048,
-        "cosmetic_version": "2026-12-29",
-        "cosmetic_generic": 142,
-        "cosmetic_domain_rules": 10804,
-        "blocking_generated": "2026-12-27T10:42:44.973Z",
-        "cosmetic_generated": "2026-12-29T11:37:38.763Z"
+        "blocking_paths": 1051,
+        "cosmetic_version": "2026-12-30",
+        "cosmetic_generic": 143,
+        "cosmetic_domain_rules": 10809,
+        "blocking_generated": "2026-12-30T11:15:17.975Z",
+        "cosmetic_generated": "2026-12-30T11:15:17.976Z"
       }
     ]
   },
@@ -547,14 +547,14 @@
         "name": "AdGuard Korean",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-29",
-        "blocking_domains": 385,
+        "blocking_version": "2026-12-30",
+        "blocking_domains": 386,
         "blocking_paths": 863,
-        "cosmetic_version": "2026-12-22",
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 84,
-        "cosmetic_domain_rules": 1967,
-        "blocking_generated": "2026-12-29T11:37:40.509Z",
-        "cosmetic_generated": "2026-12-22T10:45:50.616Z"
+        "cosmetic_domain_rules": 1970,
+        "blocking_generated": "2026-12-30T11:15:24.016Z",
+        "cosmetic_generated": "2026-12-30T11:15:24.016Z"
       },
       {
         "name": "List-KR",
@@ -664,11 +664,11 @@
         "blocking_version": "2026-12-03",
         "blocking_domains": 70,
         "blocking_paths": 349,
-        "cosmetic_version": "2026-12-15",
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 52,
-        "cosmetic_domain_rules": 1864,
+        "cosmetic_domain_rules": 1867,
         "blocking_generated": "2026-12-03T03:05:30.472Z",
-        "cosmetic_generated": "2026-12-15T23:47:22.251Z"
+        "cosmetic_generated": "2026-12-30T11:15:41.483Z"
       }
     ]
   },
@@ -767,13 +767,13 @@
         "name": "AdGuard Spanish/Portuguese",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-22",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 172,
-        "blocking_paths": 467,
+        "blocking_paths": 468,
         "cosmetic_version": "2026-12-29",
         "cosmetic_generic": 93,
         "cosmetic_domain_rules": 4064,
-        "blocking_generated": "2026-12-22T10:45:58.529Z",
+        "blocking_generated": "2026-12-30T11:15:45.659Z",
         "cosmetic_generated": "2026-12-29T11:37:50.160Z"
       }
     ]
@@ -830,24 +830,24 @@
         "blocking_version": "2026-12-25",
         "blocking_domains": 1731,
         "blocking_paths": 2259,
-        "cosmetic_version": "2026-12-29",
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 505,
-        "cosmetic_domain_rules": 11688,
+        "cosmetic_domain_rules": 11691,
         "blocking_generated": "2026-12-25T11:04:02.371Z",
-        "cosmetic_generated": "2026-12-29T11:37:52.744Z"
+        "cosmetic_generated": "2026-12-30T11:15:48.859Z"
       },
       {
         "name": "RU AdList",
         "url": "https://github.com/easylist/ruadlist",
         "slug": "ruadlist",
-        "blocking_version": "2026-12-28",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 11758,
-        "blocking_paths": 3418,
-        "cosmetic_version": "2026-12-28",
+        "blocking_paths": 3420,
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 867,
-        "cosmetic_domain_rules": 17100,
-        "blocking_generated": "2026-12-28T12:24:16.611Z",
-        "cosmetic_generated": "2026-12-28T12:24:16.613Z"
+        "cosmetic_domain_rules": 17101,
+        "blocking_generated": "2026-12-30T11:15:48.891Z",
+        "cosmetic_generated": "2026-12-30T11:15:48.893Z"
       }
     ]
   },
@@ -928,14 +928,14 @@
         "name": "AdGuard Turkish",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-25",
-        "blocking_domains": 206,
+        "blocking_version": "2026-12-30",
+        "blocking_domains": 207,
         "blocking_paths": 821,
-        "cosmetic_version": "2026-12-25",
-        "cosmetic_generic": 253,
-        "cosmetic_domain_rules": 4842,
-        "blocking_generated": "2026-12-25T11:04:07.473Z",
-        "cosmetic_generated": "2026-12-25T11:04:07.473Z"
+        "cosmetic_version": "2026-12-30",
+        "cosmetic_generic": 254,
+        "cosmetic_domain_rules": 4839,
+        "blocking_generated": "2026-12-30T11:15:52.798Z",
+        "cosmetic_generated": "2026-12-30T11:15:52.798Z"
       }
     ]
   },
@@ -972,14 +972,14 @@
         "name": "AdGuard Vietnamese",
         "url": "https://github.com/AdguardTeam/AdguardFilters",
         "slug": "adguard",
-        "blocking_version": "2026-12-28",
+        "blocking_version": "2026-12-30",
         "blocking_domains": 74,
         "blocking_paths": 96,
-        "cosmetic_version": "2026-12-28",
+        "cosmetic_version": "2026-12-30",
         "cosmetic_generic": 20,
         "cosmetic_domain_rules": 807,
-        "blocking_generated": "2026-12-28T12:24:21.118Z",
-        "cosmetic_generated": "2026-12-28T12:24:21.118Z"
+        "blocking_generated": "2026-12-30T11:15:58.829Z",
+        "cosmetic_generated": "2026-12-30T11:15:58.829Z"
       }
     ]
   }
