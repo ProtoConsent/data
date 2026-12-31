@@ -2,22 +2,19 @@
 ! Description: Content/UX personalization, recommendations, profiling and behavioural A/B testing (curated - high-confidence sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-22T07:39:40.404Z
+! Last modified: 2026-12-31T08:03:15.174Z
 ! Format: AdGuard
-! Entries: 108
+! Entries: 94
 !
 ||1plusx.com^$third-party
 ||acxiom.com^$third-party
 ||ad.crwdcntrl.net^$third-party
 ||api.rlcdn.com^$third-party
-||api.trueaudience.io^$third-party
 ||appcues.com^$third-party
 ||apptegic.com^$third-party
 ||async-px-eu.dynamicyield.com^$third-party
 ||async-px.dynamicyield.com^$third-party
 ||ats.rlcdn.com^$third-party
-||audience-pccw.viu.com^$third-party
-||audience.acpm.fr^$third-party
 ||audienceye.com^$third-party
 ||audigent.com^$third-party
 ||barilliance.com^$third-party
@@ -33,7 +30,6 @@
 ||crwdcntrl.net^$third-party
 ||cuebiq.com^$third-party
 ||di.rlcdn.com^$third-party
-||dmp.brand-display.com^$third-party
 ||dstillery.com^$third-party
 ||dynamicyield.com^$third-party
 ||emarsys.com^$third-party
@@ -43,7 +39,6 @@
 ||eyeota-sync.dotomi.com^$third-party
 ||eyeota.com^$third-party
 ||eyeota.net^$third-party
-||falcon.useinsider.com^$third-party
 ||findologic.com^$third-party
 ||freshrelevance.com^$third-party
 ||getblueshift.com^$third-party
@@ -52,13 +47,10 @@
 ||id.rlcdn.com^$third-party
 ||idio.ai^$third-party
 ||idsync.rlcdn.com^$third-party
-||integration.richrelevance.com^$third-party
 ||intentiq.com^$third-party
 ||lotame.com^$third-party
 ||maxymiser.net^$third-party
-||media.richrelevance.com^$third-party
 ||mediarithmics.com^$third-party
-||mobile-events.eservice.emarsys.net^$third-party
 ||monetate.com^$third-party
 ||monetate.net^$third-party
 ||movableink.com^$third-party
@@ -73,13 +65,9 @@
 ||personyze.com^$third-party
 ||px.dynamicyield.com^$third-party
 ||rc.rlcdn.com^$third-party
-||rcom-eu.dynamicyield.com^$third-party
-||rcom.dynamicyield.com^$third-party
 ||recombee.com^$third-party
-||recs.richrelevance.com^$third-party
 ||reflektion.com^$third-party
 ||relay42.com^$third-party
-||rest.dynamicyield.com^$third-party
 ||richrelevance.com^$third-party
 ||rlcdn.com^$third-party
 ||sail-personalize.com^$third-party
@@ -93,12 +81,10 @@
 ||ssd-bluekai-lon5.everesttech.net^$third-party
 ||ssd-bluekai-or1.everesttech.net^$third-party
 ||ssd-bluekai-va5.everesttech.net^$third-party
-||st-eu.dynamicyield.com^$third-party
 ||st.dynamicyield.com^$third-party
 ||tags.bluekai.com.edgekey.net^$third-party
 ||tags.cmp.tail.digital^$third-party
 ||tail.digital^$third-party
-||telemetry.split.io^$third-party
 ||useinsider.com^$third-party
 ||zeotap.com^$third-party
 ||ak.sail-horizon.com/^
