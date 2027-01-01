@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "generated": "2026-12-31T11:33:34.749Z",
+  "generated": "2027-01-01T11:49:41.239Z",
   "lists": {
     "protoconsent_hotfix": {
       "name": "ProtoConsent Hotfix",
@@ -12,8 +12,8 @@
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_hotfix.json",
       "type": "revoke",
       "order": 20,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:26.216Z",
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.730Z",
       "domain_count": 0,
       "path_rule_count": 0,
       "revocation_count": 6386
@@ -27,9 +27,9 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_analytics.json",
       "order": 30,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.515Z",
-      "domain_count": 156799,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.238Z",
+      "domain_count": 156819,
       "path_rule_count": 511
     },
     "protoconsent_ads": {
@@ -41,9 +41,9 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_ads.json",
       "order": 31,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.402Z",
-      "domain_count": 138720,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.122Z",
+      "domain_count": 139149,
       "path_rule_count": 176
     },
     "protoconsent_personalization": {
@@ -55,8 +55,8 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_personalization.json",
       "order": 32,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.539Z",
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.263Z",
       "domain_count": 335,
       "path_rule_count": 2
     },
@@ -69,8 +69,8 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_third_parties.json",
       "order": 33,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.546Z",
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.283Z",
       "domain_count": 481,
       "path_rule_count": 13
     },
@@ -83,9 +83,9 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_advanced_tracking.json",
       "order": 34,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.561Z",
-      "domain_count": 8981,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.297Z",
+      "domain_count": 8978,
       "path_rule_count": 1
     },
     "protoconsent_security": {
@@ -97,9 +97,9 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/protoconsent/protoconsent_security.json",
       "order": 35,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T08:01:25.859Z",
-      "domain_count": 466809,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T08:31:36.594Z",
+      "domain_count": 467603,
       "path_rule_count": 0
     },
     "easyprivacy": {
@@ -111,10 +111,10 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/easyprivacy.json",
       "order": 100,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:23.231Z",
-      "domain_count": 47623,
-      "path_rule_count": 4514
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:33.186Z",
+      "domain_count": 47640,
+      "path_rule_count": 4512
     },
     "easylist": {
       "name": "EasyList",
@@ -125,9 +125,9 @@
       "preset": "full",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/easylist.json",
       "order": 110,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:23.450Z",
-      "domain_count": 55127,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:33.348Z",
+      "domain_count": 55496,
       "path_rule_count": 1764
     },
     "adguard_dns": {
@@ -139,9 +139,9 @@
       "preset": "basic",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/adguard_dns.json",
       "order": 120,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:24.107Z",
-      "domain_count": 212110,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:33.841Z",
+      "domain_count": 212502,
       "path_rule_count": 0
     },
     "oisd_small": {
@@ -153,9 +153,9 @@
       "preset": "full",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/oisd_small.json",
       "order": 200,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:26.016Z",
-      "domain_count": 71422,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:35.325Z",
+      "domain_count": 70692,
       "path_rule_count": 0
     },
     "hagezi_pro": {
@@ -209,9 +209,9 @@
       "preset": "full",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/phishing_army.json",
       "order": 270,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:34.589Z",
-      "domain_count": 125424,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:48.663Z",
+      "domain_count": 125095,
       "path_rule_count": 0
     },
     "fanboy_social": {
@@ -253,12 +253,12 @@
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/easylist_cosmetic.json",
       "type": "cosmetic",
       "order": 20,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:39.642Z",
-      "domain_count": 7874,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:52.959Z",
+      "domain_count": 7877,
       "path_rule_count": 0,
       "generic_count": 13631,
-      "domain_rule_count": 16319
+      "domain_rule_count": 16327
     },
     "easylist_cookie_cosmetic": {
       "name": "EasyList Cookie Cosmetic",
@@ -270,12 +270,12 @@
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/easylist_cookie_cosmetic.json",
       "type": "cosmetic",
       "order": 21,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:40.339Z",
-      "domain_count": 17625,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:53.579Z",
+      "domain_count": 17627,
       "path_rule_count": 0,
       "generic_count": 15274,
-      "domain_rule_count": 19170
+      "domain_rule_count": 19172
     },
     "easylist_cookie_network": {
       "name": "EasyList Cookie Network",
@@ -439,9 +439,9 @@
       "preset": "optional",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/oisd_big.json",
       "order": 410,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:30.512Z",
-      "domain_count": 220775,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:39.284Z",
+      "domain_count": 212234,
       "path_rule_count": 0
     },
     "blp_gambling": {
@@ -509,9 +509,9 @@
       "preset": "optional",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/stevenblack.json",
       "order": 420,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:33.227Z",
-      "domain_count": 46752,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:47.773Z",
+      "domain_count": 47025,
       "path_rule_count": 0
     },
     "onehosts_lite": {
@@ -537,9 +537,9 @@
       "preset": "optional",
       "fetch_url": "https://cdn.jsdelivr.net/gh/ProtoConsent/data@main/enhanced/external/phishing_army_extended.json",
       "order": 446,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:32:34.886Z",
-      "domain_count": 125424,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:48:48.844Z",
+      "domain_count": 125095,
       "path_rule_count": 0
     },
     "hagezi_tif": {
@@ -604,12 +604,12 @@
       ],
       "type": "regional_cosmetic",
       "order": 21,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:33:33.363Z",
-      "domain_count": 52978,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:49:40.247Z",
+      "domain_count": 52983,
       "path_rule_count": 0,
       "generic_count": 10761,
-      "domain_rule_count": 124860,
+      "domain_rule_count": 124894,
       "region_count": 36
     },
     "regional_blocking": {
@@ -660,10 +660,10 @@
       ],
       "type": "regional_blocking",
       "order": 281,
-      "version": "2026-12-31",
-      "generated": "2026-12-31T11:33:33.363Z",
-      "domain_count": 42446,
-      "path_rule_count": 28895,
+      "version": "2027-01-01",
+      "generated": "2027-01-01T11:49:40.247Z",
+      "domain_count": 42461,
+      "path_rule_count": 28901,
       "region_count": 36
     }
   }
