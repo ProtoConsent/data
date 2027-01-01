@@ -2,9 +2,9 @@
 ! Description: Advanced or non-cookie techniques to identify or track devices across sites or sessions (extended - all sources)
 ! Homepage: https://github.com/ProtoConsent/data
 ! License: GPL-3.0-or-later
-! Last modified: 2026-12-31T08:03:15.174Z
+! Last modified: 2027-01-01T08:33:15.247Z
 ! Format: AdGuard
-! Entries: 10708
+! Entries: 11055
 !
 ||0000a.net^$third-party
 ||000nethost.com^$third-party
@@ -20,6 +20,7 @@
 ||00px.net^$third-party
 ||01apple.com^$third-party
 ||0281.jp^$third-party
+||02ip.ru^$third-party
 ||03e.info^$third-party
 ||03p.info^$third-party
 ||04tips.com^$third-party
@@ -310,7 +311,6 @@
 ||300sk.com^$third-party
 ||303365.xyz^$third-party
 ||30mercantil.com^$third-party
-||318x.com^$third-party
 ||3322.net^$third-party
 ||33nn.com^$third-party
 ||33ok.club^$third-party
@@ -383,6 +383,7 @@
 ||423.ru^$third-party
 ||43242.com^$third-party
 ||4332.ws^$third-party
+||45eijvhgj2.com^$third-party
 ||4666.co.kr^$third-party
 ||46sg.com^$third-party
 ||47.ip-139-99-239.net^$third-party
@@ -543,6 +544,7 @@
 ||a.tlineat.jp^$third-party
 ||a.topincome.cc^$third-party
 ||a.union.mi.com^$third-party
+||a.youdao.com^$third-party
 ||a10453949094.cdn.optimizely.com^$third-party
 ||a10681260716.cdn.optimizely.com^$third-party
 ||a10829270344.cdn.optimizely.com^$third-party
@@ -609,6 +611,7 @@
 ||aacihealthcare.com^$third-party
 ||aamapi.com^$third-party
 ||aamapiv2.com^$third-party
+||aamsitecertifier.com^$third-party
 ||aanqylta.com^$third-party
 ||aapool.org^$third-party
 ||aaxr.shop^$third-party
@@ -618,6 +621,8 @@
 ||abclauncher.com^$third-party
 ||abcsearch.com^$third-party
 ||abdomencompelled.com^$third-party
+||abdomeneast.com^$third-party
+||abedworthlesscure.com^$third-party
 ||abercrombie-fitch-hollister.fr^$third-party
 ||abercrombie.demdex.net^$third-party
 ||abilityscale.com^$third-party
@@ -627,24 +632,32 @@
 ||abmagbychan.com^$third-party
 ||abnegateexcavator.com^$third-party
 ||abnegationherb.com^$third-party
+||abnormalrebel.com^$third-party
 ||abolishmentpass.com^$third-party
 ||abonnement-iptvfrance.fr^$third-party
+||abovenormtwist.com^$third-party
 ||abroadwas.com^$third-party
+||abruptaccount.com^$third-party
 ||abseits.ski^$third-party
 ||absorbedexistence.com^$third-party
 ||absorptionliquor.com^$third-party
+||absorptionlucy.com^$third-party
+||abstainreckonyawn.com^$third-party
 ||abstractedauthority.com^$third-party
 ||absurdapple.com^$third-party
+||absurditycanal.com^$third-party
 ||absurdoctober.com^$third-party
 ||abundantcoin.com^$third-party
 ||abuse-faint.com^$third-party
 ||abxchzpgqdvoahrbzk.com^$third-party
+||acanthishoving.com^$third-party
 ||acc-inf.com^$third-party
 ||acc-ntfix.com^$third-party
 ||acc-pool.pw^$third-party
 ||accentmine.com^$third-party
 ||acceptablefabric.com^$third-party
 ||accessdiscounts.com^$third-party
+||accessorydairy.com^$third-party
 ||accessorygraph.com^$third-party
 ||acciaio.com.br^$third-party
 ||acclaimbedtime.com^$third-party
@@ -656,6 +669,7 @@
 ||aceminers.com^$third-party
 ||acepool.top^$third-party
 ||acerbitylockdown.com^$third-party
+||aceyearling.com^$third-party
 ||acheterachat.fr^$third-party
 ||achia.co^$third-party
 ||achyonwardballast.com^$third-party
@@ -665,6 +679,7 @@
 ||acidpool.com^$third-party
 ||acidprolific.com^$third-party
 ||acint.net^$third-party
+||ackng.com^$third-party
 ||acmining.us^$third-party
 ||aconti.net^$third-party
 ||acookie.linezing.com^$third-party
@@ -673,6 +688,9 @@
 ||acquiredcycle.com^$third-party
 ||acquitjeans.com^$third-party
 ||acrebackcharacter.com^$third-party
+||actedsickle.com^$third-party
+||acthist.com^$third-party
+||actingwoodland.com^$third-party
 ||actinium.org^$third-party
 ||action.logger.baofeng.com^$third-party
 ||activationskey.org^$third-party
@@ -688,6 +706,7 @@
 ||actsdk.idreamsky.com^$third-party
 ||acttas.com^$third-party
 ||actuallysheep.com^$third-party
+||actuanius.com^$third-party
 ||ad-score.com^$third-party
 ||ad.admamba.com^$third-party
 ||ad.api.moji.com^$third-party
@@ -697,7 +716,10 @@
 ||ad.gamebox.360.cn^$third-party
 ||ad.holaq.com^$third-party
 ||ad.lista.cz^$third-party
+||ad.netowl.jp^$third-party
 ||ad.zuimeitianqi.com^$third-party
+||ad0.haynet.com^$third-party
+||ad2.firehousezone.com^$third-party
 ||ad2.sina.com.cn^$third-party
 ||ad2iction.com^$third-party
 ||ad7mylo.com^$third-party
@@ -706,7 +728,9 @@
 ||adapf.com^$third-party
 ||adapools.org^$third-party
 ||adaptapes.com^$third-party
+||adaptedshake.com^$third-party
 ||adapthopperpriest.com^$third-party
+||adaptlipclamour.com^$third-party
 ||adaranth.com^$third-party
 ||adballoon.sooplive.co.kr^$third-party
 ||adblockfast.com^$third-party
@@ -732,7 +756,10 @@
 ||adimg.uve.weibo.com^$third-party
 ||adirects.com^$third-party
 ||aditude.io^$third-party
+||adjectivehost.com^$third-party
 ||adjoiningsentence.com^$third-party
+||adjustedsyrup.com^$third-party
+||adjustlinklifting.com^$third-party
 ||adlaunch.moji.com^$third-party
 ||adless.io^$third-party
 ||adloox.com^$third-party
@@ -741,9 +768,12 @@
 ||admd.ink^$third-party
 ||admeld.com^$third-party
 ||adminer.com^$third-party
+||administercontest.com^$third-party
+||admirablecraft.com^$third-party
 ||admiral.pub^$third-party
 ||admiralproxied.com^$third-party
 ||admiredexcrete.com^$third-party
+||admirercape.com^$third-party
 ||admissiblepedal.com^$third-party
 ||admithelperbusy.com^$third-party
 ||admon.cn^$third-party
@@ -754,8 +784,10 @@
 ||adnz.co^$third-party
 ||ado.wish-best.com^$third-party
 ||adobe.demdex.net^$third-party
+||adodeer.com^$third-party
 ||adolphcoors.org^$third-party
 ||adopockets.com^$third-party
+||adoproperly.com^$third-party
 ||adoptbeggarly.com^$third-party
 ||adoptionconcerned.com^$third-party
 ||adorableanger.com^$third-party
@@ -773,6 +805,7 @@
 ||ads.adroar.com^$third-party
 ||ads.kalabisim.com^$third-party
 ||ads.ringaraja.net^$third-party
+||ads.salemall.vn^$third-party
 ||ads.twitter.center^$third-party
 ||adsadminister.com^$third-party
 ||adsafeprotected.com^$third-party
@@ -785,6 +818,7 @@
 ||adserver.com^$third-party
 ||adsfloow.net^$third-party
 ||adsimilate.com^$third-party
+||adsmart.co.uk^$third-party
 ||adsolution.imtt.qq.com^$third-party
 ||adsp.xunlei.com^$third-party
 ||adspector.io^$third-party
@@ -796,6 +830,7 @@
 ||adsymptotic.com^$third-party
 ||adtng.com^$third-party
 ||adui.tg.meitu.com^$third-party
+||adulateearring.com^$third-party
 ||adultminglenight.click^$third-party
 ||adultonlineplay.com^$third-party
 ||adultpics.wiki^$third-party
@@ -810,6 +845,8 @@
 ||advertwork.com^$third-party
 ||advg.agency^$third-party
 ||advisedlyremove.com^$third-party
+||advisoramazingly.com^$third-party
+||advisorbailedroof.com^$third-party
 ||advtech.group^$third-party
 ||adwords.google.com^$third-party
 ||adx.xiaodutv.com^$third-party
@@ -826,12 +863,15 @@
 ||aeroplanesomewhat.com^$third-party
 ||aeropool.xyz^$third-party
 ||aeru.tv^$third-party
+||aestheticinsaneif.com^$third-party
 ||aetna.demdex.net^$third-party
 ||aeventlog.beacon.qq.com^$third-party
 ||aevocoin.net^$third-party
 ||aexp.demdex.net^$third-party
+||afbcashidr.com^$third-party
 ||affairrocket.com^$third-party
 ||affectionknit.com^$third-party
+||affectionsscuffle.com^$third-party
 ||affixwallet.net^$third-party
 ||afflat3a2.com^$third-party
 ||afflat3b2.com^$third-party
@@ -848,12 +888,14 @@
 ||afpssp.alimama.com^$third-party
 ||afptrack.alimama.com^$third-party
 ||afraidferocious.com^$third-party
+||afreshtamper.com^$third-party
 ||afsrepair.com^$third-party
 ||after-7.net^$third-party
 ||afternoonreeds.com^$third-party
 ||aftjohnanodes.com^$third-party
 ||aftop10.com^$third-party
 ||again-agreement.com^$third-party
+||againdivine.com^$third-party
 ||againsnow.com^$third-party
 ||agapikachua.com^$third-party
 ||agatorkoaltor.com^$third-party
@@ -861,6 +903,7 @@
 ||agedgutter.com^$third-party
 ||agencybriefly.com^$third-party
 ||agencysignals.com^$third-party
+||agendacomedian.com^$third-party
 ||agenthomeless.com^$third-party
 ||agentweakermental.com^$third-party
 ||aggle.net^$third-party
@@ -869,13 +912,16 @@
 ||agilespatter.com^$third-party
 ||aging3.co^$third-party
 ||agingcrawledarose.com^$third-party
+||agitatecough.com^$third-party
 ||agonyshark.com^$third-party
 ||agora.com.vc^$third-party
 ||agrariancapable.com^$third-party
+||agreeablecadet.com^$third-party
 ||agreeabletouch.com^$third-party
 ||agryt.ru^$third-party
 ||ahash.com^$third-party
 ||ahash.ru^$third-party
+||ahimsaslatrate.com^$third-party
 ||ahoravideo-cdn.xyz^$third-party
 ||ahoravideo-chat.com^$third-party
 ||ahoravideo-chat.xyz^$third-party
@@ -916,9 +962,11 @@
 ||aisi-i4.com^$third-party
 ||aisi.nx.cn^$third-party
 ||aisipc.net^$third-party
+||aisleovershoe.com^$third-party
 ||ait025.analysys.cn^$third-party
 ||ait240.analysys.cn^$third-party
 ||aitai.biz^$third-party
+||aivalabs.com^$third-party
 ||ajcryptominer.com^$third-party
 ||ak-is.net^$third-party
 ||ak47.ca^$third-party
@@ -958,6 +1006,7 @@
 ||alignmentflattery.com^$third-party
 ||aliique.fr^$third-party
 ||alikeaddition.com^$third-party
+||alimama.alicdn.com^$third-party
 ||alisatilsner.com^$third-party
 ||alitalia.demdex.net^$third-party
 ||all-btc.com^$third-party
@@ -980,17 +1029,24 @@
 ||allotshyoides.com^$third-party
 ||alloutdubstep.com^$third-party
 ||allowandgo.com^$third-party
+||allownotification.com^$third-party
+||allowpush.com^$third-party
 ||allprizesforme.com^$third-party
+||allsprang.com^$third-party
 ||allsunflowers.com^$third-party
 ||allthelogs.com^$third-party
 ||alludedeagle.com^$third-party
+||alludedrusty.com^$third-party
+||allurefaintest.com^$third-party
 ||alluringbucket.com^$third-party
 ||allyspin.fr^$third-party
 ||almondbuns.com^$third-party
+||alnathmeetly.com^$third-party
 ||alohafromdeer.com^$third-party
 ||alohamiles.com^$third-party
 ||alohasoftware.net^$third-party
 ||alonefabulous.com^$third-party
+||alonged.com^$third-party
 ||aloofdissemble.com^$third-party
 ||aloofmetal.com^$third-party
 ||alor1-j6g2t.com^$third-party
@@ -1009,6 +1065,8 @@
 ||altcoinwarz.com^$third-party
 ||altdorfer-niklaus.com^$third-party
 ||alterdot.network^$third-party
+||alternatelicking.com^$third-party
+||alternativefoul.com^$third-party
 ||altgamesy.store^$third-party
 ||altoequity.com^$third-party
 ||altpool.eu^$third-party
@@ -1023,12 +1081,14 @@
 ||am.g.ireader.com^$third-party
 ||amadeus.ujak.cz^$third-party
 ||amaenbo.jp^$third-party
+||amassantarctic.com^$third-party
 ||amazementpink.com^$third-party
 ||amazementslick.com^$third-party
 ||amazing.mirage-road.com^$third-party
 ||amazingbitcoin.org^$third-party
 ||amazon8898.com^$third-party
 ||amberescoin.com^$third-party
+||ambiguityhalfmoon.com^$third-party
 ||ambiguousanger.com^$third-party
 ||ambiguousdinosaurs.com^$third-party
 ||ambiguousincome.com^$third-party
@@ -1049,7 +1109,9 @@
 ||amocrm.ru^$third-party
 ||amonfrance.fr^$third-party
 ||amongassessment.com^$third-party
+||amongremember.com^$third-party
 ||amoredate.com^$third-party
+||amos-malware.ru^$third-party
 ||amourplace.jp^$third-party
 ||amplitudejenny.com^$third-party
 ||amstarlyer.com^$third-party
@@ -1078,6 +1140,7 @@
 ||anget-direct.info^$third-party
 ||angrypool.com^$third-party
 ||animeonline.net^$third-party
+||animeplaynow.com^$third-party
 ||ankrpool.com^$third-party
 ||anmon.ru^$third-party
 ||annihilationtile.com^$third-party
@@ -1097,8 +1160,10 @@
 ||antennamarsh.com^$third-party
 ||antennascan.com^$third-party
 ||antex.cl^$third-party
+||antfa.link^$third-party
 ||antifraudjs.friends2follow.com^$third-party
 ||antimonycoin.com^$third-party
+||antiqueunhinge.com^$third-party
 ||antispyware.com^$third-party
 ||antitrojanwalls.live^$third-party
 ||antlerrhinoceros.com^$third-party
@@ -1106,6 +1171,7 @@
 ||antminereurope.com^$third-party
 ||antmining.com^$third-party
 ||antonyexpected.com^$third-party
+||anubiscycliae.com^$third-party
 ||anvilfunctions.com^$third-party
 ||anxiousairliner.com^$third-party
 ||anxiousjayholder.com^$third-party
@@ -1197,6 +1263,7 @@
 ||apsoopseevou.net^$third-party
 ||aptlycover.com^$third-party
 ||aptoshoath.net^$third-party
+||apxl.io^$third-party
 ||aquacha.in^$third-party
 ||ar1nvz5.com^$third-party
 ||arabcuff.com^$third-party
@@ -1213,8 +1280,10 @@
 ||arealrea.com^$third-party
 ||arenitezill.com^$third-party
 ||aresgalaxy.es^$third-party
+||areyouabot.net^$third-party
 ||areyourealhuman.com^$third-party
 ||argoneum.net^$third-party
+||argyllsleonora.top^$third-party
 ||aridgrinmode.com^$third-party
 ||arielcoin.org^$third-party
 ||aries.mzres.com^$third-party
@@ -1256,6 +1325,7 @@
 ||aseasky.link^$third-party
 ||asepourioter.com^$third-party
 ||ashgrrwt.click^$third-party
+||ashleyrnadison.com^$third-party
 ||ashoreselfevident.com^$third-party
 ||ashtart.io^$third-party
 ||ashysoftball.com^$third-party
@@ -1272,6 +1342,7 @@
 ||asicpool.com^$third-party
 ||asinglewomanmovie.com^$third-party
 ||askautiessios.com^$third-party
+||askfollow.us^$third-party
 ||askme4date.com^$third-party
 ||asocks.com^$third-party
 ||aspirecalgary.org^$third-party
@@ -1349,6 +1420,7 @@
 ||audacity.pl^$third-party
 ||audible.demdex.net^$third-party
 ||audience.tapad.com^$third-party
+||audienceline.com^$third-party
 ||audioarctic.com^$third-party
 ||audioeye.com^$third-party
 ||auditedmedia.com^$third-party
@@ -1367,6 +1439,7 @@
 ||aurorra.net^$third-party
 ||aurum-bank.com^$third-party
 ||aurumcrypto.gold^$third-party
+||aurumsspaced.com^$third-party
 ||auschwitzmemento.pl^$third-party
 ||ausminers.com^$third-party
 ||aussie-gamer.com^$third-party
@@ -1424,6 +1497,7 @@
 ||az-l.com^$third-party
 ||azinonistrine.com^$third-party
 ||azmtool.us^$third-party
+||azotizeloofas.com^$third-party
 ||azovona.com^$third-party
 ||azpool.org^$third-party
 ||azpool.win^$third-party
@@ -1440,6 +1514,7 @@
 ||b3pool.com^$third-party
 ||baarspo.ru^$third-party
 ||babelpool.com^$third-party
+||bablace.com^$third-party
 ||baby-match.com^$third-party
 ||bacchuss.net^$third-party
 ||bachelorobnoxious.com^$third-party
@@ -1502,6 +1577,7 @@
 ||bastardfebruary.com^$third-party
 ||bata.io^$third-party
 ||batchzoo.com^$third-party
+||bathfoot.com^$third-party
 ||bathroomglue.com^$third-party
 ||batpool.com^$third-party
 ||battlekite.com^$third-party
@@ -1531,6 +1607,7 @@
 ||beastlyfluke.com^$third-party
 ||beatentransfer.com^$third-party
 ||beatticket.fr^$third-party
+||beauismflavous.com^$third-party
 ||becametotalrepeat.com^$third-party
 ||becanium.com^$third-party
 ||beckoning-whitecat.com^$third-party
@@ -1580,6 +1657,7 @@
 ||besetregulaterome.com^$third-party
 ||besocial.online^$third-party
 ||besowin.com^$third-party
+||bespyscania.com^$third-party
 ||best-chat.net^$third-party
 ||best-targeted-traffic.com^$third-party
 ||best-web2020.com^$third-party
@@ -1629,6 +1707,7 @@
 ||bibipool.com^$third-party
 ||biblepay.org^$third-party
 ||bibop.net^$third-party
+||bideo-blog.xyz^$third-party
 ||bideo-cdn.xyz^$third-party
 ||bideo-endpoint.com^$third-party
 ||bidmatic.io^$third-party
@@ -1654,6 +1733,7 @@
 ||bikepaws.com^$third-party
 ||bikesboard.com^$third-party
 ||bilbocine.com^$third-party
+||billboardmileage.com^$third-party
 ||billetterie-jul.fr^$third-party
 ||billetterie-lnr.fr^$third-party
 ||billiardsseasick.com^$third-party
@@ -1680,6 +1760,7 @@
 ||biswap.app-2v.com^$third-party
 ||bit-iq.co^$third-party
 ||bit2021.com^$third-party
+||bitads.net^$third-party
 ||bitalo.com^$third-party
 ||bitaps.com^$third-party
 ||bitbackoffice.com^$third-party
@@ -1689,6 +1770,7 @@
 ||bitclubpool.com^$third-party
 ||bitcoal.io^$third-party
 ||bitcoin-360-ai.org^$third-party
+||bitcoin-cashcard.com^$third-party
 ||bitcoin-evolutionpro.com^$third-party
 ||bitcoin-pool.de^$third-party
 ||bitcoin-primeapp.com^$third-party
@@ -1725,6 +1807,7 @@
 ||bitday.biz^$third-party
 ||bitdharma.com^$third-party
 ||bitember.com^$third-party
+||bitemores.com^$third-party
 ||bitetimes.fishing^$third-party
 ||bitfex.trade^$third-party
 ||bitfury.com^$third-party
@@ -1813,6 +1896,7 @@
 ||bluestembrandsinc.demdex.net^$third-party
 ||bluetrafficstream.com^$third-party
 ||bluishalmosterror.com^$third-party
+||blunderfluffy.com^$third-party
 ||bluremotionally.com^$third-party
 ||blusterflintbig.com^$third-party
 ||bluza3d.pl^$third-party
@@ -1823,6 +1907,7 @@
 ||bmpool.org^$third-party
 ||bmpx.pw^$third-party
 ||bmrbpdnuvvbkpluajbll.com^$third-party
+||bmst.pw^$third-party
 ||bmtracks.com^$third-party
 ||bnbc-onay-sayfasi-global.smtp-host.de^$third-party
 ||bnbn.jp^$third-party
@@ -1867,6 +1952,7 @@
 ||boot.eostitan.com^$third-party
 ||boredencounter.com^$third-party
 ||boredominducemoan.com^$third-party
+||borghjism.com^$third-party
 ||boringpirate.com^$third-party
 ||bornforests.com^$third-party
 ||bostonglobe.demdex.net^$third-party
@@ -1887,6 +1973,7 @@
 ||boundarybusiness.com^$third-party
 ||boundlessbrake.com^$third-party
 ||boundlozenge.com^$third-party
+||bourbonoutline.com^$third-party
 ||boust.org^$third-party
 ||boutique24hdumans.fr^$third-party
 ||boutiquealpine.fr^$third-party
@@ -1918,16 +2005,20 @@
 ||bratziezfr.fr^$third-party
 ||bravebone.com^$third-party
 ||bravecalculator.com^$third-party
+||bravedkarren.com^$third-party
 ||bravemasses.com^$third-party
 ||bravoplaycasino.fr^$third-party
 ||bravopool.com^$third-party
+||brazilprocyon.com^$third-party
 ||breachinability.com^$third-party
 ||breadbalance.com^$third-party
 ||breakfastboat.com^$third-party
 ||breakingtackles.com^$third-party
 ||breaktime.com.tw^$third-party
+||breathebuds.com^$third-party
 ||bredlordfacial.com^$third-party
 ||breezybath.com^$third-party
+||brevissnod.com^$third-party
 ||brewbagelpillar.com^$third-party
 ||brewthing.com^$third-party
 ||brgdtracking.com^$third-party
@@ -1953,6 +2044,7 @@
 ||brotherslocket.com^$third-party
 ||broughtcontract.com^$third-party
 ||brownboxgroup.com^$third-party
+||brownyduer.com^$third-party
 ||browscassette.com^$third-party
 ||browse-safe.net^$third-party
 ||browsermine.com^$third-party
@@ -1964,6 +2056,7 @@
 ||bruisebaseball.com^$third-party
 ||brunocasino-enligne.fr^$third-party
 ||brunocasino-officiel.fr^$third-party
+||brutalmathematics.com^$third-party
 ||brutalobserver.com^$third-party
 ||bs-03-6743-2266.net^$third-party
 ||bs.l.qq.com^$third-party
@@ -2112,6 +2205,7 @@
 ||candidleeslave.com^$third-party
 ||candycandypop.com^$third-party
 ||cannabispicture.com^$third-party
+||cannedrestrict.com^$third-party
 ||cannonborough.com^$third-party
 ||cannonchange.com^$third-party
 ||cannonclam.com^$third-party
@@ -2150,6 +2244,7 @@
 ||caringcast.com^$third-party
 ||cariousjan.com^$third-party
 ||carlaunauthorized.com^$third-party
+||carlozigzag.com^$third-party
 ||carmaxbusinessservicesllc.demdex.net^$third-party
 ||carminemods.cc^$third-party
 ||carnelbawrel.com^$third-party
@@ -2160,6 +2255,7 @@
 ||carsarace.com^$third-party
 ||cartaspen.com^$third-party
 ||cartegriseminute.fr^$third-party
+||cartfulsuption.com^$third-party
 ||cartompool.com^$third-party
 ||cartonflank.com^$third-party
 ||carts.guru^$third-party
@@ -2212,6 +2308,8 @@
 ||catch-pool.com^$third-party
 ||catchingfreakish.com^$third-party
 ||catiuribripent.com^$third-party
+||catmore88.com^$third-party
+||catmos99.com^$third-party
 ||catoixeam.click^$third-party
 ||catschickens.com^$third-party
 ||catspool.org^$third-party
@@ -2236,10 +2334,12 @@
 ||ccappu-ccinno.com^$third-party
 ||ccappuccinno.com^$third-party
 ||cccpool.net^$third-party
+||ccgcg.com^$third-party
 ||ccmpool.ro^$third-party
 ||cdn-google-tag.info^$third-party
 ||cdn-net.com^$third-party
 ||cdn.al-adtech.com^$third-party
+||cdn.appround.biz^$third-party
 ||cdn.brand-display.com^$third-party
 ||cdn.choicely.com^$third-party
 ||cdn.cohesionapps.com^$third-party
@@ -2288,9 +2388,11 @@
 ||censusabattoir.com^$third-party
 ||censuschorus.com^$third-party
 ||center.io^$third-party
+||centesmbarbola.com^$third-party
 ||centralcavern.uk^$third-party
 ||centrewhy.com^$third-party
 ||centrys.io^$third-party
+||cerineas.com^$third-party
 ||certaininstall.com^$third-party
 ||certainlyillness.com^$third-party
 ||certifiedblob.com^$third-party
@@ -2300,6 +2402,7 @@
 ||cf67ahu-mkooh.com^$third-party
 ||cf68app.com^$third-party
 ||cfiled.com^$third-party
+||cfpushsdevpw.com^$third-party
 ||cgispy.com^$third-party
 ||ch-islesurlasorgue.fr^$third-party
 ||cha-nce.net^$third-party
@@ -2383,6 +2486,7 @@
 ||chimeraclergyman.com^$third-party
 ||chinaplanning.org^$third-party
 ||chingovernment.com^$third-party
+||chininhasted.com^$third-party
 ||chinsnakes.com^$third-party
 ||chipawo.org^$third-party
 ||chipoats.com^$third-party
@@ -2453,7 +2557,9 @@
 ||click1forhz.adsmogo.com^$third-party
 ||click2forhz.adsmogo.com^$third-party
 ||click3forhz.adsmogo.com^$third-party
+||clickcanoe.com^$third-party
 ||clickcease.com^$third-party
+||clickgate07.biz^$third-party
 ||clickgate09.biz^$third-party
 ||clicksocialimage.top^$third-party
 ||clickyab.com^$third-party
@@ -2478,6 +2584,7 @@
 ||cloisterparole.com^$third-party
 ||clonecroak.com^$third-party
 ||cloneentice.com^$third-party
+||clonezilla.es^$third-party
 ||clonezilla.it^$third-party
 ||clopool.pro^$third-party
 ||clore.ai^$third-party
@@ -2528,6 +2635,7 @@
 ||co.nf^$third-party
 ||coalitionfoul.com^$third-party
 ||coalkitchen.com^$third-party
+||coarcteuclase.com^$third-party
 ||coatshated.com^$third-party
 ||cobaltoverture.com^$third-party
 ||cobwebanalysis.com^$third-party
@@ -2541,6 +2649,7 @@
 ||codedrink.com^$third-party
 ||codlivergaiety.com^$third-party
 ||codpool.com^$third-party
+||coepitta.com^$third-party
 ||cofeedback.com^$third-party
 ||coffeandcigarets.asyx.ru^$third-party
 ||coffeesidehustle.com^$third-party
@@ -2598,6 +2707,7 @@
 ||coinxpool.com^$third-party
 ||coinye.net^$third-party
 ||cojin.xyz^$third-party
+||cokieshins.com^$third-party
 ||colandermeasured.com^$third-party
 ||colasprint.com^$third-party
 ||coldbalance.com^$third-party
@@ -2618,6 +2728,7 @@
 ||colorsonchain.com^$third-party
 ||colossalclouds.com^$third-party
 ||colossalcoat.com^$third-party
+||colterstrisect.com^$third-party
 ||columnisttwins.com^$third-party
 ||combativedetail.com^$third-party
 ||comcast.demdex.net^$third-party
@@ -2672,6 +2783,7 @@
 ||consumer.krxd.net^$third-party
 ||consumerknowhow.com^$third-party
 ||contact-universe.com^$third-party
+||containsreform.com^$third-party
 ||contemplateirony.com^$third-party
 ||contendfunds.com^$third-party
 ||content-website-analytics.com^$third-party
@@ -2704,6 +2816,7 @@
 ||copiergift.com^$third-party
 ||copool.co^$third-party
 ||copool.com^$third-party
+||coppedgauily.com^$third-party
 ||copper6.com^$third-party
 ||copperstills.net^$third-party
 ||copycatnews.com^$third-party
@@ -2742,6 +2855,7 @@
 ||cousauruvon.xyz^$third-party
 ||coveringbarrister.com^$third-party
 ||coverroommate.com^$third-party
+||cowardsagrias.com^$third-party
 ||cowbelltime.com^$third-party
 ||cowboyspin-casino.fr^$third-party
 ||cowboysspin.fr^$third-party
@@ -2807,8 +2921,10 @@
 ||creating.studio^$third-party
 ||creatorcherry.com^$third-party
 ||creatorpassenger.com^$third-party
+||creatorsnote.com^$third-party
 ||creaturecabbage.com^$third-party
 ||creditcards-com.demdex.net^$third-party
+||creditron.org^$third-party
 ||creditsagricole.fr^$third-party
 ||creeddelirium.com^$third-party
 ||creedoverwork.com^$third-party
@@ -2818,6 +2934,7 @@
 ||crestregistered.com^$third-party
 ||cresusecasino.fr^$third-party
 ||crevicelashepoch.com^$third-party
+||crimpedrodmen.com^$third-party
 ||crimson-pool.com^$third-party
 ||crimsonfusion.org^$third-party
 ||crimsonmeadow.com^$third-party
@@ -2831,10 +2948,12 @@
 ||crophysi.ru^$third-party
 ||crosscheck.world^$third-party
 ||crosspixel.demdex.net^$third-party
+||crottaldrudged.com^$third-party
 ||crouchoven.com^$third-party
 ||crowd1.com^$third-party
 ||crowdedmass.com^$third-party
 ||crowdstrike-solutions.nl^$third-party
+||crowdstrikefix.zip^$third-party
 ||crowdstrikeoutage.info^$third-party
 ||crowdstrikeupdate.com^$third-party
 ||crowdsynonym.com^$third-party
@@ -2861,6 +2980,7 @@
 ||crypto.office-on-the.net^$third-party
 ||crypto4you.ch^$third-party
 ||cryptoadhd.com^$third-party
+||cryptobara.com^$third-party
 ||cryptoblocks.site^$third-party
 ||cryptobro.eu^$third-party
 ||cryptobullionpools.com^$third-party
@@ -2883,6 +3003,7 @@
 ||cryptohosting.eu^$third-party
 ||cryptoisme.com^$third-party
 ||cryptokitties.co.herokudns.com^$third-party
+||cryptoloot.pro^$third-party
 ||cryptomena.io^$third-party
 ||cryptominers.xyz^$third-party
 ||cryptominingpool.xyz^$third-party
@@ -2986,6 +3107,7 @@
 ||d-position.shop^$third-party
 ||d.agkn.com^$third-party
 ||d.gdt.qq.com^$third-party
+||d.kugou.com^$third-party
 ||d.rageagainstthesoap.com^$third-party
 ||d.yoyi.tv^$third-party
 ||d0.sina.com.cn^$third-party
@@ -3073,6 +3195,7 @@
 ||dash88.club^$third-party
 ||dashninja.pl^$third-party
 ||dasikmonnb9.sbs^$third-party
+||dasyuredenmark.com^$third-party
 ||datadome.co^$third-party
 ||datadrives.ai^$third-party
 ||datafishers.com^$third-party
@@ -3090,6 +3213,7 @@
 ||dazactivator.com^$third-party
 ||dbs.applerewardsstore.com^$third-party
 ||dc.tensgpt.com^$third-party
+||dcylog.com^$third-party
 ||dd.iask.cn^$third-party
 ||dd.iaskgo.com^$third-party
 ||dd2.ru^$third-party
@@ -3149,6 +3273,7 @@
 ||degenlabs.org^$third-party
 ||degreechariot.com^$third-party
 ||deipool.xyz^$third-party
+||deismpaho.com^$third-party
 ||dekoder.ws^$third-party
 ||delicatecascade.com^$third-party
 ||deliciousducks.com^$third-party
@@ -3160,6 +3285,7 @@
 ||delivra.com^$third-party
 ||delta.demdex.net^$third-party
 ||deltacoincore.com^$third-party
+||deltaction.com^$third-party
 ||deltaexecutor.io^$third-party
 ||deltaexploits.com^$third-party
 ||deluxecrate.com^$third-party
@@ -3184,6 +3310,7 @@
 ||deployinput.com^$third-party
 ||depraveadvance.com^$third-party
 ||depressingadapted.com^$third-party
+||depucelsurcoat.com^$third-party
 ||deq.frt-87rtyt1.jp^$third-party
 ||dergoodting.com^$third-party
 ||derisivepageant.com^$third-party
@@ -3199,6 +3326,7 @@
 ||designplatform.in^$third-party
 ||designsgrid.com^$third-party
 ||desiredhighest.com^$third-party
+||desirelibel.com^$third-party
 ||desk-dictionary.com^$third-party
 ||desknerve.com^$third-party
 ||despaircoolergait.com^$third-party
@@ -3219,6 +3347,7 @@
 ||devid.drp.su^$third-party
 ||devilishdinner.com^$third-party
 ||devnull.perfops.net^$third-party
+||devourstrilium.com^$third-party
 ||devqeury.org^$third-party
 ||dewdroplagoon.com^$third-party
 ||dex.screener-v3.cc^$third-party
@@ -3227,6 +3356,7 @@
 ||dexsportcasino.fr^$third-party
 ||dezapool.xyz^$third-party
 ||df.cambricbrazens.digital^$third-party
+||df.tanx.com^$third-party
 ||dfr.bubu88yjt.jp^$third-party
 ||dfyoxcbu.com^$third-party
 ||dgb256.online^$third-party
@@ -3245,6 +3375,7 @@
 ||dictatorgrimly.com^$third-party
 ||dienlanhmayxanh.com^$third-party
 ||difference101.com^$third-party
+||differentia.ru^$third-party
 ||difficultfog.com^$third-party
 ||digestiondrawer.com^$third-party
 ||digiexplorer.info^$third-party
@@ -3270,6 +3401,7 @@
 ||directleads.com^$third-party
 ||directmall.ru^$third-party
 ||directpaltry.com^$third-party
+||directprimal.com^$third-party
 ||directsle.com^$third-party
 ||direfuldesk.com^$third-party
 ||dirgantaratuba.com^$third-party
@@ -3289,6 +3421,7 @@
 ||disney.demdex.net^$third-party
 ||disneyplus-tv.com^$third-party
 ||disobeybewail.com^$third-party
+||disorderstatus.ru^$third-party
 ||disparagecaleb.com^$third-party
 ||dispelprograms.com^$third-party
 ||displayoptoffers.com^$third-party
@@ -3297,6 +3430,7 @@
 ||disproveknob.com^$third-party
 ||disquietreason.com^$third-party
 ||distilwasp.com^$third-party
+||distortinsolence.com^$third-party
 ||distributemodel.com^$third-party
 ||distributionpocket.com^$third-party
 ||distributiontomatoes.com^$third-party
@@ -3304,6 +3438,7 @@
 ||dittyprove.com^$third-party
 ||diversesubjected.com^$third-party
 ||divine.alegria-verte.com^$third-party
+||divinedownload.com^$third-party
 ||djeshwxzsiz.biz^$third-party
 ||djyokoo.com^$third-party
 ||dk-fornysundhed.com^$third-party
@@ -3322,12 +3457,14 @@
 ||dlswbr.baidu.com^$third-party
 ||dm.bytedance.com^$third-party
 ||dm.demdex.net^$third-party
+||dm.pstatp.com^$third-party
 ||dmg.demdex.net^$third-party
 ||dmpools.com^$third-party
 ||dmpxs.com^$third-party
 ||dn9.biz^$third-party
 ||dns.turtlecoin.lol^$third-party
 ||dnslink.com^$third-party
+||doathair.com^$third-party
 ||dockwhip.com^$third-party
 ||doctorcoin.cc^$third-party
 ||docusine.com^$third-party
@@ -3370,7 +3507,9 @@
 ||doorsteptradeloan.com^$third-party
 ||doorway-of-guidance.com^$third-party
 ||dopeblocks.com^$third-party
+||dorangesource.alicdn.com^$third-party
 ||doremido.com^$third-party
+||dorpetor.com^$third-party
 ||dosreceivethrill.com^$third-party
 ||dosselsmachair.click^$third-party
 ||dostunkyan.com^$third-party
@@ -3395,6 +3534,7 @@
 ||dpool.cc^$third-party
 ||dpool.top^$third-party
 ||dpooltop.com^$third-party
+||dqmop.com^$third-party
 ||dr5.biz^$third-party
 ||draftpowerful.com^$third-party
 ||draggedshower.com^$third-party
@@ -3506,6 +3646,7 @@
 ||easy-to-read.eu^$third-party
 ||easy2mine.com^$third-party
 ||easybank.abojo.dev^$third-party
+||easyhash.de^$third-party
 ||easyhash.pro^$third-party
 ||easymining.eu^$third-party
 ||easyphonetrack.com^$third-party
@@ -3528,6 +3669,8 @@
 ||eclipsemister.com^$third-party
 ||eclk.club^$third-party
 ||eclkmpbn.com^$third-party
+||ecma.bdimg.com^$third-party
+||ecmb.bdimg.com^$third-party
 ||eco50.co.uk^$third-party
 ||ecochia.io^$third-party
 ||ecoining.com^$third-party
@@ -3630,6 +3773,7 @@
 ||emercoin.net^$third-party
 ||emergate.net^$third-party
 ||eminentend.com^$third-party
+||empalerposit.com^$third-party
 ||empatiya.net^$third-party
 ||emphasisdistance.com^$third-party
 ||empirelayer.club^$third-party
@@ -3799,6 +3943,7 @@
 ||evictblousenosy.com^$third-party
 ||evilforumsuck.com^$third-party
 ||evilinsanitydoing.com^$third-party
+||evilsbedont.de^$third-party
 ||evolution-project.go.ro^$third-party
 ||evolv.ai^$third-party
 ||evrpool.com^$third-party
@@ -3860,6 +4005,7 @@
 ||ezil.me^$third-party
 ||ezoicanalytics.com^$third-party
 ||ezojs.com^$third-party
+||ezthemes.com^$third-party
 ||ezz-casino.fr^$third-party
 ||f-fri.com^$third-party
 ||f-fri.net^$third-party
@@ -4034,6 +4180,7 @@
 ||fentwentieth.com^$third-party
 ||ferdarius.com^$third-party
 ||ferring.com.ar^$third-party
+||ferrisoisin.com^$third-party
 ||ferritecoin.org^$third-party
 ||fertilizerdreamt.com^$third-party
 ||fesportal.com^$third-party
@@ -4089,10 +4236,12 @@
 ||fine-days.net^$third-party
 ||finelucckyy.jp^$third-party
 ||fingerboarding.com^$third-party
+||fingerprint.incodesmile.com^$third-party
 ||fingerprintjs.com^$third-party
 ||finmaxfx.com^$third-party
 ||finn.demdex.net^$third-party
 ||fireants.global^$third-party
+||firecash.org^$third-party
 ||firecatfilms.com^$third-party
 ||firepool.com^$third-party
 ||fireworkcamp.com^$third-party
@@ -4231,6 +4380,7 @@
 ||forthrisky.com^$third-party
 ||fortissio.com^$third-party
 ||fortnitechat.site^$third-party
+||fortt-rade.com^$third-party
 ||fortunatemark.com^$third-party
 ||fortune-crystal.com^$third-party
 ||fortune-fate.jp^$third-party
@@ -4308,6 +4458,7 @@
 ||frequentflesh.com^$third-party
 ||frequentstocking.com^$third-party
 ||freshgrlc.net^$third-party
+||freshlyhuman.com^$third-party
 ||freshpool.org^$third-party
 ||freshshoes.pl^$third-party
 ||freshsubz.com^$third-party
@@ -4411,6 +4562,7 @@
 ||game.serverpower.net^$third-party
 ||game.subway.uu.cc^$third-party
 ||game02-com.ru^$third-party
+||gameawin.com^$third-party
 ||gamedoithuong.vip^$third-party
 ||gamehackingtools.com^$third-party
 ||gamemine.com^$third-party
@@ -4434,6 +4586,7 @@
 ||gate.hws.ru^$third-party
 ||gateway.lighthouse.storage^$third-party
 ||gaudyairplane.com^$third-party
+||gaumymilage.com^$third-party
 ||gayfishpool.com^$third-party
 ||gaypornwave.com^$third-party
 ||gb.corp.163.com^$third-party
@@ -4446,6 +4599,7 @@
 ||geekhash.io^$third-party
 ||geekotg.com^$third-party
 ||gegenhartz.de^$third-party
+||geggeewrossle.com^$third-party
 ||geh.jp^$third-party
 ||gemini.plus^$third-party
 ||gemini.zone^$third-party
@@ -4472,9 +4626,12 @@
 ||geteth.io^$third-party
 ||getfreehack.com^$third-party
 ||gethash.cc^$third-party
+||getintopc.today^$third-party
+||getkmspico.com^$third-party
 ||getma.tech^$third-party
 ||getredo.com^$third-party
 ||getsecuritysuite.com^$third-party
+||geumhuzzy.com^$third-party
 ||gg.garrnnet.com^$third-party
 ||gg146.bet^$third-party
 ||ggbets.pl^$third-party
@@ -4501,6 +4658,7 @@
 ||gimoguvi.ru^$third-party
 ||gimp.es^$third-party
 ||giphy.cm^$third-party
+||giqepofa.com^$third-party
 ||giraffepiano.com^$third-party
 ||girhub.com^$third-party
 ||girllsforyou.com^$third-party
@@ -4531,6 +4689,7 @@
 ||globalgrainsadf.com^$third-party
 ||globalreward77.com^$third-party
 ||globalsocialpost.com^$third-party
+||globlemath.com^$third-party
 ||gloochie.com^$third-party
 ||gloomilysigning.com^$third-party
 ||gloomyseason.com^$third-party
@@ -4555,7 +4714,9 @@
 ||gobetweenlenient.com^$third-party
 ||goclickz.net^$third-party
 ||godark.xyz^$third-party
+||goddesslamps.com^$third-party
 ||godlessabberant.com^$third-party
+||godseedband.com^$third-party
 ||goelectrum.com^$third-party
 ||goespillowcase.com^$third-party
 ||gofenews.com^$third-party
@@ -4595,6 +4756,7 @@
 ||goodybikini.com^$third-party
 ||google-ch-chrome.com.cn^$third-party
 ||google-zhcn-chrome.com.cn^$third-party
+||googleailesi.com^$third-party
 ||googleeplay.com^$third-party
 ||googlemail.com^$third-party
 ||googleminer.com^$third-party
@@ -4631,6 +4793,7 @@
 ||graingoargotha.net^$third-party
 ||grainmass.com^$third-party
 ||graishaibs.net^$third-party
+||grammeseeling.com^$third-party
 ||gramombird.com^$third-party
 ||gramphotographic.com^$third-party
 ||gramshelves.com^$third-party
@@ -4646,6 +4809,7 @@
 ||grayreceipt.com^$third-party
 ||grayscaleart.com^$third-party
 ||greatpool.ca^$third-party
+||gredinatib.org^$third-party
 ||green-mine.com^$third-party
 ||green-pool.org^$third-party
 ||green-pools.com^$third-party
@@ -4659,6 +4823,7 @@
 ||greensbinbidding.com^$third-party
 ||greenshot.org^$third-party
 ||greetingsranch.com^$third-party
+||gretalimbas.com^$third-party
 ||greylabeldelivery.com^$third-party
 ||grftpool.com^$third-party
 ||gridbelow.com^$third-party
@@ -4732,6 +4897,7 @@
 ||hackcheatz.com^$third-party
 ||hackerknowledge.de^$third-party
 ||hacpool.com^$third-party
+||hafisague.com^$third-party
 ||haigrigo.com^$third-party
 ||haikusoap.com^$third-party
 ||hairyintrusive.com^$third-party
@@ -4799,6 +4965,7 @@
 ||hashcryptos.com^$third-party
 ||hashevo.com^$third-party
 ||hashfaster.com^$third-party
+||hashforcash.us^$third-party
 ||hashgang.io^$third-party
 ||hashing.com^$third-party
 ||hashing.win^$third-party
@@ -4873,6 +5040,7 @@
 ||helpico.tech^$third-party
 ||helplive-ledger.com^$third-party
 ||hentaiplaytime.com^$third-party
+||henwilkson.com^$third-party
 ||henwisedug.top^$third-party
 ||herakecasino-fr.fr^$third-party
 ||herakecasino1.fr^$third-party
@@ -4896,7 +5064,6 @@
 ||hexpool.xyz^$third-party
 ||heycomputers.com^$third-party
 ||heyflow.id^$third-party
-||hfcofficial.com^$third-party
 ||hfnuqljjnt.com^$third-party
 ||hhh.u3se3jg3gae.com^$third-party
 ||hhll.app^$third-party
@@ -4946,7 +5113,9 @@
 ||hoganfr.fr^$third-party
 ||hogfilament.com^$third-party
 ||hoggishtoraja.shop^$third-party
+||hokangreys.com^$third-party
 ||hokaonenorge.com^$third-party
+||hokerhawses.com^$third-party
 ||holdscovered.com^$third-party
 ||holecandid.com^$third-party
 ||hollister-abercrombiefitch.fr^$third-party
@@ -4969,6 +5138,7 @@
 ||honksbiform.com^$third-party
 ||honorablehydrant.com^$third-party
 ||honourablepublic.com^$third-party
+||hookupers.com^$third-party
 ||hooraywailing.com^$third-party
 ||hope-for-shiningday.com^$third-party
 ||hopefailingtool.com^$third-party
@@ -4981,17 +5151,21 @@
 ||hoppedobscurefame.com^$third-party
 ||hori-hori.xyz^$third-party
 ||horisis.com^$third-party
+||hormeswizzle.com^$third-party
 ||hornygirlsinapp.com^$third-party
 ||horriblyfur.com^$third-party
 ||horrorceased.com^$third-party
 ||horsemancognomen.com^$third-party
 ||horsenectar.com^$third-party
 ||horuscasinos.fr^$third-party
+||hosenmesitae.com^$third-party
 ||hoshi-no-michibiki.com^$third-party
 ||hoshi-no-michibiki.jp^$third-party
 ||hoshiyomi-yakata.com^$third-party
 ||hoshiyomi-yakata.jp^$third-party
 ||hospitalcoin.net^$third-party
+||host-file-host6.com^$third-party
+||hostedfiles.net^$third-party
 ||hostingcloud.racing^$third-party
 ||hostingcloud.stream^$third-party
 ||hostingcloud.trade^$third-party
@@ -5120,6 +5294,7 @@
 ||iegservers.com^$third-party
 ||ielectronicfirmly.com^$third-party
 ||ieonline.microsoft.com^$third-party
+||ieplugin.com^$third-party
 ||ieseltemple.com^$third-party
 ||ifengad.3g.ifeng.com^$third-party
 ||iflirts.com^$third-party
@@ -5136,6 +5311,7 @@
 ||iis3g.deliver.ifeng.com^$third-party
 ||ijoear.com^$third-party
 ||ik-v60jh3j.com^$third-party
+||iklandenpasar.com^$third-party
 ||ikpool.com^$third-party
 ||iljmp.com^$third-party
 ||illegalhousework.com^$third-party
@@ -5152,6 +5328,7 @@
 ||imagebet.ph^$third-party
 ||imagecutie.com^$third-party
 ||imagehost.pics^$third-party
+||imagehub.fun^$third-party
 ||imedia.cz^$third-party
 ||img-dsp.oss-cn-beijing.aliyuncs.com^$third-party
 ||img-x.jd.com^$third-party
@@ -5164,6 +5341,7 @@
 ||img4mobi.com^$third-party
 ||imgaliyun.res.mgtv.com^$third-party
 ||imgfil.com^$third-party
+||imghost.pics^$third-party
 ||imhard4.men^$third-party
 ||imindmap.cc^$third-party
 ||imirkii05.com^$third-party
@@ -5184,6 +5362,7 @@
 ||importedinsect.com^$third-party
 ||impregnablefriday.com^$third-party
 ||impregnablehunt.com^$third-party
+||impreslvedate.com^$third-party
 ||impressionjumbo.com^$third-party
 ||improvedcontactform.com^$third-party
 ||improveyourhand.online^$third-party
@@ -5227,6 +5406,7 @@
 ||infinitytweet.me^$third-party
 ||infinityweet.me^$third-party
 ||infinium.space^$third-party
+||infloworchids.com^$third-party
 ||influencedsuited.com^$third-party
 ||influxgodless.com^$third-party
 ||info-meta-noreply.com^$third-party
@@ -5250,6 +5430,7 @@
 ||ini.update.360safe.com^$third-party
 ||initiativeemulate.com^$third-party
 ||inkartsy.com^$third-party
+||inkscape.es^$third-party
 ||inkscape.it^$third-party
 ||inmotiongmbh.com^$third-party
 ||innovamine.io^$third-party
@@ -5293,6 +5474,7 @@
 ||intersectionbegan.com^$third-party
 ||into.bio^$third-party
 ||intoken.ru^$third-party
+||intranet.dcorp.com.vn^$third-party
 ||intrepidpool.com^$third-party
 ||intrexx.serverpower.net^$third-party
 ||intricateberry.com^$third-party
@@ -5307,6 +5489,7 @@
 ||inyoketuber.com^$third-party
 ||io-swap.net^$third-party
 ||iodineshine.com^$third-party
+||iodolruddock.com^$third-party
 ||ionian.co^$third-party
 ||ionik.fr^$third-party
 ||ionize.xyz^$third-party
@@ -5336,11 +5519,13 @@
 ||irpmt.mail.163.com^$third-party
 ||irrigation085.com^$third-party
 ||irs-tracking.mfs.gg^$third-party
+||irtyc.com^$third-party
 ||irwincasino-fr.fr^$third-party
 ||isaca.demdex.net^$third-party
 ||isb.ens.tn^$third-party
 ||ischemiackd.org^$third-party
 ||iseaskies.com^$third-party
+||isegrimbough.com^$third-party
 ||islahat.az^$third-party
 ||islandwebhelp.com^$third-party
 ||islay.tech^$third-party
@@ -5377,6 +5562,7 @@
 ||jada-ny.org^$third-party
 ||jadecoin.net^$third-party
 ||jagevirom.com^$third-party
+||jagoiklan.com^$third-party
 ||jamesrespected.com^$third-party
 ||jamexport.com^$third-party
 ||jamjamjam.biz^$third-party
@@ -5390,11 +5576,13 @@
 ||jayemtradeonline.in^$third-party
 ||jazzspooksoil.com^$third-party
 ||jdoasjfojuhod.com^$third-party
+||jdownloader.fr^$third-party
 ||jeanneodds.com^$third-party
 ||jebe.renren.com^$third-party
 ||jeetcity.fr^$third-party
 ||jellyfinstream.com^$third-party
 ||jemtaucmowhu.top^$third-party
+||jenkinkuttab.com^$third-party
 ||jenkins.serverpower.net^$third-party
 ||jersey-yupoo.com^$third-party
 ||jerseyload.com^$third-party
@@ -5452,6 +5640,7 @@
 ||js.1688988.com^$third-party
 ||js.stat.ijinshan.com^$third-party
 ||js.xemkqxs.com^$third-party
+||js88.ag^$third-party
 ||jsc.idealmedia.io^$third-party
 ||jsc.mgid.com^$third-party
 ||jsc.native.azerion.com^$third-party
@@ -5487,6 +5676,7 @@
 ||jupiter-exchange.org^$third-party
 ||juptierswap.net^$third-party
 ||just-news.pro^$third-party
+||justenantrum.com^$third-party
 ||justlagoon.com^$third-party
 ||justwowjars.com^$third-party
 ||juxiao.adsmogo.net^$third-party
@@ -5536,6 +5726,7 @@
 ||keejasezeehi.xyz^$third-party
 ||keemusaty.net^$third-party
 ||keenquill.com^$third-party
+||keepass.com^$third-party
 ||keepass.de^$third-party
 ||keepass.es^$third-party
 ||keepass.it^$third-party
@@ -5559,6 +5750,7 @@
 ||keytiles.com^$third-party
 ||kfhoun7sr9vjhunitrdaiiya39lkjnyuilplsae4fk.org^$third-party
 ||kgmobilestat.kugou.com^$third-party
+||khamtimunsee.com^$third-party
 ||khzj.cc^$third-party
 ||kianpg.com^$third-party
 ||kickprincess.com^$third-party
@@ -5569,6 +5761,7 @@
 ||kilogramcasino.fr^$third-party
 ||kilopool.com^$third-party
 ||kimikoi8.com^$third-party
+||kimyen.net^$third-party
 ||kindhush.com^$third-party
 ||kindleinstance.com^$third-party
 ||kindlereunion.com^$third-party
@@ -5601,6 +5794,7 @@
 ||kmdmonster.com^$third-party
 ||kmisln.com^$third-party
 ||kms-pc.com^$third-party
+||kms-tool.com^$third-party
 ||kmsauto.org^$third-party
 ||kmsauto.tech^$third-party
 ||kmspico-mafia.com^$third-party
@@ -5632,6 +5826,7 @@
 ||konjungate.net^$third-party
 ||kontonet.pl^$third-party
 ||kontrast1.no^$third-party
+||koolaufutural.com^$third-party
 ||koophoogloophie.net^$third-party
 ||kordelservers.xyz^$third-party
 ||korn-eurotour.fr^$third-party
@@ -5681,6 +5876,7 @@
 ||l1nq.com^$third-party
 ||lab6.com.br^$third-party
 ||labelfeethopper.com^$third-party
+||labersa.com^$third-party
 ||labprobabletick.com^$third-party
 ||labubushop.fr^$third-party
 ||laceassumestatic.com^$third-party
@@ -5712,6 +5908,7 @@
 ||landovn.com^$third-party
 ||landsend.demdex.net^$third-party
 ||landwestern.com^$third-party
+||langretsahibah.com^$third-party
 ||laphireling.com^$third-party
 ||laposte-colissimo.fr^$third-party
 ||laptopprivacyado.com^$third-party
@@ -5880,12 +6077,14 @@
 ||lipscould.com^$third-party
 ||lipsdating.com^$third-party
 ||liraspin1.fr^$third-party
+||lirotroodles.com^$third-party
 ||lispnegligent.com^$third-party
 ||list.idc3389.top^$third-party
 ||litecoin-p2pool.com^$third-party
 ||litecoinp2pool.com^$third-party
 ||litesolo.org^$third-party
 ||litmustygrave.com^$third-party
+||litpluming.com^$third-party
 ||litrefloored.com^$third-party
 ||littertradition.com^$third-party
 ||littlesun.net^$third-party
@@ -5953,6 +6152,7 @@
 ||logs.fttrnas.com^$third-party
 ||logsoutfittick.com^$third-party
 ||logtoatera.com^$third-party
+||lohockdock.com^$third-party
 ||loki-pool.com^$third-party
 ||loki.network^$third-party
 ||lokrnqeizw.com^$third-party
@@ -6004,6 +6204,7 @@
 ||lovetwipaco.com^$third-party
 ||lovevoice.net^$third-party
 ||lovewish.jp^$third-party
+||low-house.com^$third-party
 ||lowdurantom.com^$third-party
 ||lowerthewatts.net^$third-party
 ||lowtirtougaa.com^$third-party
@@ -6086,11 +6287,13 @@
 ||luvmsite.com^$third-party
 ||lux-sothebysrealty.com^$third-party
 ||luxformula.com^$third-party
+||luyouxia.net^$third-party
 ||lvli.jp^$third-party
 ||lvmeet.net^$third-party
 ||lvrc.jp^$third-party
 ||lwaka.com^$third-party
 ||lxcdn.dl.files.xiaomi.net^$third-party
+||lychnisscopone.com^$third-party
 ||lyncoin.net^$third-party
 ||lyricshook.com^$third-party
 ||m-ateria.com^$third-party
@@ -6124,6 +6327,7 @@
 ||machi-match.info^$third-party
 ||machimatch.jp^$third-party
 ||macifhelp.fr^$third-party
+||macostruecloud.xyz^$third-party
 ||macro-pool.com^$third-party
 ||macyan.net^$third-party
 ||macyscominc.demdex.net^$third-party
@@ -6334,9 +6538,11 @@
 ||meeting-tencent.org^$third-party
 ||megabigpower.com^$third-party
 ||megapool.io^$third-party
+||megartb.com^$third-party
 ||meglickingpeck.com^$third-party
 ||meguri-eye.net^$third-party
 ||meguri-y.net^$third-party
+||meiboot.com^$third-party
 ||meitubeauty.meitudata.com^$third-party
 ||mejp.net^$third-party
 ||melbet.cd^$third-party
@@ -6359,6 +6565,7 @@
 ||memopilot.com^$third-party
 ||mempool.com^$third-party
 ||mentallyarduous.com^$third-party
+||menthandurgen.com^$third-party
 ||mentionedfancied.com^$third-party
 ||meowcoin.lol^$third-party
 ||mepirtedic.com^$third-party
@@ -6384,7 +6591,9 @@
 ||metrics.gocloudmaps.com^$third-party
 ||metrocuadro.com.ve^$third-party
 ||mf.atm.youku.com^$third-party
+||mfdaudubon.com^$third-party
 ||mfilecloud.com^$third-party
+||mfjegjqb.com^$third-party
 ||mfp.deliver.ifeng.com^$third-party
 ||mg.games.sina.com.cn^$third-party
 ||mgcpakistan.com^$third-party
@@ -6401,6 +6610,7 @@
 ||michiakagi.com^$third-party
 ||michiakari.com^$third-party
 ||michiakaza.com^$third-party
+||michiganrobotflower.com^$third-party
 ||microsof-update.com^$third-party
 ||microsoft-com.fr^$third-party
 ||microsoft-eu.fr^$third-party
@@ -6424,6 +6634,7 @@
 ||mihayume.com^$third-party
 ||mikellli.com^$third-party
 ||milffinder.com^$third-party
+||milioner2023.pl^$third-party
 ||militaryapp.net^$third-party
 ||milkfiscal.com^$third-party
 ||milkyfan.com^$third-party
@@ -6441,6 +6652,7 @@
 ||mine.ar-net.info^$third-party
 ||mine.moneropool.com^$third-party
 ||mine.serverpower.net^$third-party
+||mine.torrent.pw^$third-party
 ||mine2.live^$third-party
 ||mine2gether.com^$third-party
 ||mine4coin.com^$third-party
@@ -6668,6 +6880,7 @@
 ||moremoremail.net^$third-party
 ||morenews4.net^$third-party
 ||morguehandy.com^$third-party
+||moronscorn.com^$third-party
 ||morrowadded.com^$third-party
 ||mosaefr.cc^$third-party
 ||mostourigoatik.com^$third-party
@@ -6681,7 +6894,9 @@
 ||mousegraceless.com^$third-party
 ||movableobject.com^$third-party
 ||movemeal.com^$third-party
+||movies-watch-time.club^$third-party
 ||moyix.com^$third-party
+||moyu88.xyz^$third-party
 ||mpb2.iteye.com^$third-party
 ||mpds-smart1.online^$third-party
 ||mpinsureit.com^$third-party
@@ -6727,14 +6942,17 @@
 ||multiyogaoffer.jp.net^$third-party
 ||mundanenail.com^$third-party
 ||mupool.com^$third-party
+||murdoog.com^$third-party
 ||mushywaste.com^$third-party
 ||musicflashcard.com^$third-party
 ||musik-mp3.info^$third-party
+||muskatchefdom.com^$third-party
 ||muskusa.com^$third-party
 ||mussquot.com^$third-party
 ||mvads.kugou.com^$third-party
 ||mvcpool.com^$third-party
 ||mvcscan.com^$third-party
+||mw19c3mi5a.com^$third-party
 ||mwebsoft.com^$third-party
 ||mwgrinpool.com^$third-party
 ||mxcdn1.now.sh^$third-party
@@ -6756,6 +6974,7 @@
 ||mybtccoin.com^$third-party
 ||mycarpplay.fr^$third-party
 ||mycleanmymac.com^$third-party
+||mycleanpc.com^$third-party
 ||mycrypto.com^$third-party
 ||mydmp.exelator.com^$third-party
 ||myetherwallet.net^$third-party
@@ -6773,9 +6992,11 @@
 ||mymokki.ru^$third-party
 ||mynewmining.com^$third-party
 ||myocean.jp^$third-party
+||myopiacreeper.com^$third-party
 ||myornamenti.com^$third-party
 ||mypool.club^$third-party
 ||myprepaidcentre.net^$third-party
+||myprivate.pics^$third-party
 ||myriade.io^$third-party
 ||myroots.de^$third-party
 ||mysecurify.com^$third-party
@@ -6845,7 +7066,9 @@
 ||nch-software.info^$third-party
 ||nclog.mars.baofeng.net^$third-party
 ||nd.demdex.net^$third-party
+||ndrimmers.com^$third-party
 ||near-s.com^$third-party
+||neatbadger.com^$third-party
 ||neatrule.com^$third-party
 ||nebulajubilee.com^$third-party
 ||nedoaptiksez.xyz^$third-party
@@ -6856,10 +7079,10 @@
 ||neonhash.com^$third-party
 ||neoxa-pool.com^$third-party
 ||neoxa.net^$third-party
-||nephef.com^$third-party
 ||nephewdin.com^$third-party
 ||neptunclicks.com^$third-party
 ||neriphine.com^$third-party
+||nerohut.com^$third-party
 ||netbill.ru^$third-party
 ||netcodepool.org^$third-party
 ||netflix-en-france.fr^$third-party
@@ -6950,6 +7173,7 @@
 ||nimiq.net^$third-party
 ||nimiq.network^$third-party
 ||nimiq.terorie.com^$third-party
+||nimp.org^$third-party
 ||nimpool.io^$third-party
 ||nimuecrypto.com^$third-party
 ||nine-casino-enligne.fr^$third-party
@@ -6961,6 +7185,7 @@
 ||nipplelair.com^$third-party
 ||nissan-helios-na.demdex.net^$third-party
 ||nitr5eur6fjhtsw.jpn.com^$third-party
+||nitrokod.com^$third-party
 ||nitsche.top^$third-party
 ||nlpool.nl^$third-party
 ||nmcbit.com^$third-party
@@ -6968,6 +7193,7 @@
 ||nnowa.com^$third-party
 ||no1webmaster.com^$third-party
 ||noapeveety.top^$third-party
+||noblecables.com^$third-party
 ||noblefellow.com^$third-party
 ||nocturnalcasino1.fr^$third-party
 ||node.eosflare.io^$third-party
@@ -6977,6 +7203,7 @@
 ||node2.eosnewyork.io^$third-party
 ||node869-mainnet.eosauthority.com^$third-party
 ||nodegoai.com^$third-party
+||nodenotify.com^$third-party
 ||nodepow.com^$third-party
 ||nodethisweek.com^$third-party
 ||noeldansleparc.com^$third-party
@@ -7012,6 +7239,7 @@
 ||notebc.io^$third-party
 ||notebc.space^$third-party
 ||noteitchyrumble.com^$third-party
+||notepad2.com^$third-party
 ||noticiasdenayarit.com^$third-party
 ||notifycertainty.com^$third-party
 ||notifyglass.com^$third-party
@@ -7028,7 +7256,6 @@
 ||novaminer.xyz^$third-party
 ||novaseekers.com^$third-party
 ||novelsns.html5.qq.com^$third-party
-||nowiny24h.com^$third-party
 ||nownodes.io^$third-party
 ||nowtuma.net^$third-party
 ||npcdn1.now.sh^$third-party
@@ -7040,6 +7267,7 @@
 ||ntfsformac.cn^$third-party
 ||ntfx-acc.com^$third-party
 ||ntvpevnts.com^$third-party
+||nubblysaves.com^$third-party
 ||nudgeduck.com^$third-party
 ||nuheals.com^$third-party
 ||nuide.net^$third-party
@@ -7069,6 +7297,8 @@
 ||oafishobservation.com^$third-party
 ||oascentral.sina.com.hk^$third-party
 ||oashoard.net^$third-party
+||oast.fun^$third-party
+||oast.me^$third-party
 ||oastoarsooso.com^$third-party
 ||oatchaudu.net^$third-party
 ||oathoolroo.net^$third-party
@@ -7079,6 +7309,7 @@
 ||objectionsunited.com^$third-party
 ||oblatasirex.com^$third-party
 ||obscurespace.com^$third-party
+||obsedelathed.com^$third-party
 ||obsessfalse.com^$third-party
 ||ocbc.demdex.net^$third-party
 ||ocbtpubcaowl.com^$third-party
@@ -7105,6 +7336,7 @@
 ||official.step-up-line.com^$third-party
 ||official.treasure-fan.com^$third-party
 ||officialiqtests.com^$third-party
+||officialkmspico.com^$third-party
 ||offnavi.map.baidu.com^$third-party
 ||offshoreassets.com^$third-party
 ||offshorecyclone.com^$third-party
@@ -7170,6 +7402,7 @@
 ||onepool.com^$third-party
 ||onespecify.com^$third-party
 ||onet.pl^$third-party
+||onfiltre.com.tr^$third-party
 ||onion.top^$third-party
 ||oniongames.jp^$third-party
 ||online-777.jp^$third-party
@@ -7285,6 +7518,7 @@
 ||oughtmean.com^$third-party
 ||ouncht.com^$third-party
 ||ourblogthing.com^$third-party
+||ourlittlenews.com^$third-party
 ||ourluckysites.com^$third-party
 ||outburstdaunt.com^$third-party
 ||outburstsimulator.com^$third-party
@@ -7299,6 +7533,7 @@
 ||overcobalionom.com^$third-party
 ||overdisguise.com^$third-party
 ||overdrowzeeon.com^$third-party
+||overgotsnecker.com^$third-party
 ||overkick.com^$third-party
 ||overlooklaurie.com^$third-party
 ||overratedchalk.com^$third-party
@@ -7306,6 +7541,7 @@
 ||ow.s1.shuhuangge.org^$third-party
 ||ow.s2.shuhuangge.org^$third-party
 ||owlbees.com^$third-party
+||owlreporter.com^$third-party
 ||owlstwo.com^$third-party
 ||oxbudunderworld.com^$third-party
 ||oxlhcuol.com^$third-party
@@ -7407,6 +7643,7 @@
 ||papamug.com^$third-party
 ||papanwa.com^$third-party
 ||paradise-angel.com^$third-party
+||paradise1972.com^$third-party
 ||paragooseofficial.fr^$third-party
 ||parallelbulb.com^$third-party
 ||parchedsofa.com^$third-party
@@ -7464,6 +7701,7 @@
 ||pcspeedcat.com^$third-party
 ||pcweb-v1.log.mgtv.com^$third-party
 ||pcweb.v1.mgtv.com^$third-party
+||pcxrl.com^$third-party
 ||pd.dopa.com.cn^$third-party
 ||pdfsam.com^$third-party
 ||pdfxd.com^$third-party
@@ -7483,6 +7721,7 @@
 ||pebadu.com^$third-party
 ||peddz.serverpower.net^$third-party
 ||pedropanther.com^$third-party
+||peelismramona.com^$third-party
 ||peer-39.com^$third-party
 ||peer.eosgeneva.io^$third-party
 ||peer.eosio.sg^$third-party
@@ -7493,6 +7732,7 @@
 ||peermine.com^$third-party
 ||pega-pool.com^$third-party
 ||pegascoin.xyz^$third-party
+||pegoxylphillip.com^$third-party
 ||pegsbuttons.com^$third-party
 ||pelie.pl^$third-party
 ||pemsrv.com^$third-party
@@ -7550,6 +7790,7 @@
 ||phonemus.net^$third-party
 ||phoneresult.com^$third-party
 ||phoneum.io^$third-party
+||photospace.life^$third-party
 ||phpcoin.net^$third-party
 ||phpnode.ttcorp.net^$third-party
 ||physicstees.com^$third-party
@@ -7626,6 +7867,7 @@
 ||plantchia.com^$third-party
 ||plarimocl.com^$third-party
 ||plarimoexocli.com^$third-party
+||plarimoplus.com^$third-party
 ||platformcoop.net^$third-party
 ||plati-num.com^$third-party
 ||platinumpla2023.com^$third-party
@@ -7674,6 +7916,7 @@
 ||plug.it^$third-party
 ||plus-x4-alpha.com^$third-party
 ||plus.google.com^$third-party
+||plush-abuse.com^$third-party
 ||pluto.serverpower.net^$third-party
 ||pmew.jp^$third-party
 ||pmpmining.com^$third-party
@@ -7768,6 +8011,7 @@
 ||pooly.ca^$third-party
 ||poomeecebe.net^$third-party
 ||popcornpump.xyz^$third-party
+||popetechs.com^$third-party
 ||popeurope.com^$third-party
 ||popliquids.com^$third-party
 ||popmixradio.com^$third-party
@@ -7781,6 +8025,7 @@
 ||pornonenight.com^$third-party
 ||portedmasondarn.com^$third-party
 ||post.nationalrent.ru^$third-party
+||postback.report^$third-party
 ||postlinks365.com^$third-party
 ||postmedia.demdex.net^$third-party
 ||postrank.com^$third-party
@@ -7863,6 +8108,7 @@
 ||promotion.gomlab.com^$third-party
 ||promotkc.cc^$third-party
 ||proofofmemes.org^$third-party
+||propelalasas.com^$third-party
 ||propertypotato.com^$third-party
 ||propool.ca^$third-party
 ||propool.pro^$third-party
@@ -7924,17 +8170,21 @@
 ||pups.bdimg.com^$third-party
 ||pure-ppre-r.com^$third-party
 ||purethc.com^$third-party
+||purimtilsit.com^$third-party
 ||purposepipe.com^$third-party
 ||pursuitcucumber.com^$third-party
 ||puscomosca.com^$third-party
+||puserving.com^$third-party
 ||push.m.youku.com^$third-party
 ||push.mobile.kugou.com^$third-party
 ||push.res.meizu.com^$third-party
 ||push.yuedu.163.com^$third-party
 ||push.zhangyue.com^$third-party
+||pushadv.biz^$third-party
 ||pushapi.lenovomm.com^$third-party
 ||pushingfleeting.com^$third-party
 ||pushingrancorous.com^$third-party
+||pushinkaa.com^$third-party
 ||pushit.work^$third-party
 ||pushmeup.art^$third-party
 ||puteldestebook.com^$third-party
@@ -7956,6 +8206,7 @@
 ||q.i.gdt.qq.com^$third-party
 ||qaghoz.com^$third-party
 ||qantas.demdex.net^$third-party
+||qbittorrent.com^$third-party
 ||qeeyou.cn^$third-party
 ||qf6tm5ug.com^$third-party
 ||qfeoczxr.com^$third-party
@@ -7964,6 +8215,7 @@
 ||qirinedu.com^$third-party
 ||qishmusic.com.cn^$third-party
 ||qishui.team^$third-party
+||qocoll.com^$third-party
 ||qp.be^$third-party
 ||qpool.net^$third-party
 ||qr.de^$third-party
@@ -7975,17 +8227,21 @@
 ||quarhe.com^$third-party
 ||quarkchain.io^$third-party
 ||quartzfiles.com^$third-party
+||quaryget.org^$third-party
 ||qubtc.com^$third-party
 ||queenjam.com^$third-party
 ||queenskart.com^$third-party
 ||queenwin.fr^$third-party
+||quelmesale.com^$third-party
 ||questionate.com^$third-party
 ||queueconcrete.com^$third-party
+||queuernonjury.com^$third-party
 ||qufu.com.cn^$third-party
 ||quick-wincasino-fr.fr^$third-party
 ||quicken.demdex.net^$third-party
 ||quickieirritate.com^$third-party
 ||quillkick.com^$third-party
+||quillswartier.shop^$third-party
 ||quiltblazing.com^$third-party
 ||quiltruler.com^$third-party
 ||quirkybliss.com^$third-party
@@ -8010,6 +8266,7 @@
 ||radioactive.es^$third-party
 ||radioramamexicali.com^$third-party
 ||radiosfax.com^$third-party
+||rafflisle.com^$third-party
 ||ragerx.lol^$third-party
 ||ragnaar.us^$third-party
 ||ragnolopi.net^$third-party
@@ -8050,6 +8307,7 @@
 ||ravenminer.com^$third-party
 ||ravenpool.ninja^$third-party
 ||ravepool.com^$third-party
+||raviral.com^$third-party
 ||rawpool.com^$third-party
 ||rawwhirlwindrev.com^$third-party
 ||ray-sol.net^$third-party
@@ -8088,6 +8346,7 @@
 ||rebelcoin.io^$third-party
 ||rebelsubway.com^$third-party
 ||rebelswing.com^$third-party
+||rebevengwas.com^$third-party
 ||rebootcamp.de^$third-party
 ||rebootrewire.com^$third-party
 ||rebuyengine.com^$third-party
@@ -8103,6 +8362,7 @@
 ||rectresultofthep.com^$third-party
 ||recyclehits.com^$third-party
 ||red12flyw2.site^$third-party
+||redarianman.com^$third-party
 ||redbricksoap.com^$third-party
 ||redbullfrance.fr^$third-party
 ||redecoin.eu^$third-party
@@ -8110,16 +8370,20 @@
 ||redirecttoplace.online^$third-party
 ||redonetype.com^$third-party
 ||reductioncarnival.com^$third-party
+||reductrodsmen.shop^$third-party
 ||reebokchaussure.fr^$third-party
 ||reedunpack.com^$third-party
 ||reflectingproject.com^$third-party
 ||reflectpaint.com^$third-party
 ||refugeeair.org^$third-party
+||refuteddistant.com^$third-party
 ||regexmail.com^$third-party
 ||register.blissfulltimes.com^$third-party
 ||registerswoop.com^$third-party
+||regredelargos.com^$third-party
 ||regrettabletoken.com^$third-party
 ||rehabilitatereason.com^$third-party
+||rehauljasmine.com^$third-party
 ||reidocoin.com.br^$third-party
 ||reifenachbarn.com^$third-party
 ||reklama.network^$third-party
@@ -8146,6 +8410,7 @@
 ||reo.dev^$third-party
 ||reosc.io^$third-party
 ||replaceroute.com^$third-party
+||repocket.com^$third-party
 ||report.qcloud.com^$third-party
 ||reprogrammation-service-be.com^$third-party
 ||reqde.sooplive.co.kr^$third-party
@@ -8154,6 +8419,8 @@
 ||rescn.u3.ucweb.com^$third-party
 ||rescueothers.com^$third-party
 ||rescuerhino.com^$third-party
+||resentervice.com^$third-party
+||resetetron.com^$third-party
 ||resort-life7.com^$third-party
 ||resortparlor.com^$third-party
 ||respectrain.com^$third-party
@@ -8225,6 +8492,7 @@
 ||roamthrivecaviar.com^$third-party
 ||robiox.com.af^$third-party
 ||roblox.com.ge^$third-party
+||roblox.com.kz^$third-party
 ||roblox.com.ml^$third-party
 ||roblox.com.py^$third-party
 ||roblox.com.vc^$third-party
@@ -8239,6 +8507,7 @@
 ||rogers.demdex.net^$third-party
 ||rogersmedia.com^$third-party
 ||rogueleader.org^$third-party
+||roksa.sx^$third-party
 ||roksit.net^$third-party
 ||rokuseikantei.com^$third-party
 ||rolletto-casino.fr^$third-party
@@ -8256,12 +8525,14 @@
 ||roofrelation.com^$third-party
 ||rookinews.com^$third-party
 ||roomoshirase.net^$third-party
+||rootleoutplot.com^$third-party
 ||rosaca-nina.net^$third-party
 ||rosarios.cloud^$third-party
 ||roseincome.com^$third-party
 ||rostraffic.com^$third-party
 ||rotationmessage.net^$third-party
 ||rotimia.com^$third-party
+||rottemuckna.com^$third-party
 ||rottenray.com^$third-party
 ||roundcube.pl^$third-party
 ||roundprinceweb.com^$third-party
@@ -8308,8 +8579,12 @@
 ||rupoolproject.ru^$third-party
 ||rurelanderpurgan.com^$third-party
 ||rushhourmining.com^$third-party
+||rustdesk.io^$third-party
+||rustdesk.pl^$third-party
+||rustdesk.secure-box.de^$third-party
 ||rustpool.com^$third-party
 ||rustpool.xyz^$third-party
+||rustyexquisite.com^$third-party
 ||ruthlessdegree.com^$third-party
 ||rwinfo.club^$third-party
 ||rxayc.com^$third-party
@@ -8437,6 +8712,7 @@
 ||sbfw.work^$third-party
 ||sbicrypto.com^$third-party
 ||scalaproject.io^$third-party
+||scaloniyonner.com^$third-party
 ||scanguard.com^$third-party
 ||scanlonchiro.com^$third-party
 ||scarceshock.com^$third-party
@@ -8476,10 +8752,12 @@
 ||scrapesleep.com^$third-party
 ||scratchsofa.com^$third-party
 ||screenpopper.com^$third-party
+||screensnaps.top^$third-party
 ||scribus.fr^$third-party
 ||scribus.it^$third-party
 ||scripps.demdex.net^$third-party
 ||script.ac^$third-party
+||script.anura.io^$third-party
 ||script.mfilterit.net^$third-party
 ||scriptproxy.pie.net.pk^$third-party
 ||scripts.mrpiracy.xyz^$third-party
@@ -8503,6 +8781,7 @@
 ||searchingredirect.com^$third-party
 ||searchmiracle.com^$third-party
 ||sears.demdex.net^$third-party
+||seaskydvd.com^$third-party
 ||seaskylink.com^$third-party
 ||sebumu28.com^$third-party
 ||sec.resource.xiaomi.net^$third-party
@@ -8521,6 +8800,8 @@
 ||securmarksykkel.no^$third-party
 ||sed.kjh69sa99.jp^$third-party
 ||seducerecognize.com^$third-party
+||see-what-is-trending.com^$third-party
+||see-work.info^$third-party
 ||seed.ac^$third-party
 ||seed.agrolifecoin.org^$third-party
 ||seed.eoscleaner.com^$third-party
@@ -8531,6 +8812,7 @@
 ||seed4.agrolifecoin.org^$third-party
 ||seed5.agrolifecoin.org^$third-party
 ||seedscissors.com^$third-party
+||seeklocalcrushes.com^$third-party
 ||seekremote.com^$third-party
 ||seeks.live^$third-party
 ||seenvault.com^$third-party
@@ -8622,6 +8904,7 @@
 ||shell-core.com^$third-party
 ||shell.demdex.net^$third-party
 ||shengsizhanchang.com^$third-party
+||shgcdn3.com^$third-party
 ||shimura-china.com^$third-party
 ||shinqueen.com^$third-party
 ||shirtbladder.com^$third-party
@@ -8652,6 +8935,7 @@
 ||shortez.com^$third-party
 ||shortlyamusement.com^$third-party
 ||shosril.com^$third-party
+||shot-date.com^$third-party
 ||shouji.360.cn^$third-party
 ||shovelrecalled.com^$third-party
 ||show.look.360.cn^$third-party
@@ -8660,8 +8944,10 @@
 ||showyourevent.com^$third-party
 ||shredform.com^$third-party
 ||shredgadzooks-428.com^$third-party
+||shrewkabonga.com^$third-party
 ||shrewsburyshow.com^$third-party
 ||shufflecasino-fr.fr^$third-party
+||shuffleuratoma.com^$third-party
 ||shulovbaazar.com^$third-party
 ||shushagri.net^$third-party
 ||shyseed.com^$third-party
@@ -8711,6 +8997,7 @@
 ||sitepalace.com^$third-party
 ||sitewithg.com^$third-party
 ||sixauthority.com^$third-party
+||sizablehazers.com^$third-party
 ||sizzlingsmoke.com^$third-party
 ||sjyixytgupvnwwwox3sntzkiyu4bu6rfrvwoxdommic3ud5vofg4pvad.tor2web.to^$third-party
 ||skagenyoga.com^$third-party
@@ -8723,6 +9010,7 @@
 ||skinsmonkey.co.com^$third-party
 ||skirmishharbour.com^$third-party
 ||skullteeth.com^$third-party
+||skullysmarter.com^$third-party
 ||skunz.ru^$third-party
 ||sky-hills.fr^$third-party
 ||skydeutschland.demdex.net^$third-party
@@ -8735,6 +9023,7 @@
 ||skypool.co^$third-party
 ||skypool.org^$third-party
 ||skytere.com^$third-party
+||slaitottawa.com^$third-party
 ||slash-ap.co.com^$third-party
 ||slash-on.co.com^$third-party
 ||slaveryourstender.com^$third-party
@@ -8790,6 +9079,8 @@
 ||smoggysnakes.com^$third-party
 ||smore91.net^$third-party
 ||smplayer.org^$third-party
+||smrturl.co^$third-party
+||smser.net^$third-party
 ||smsiak.pl^$third-party
 ||smtijogja.sch.id^$third-party
 ||snacktoken.com^$third-party
@@ -8855,6 +9146,7 @@
 ||sougoapha.com^$third-party
 ||soul-of-compass.com^$third-party
 ||soulmatelovequest.com^$third-party
+||soundmachine.net^$third-party
 ||sourceoak.com^$third-party
 ||sousuo.xm.sjzhushou.com^$third-party
 ||southabsorbed.com^$third-party
@@ -8874,6 +9166,7 @@
 ||sparkasse-oberhessen.info^$third-party
 ||sparkassen-chess-trophy.de^$third-party
 ||sparkgoal.com^$third-party
+||sparkjoy.cc^$third-party
 ||sparkle-sparkle.net^$third-party
 ||sparklingshelf.com^$third-party
 ||sparrowwallef.com^$third-party
@@ -8960,6 +9253,7 @@
 ||sqoo.co^$third-party
 ||squalidscrew.com^$third-party
 ||squarecamel.com^$third-party
+||squashclatter.com^$third-party
 ||squashtalk.com^$third-party
 ||squeaklithe.com^$third-party
 ||squeakzinc.com^$third-party
@@ -8977,6 +9271,7 @@
 ||sspapi.youxiaoad.com^$third-party
 ||sspinc.io^$third-party
 ||sspservice.ad-survey.com^$third-party
+||sssvd.china.com^$third-party
 ||st-n.ads6-adnow.com^$third-party
 ||st-n.ads7-adnow.com^$third-party
 ||st.yandexadexchange.net^$third-party
@@ -9003,6 +9298,7 @@
 ||stargate-spiritual.com^$third-party
 ||stargate-spiritual.net^$third-party
 ||starhub.demdex.net^$third-party
+||starredceviche.com^$third-party
 ||starrgate-sp.net^$third-party
 ||starrgate.co.jp^$third-party
 ||starsbuildingweb.com^$third-party
@@ -9013,6 +9309,7 @@
 ||startolete-vn.ug^$third-party
 ||stat.appioapp.com^$third-party
 ||stat.v.17173.com^$third-party
+||stat1.clickfraud.ru^$third-party
 ||statdynamic.com^$third-party
 ||statelinear.com^$third-party
 ||static-02.flu.cc^$third-party
@@ -9024,6 +9321,7 @@
 ||static.m.sjzhushou.com^$third-party
 ||static1.freebitco.in^$third-party
 ||staticfile.net^$third-party
+||staticfile.org^$third-party
 ||stationshy.com^$third-party
 ||statis.mobile.youku.com^$third-party
 ||statis.push.netease.com^$third-party
@@ -9047,6 +9345,7 @@
 ||steamconnmunity.cc^$third-party
 ||steamkeysfree.com^$third-party
 ||steamoctanepool.com^$third-party
+||steedgodful.com^$third-party
 ||steelhorsecoin.com^$third-party
 ||steelhouse.com^$third-party
 ||steepsister.com^$third-party
@@ -9224,6 +9523,7 @@
 ||swampthing.net^$third-party
 ||swarmspokenfunds.com^$third-party
 ||swaven.com^$third-party
+||sweeperpiltock.com^$third-party
 ||sweepstakesalerts.com^$third-party
 ||sweetchia.com^$third-party
 ||sweetcircles.com^$third-party
@@ -9250,6 +9550,7 @@
 ||syakoba.com^$third-party
 ||syasei.com^$third-party
 ||syllablesight.com^$third-party
+||syloger.com^$third-party
 ||sylviamund.com^$third-party
 ||sylviapettah.com^$third-party
 ||symantec.demdex.net^$third-party
@@ -9271,6 +9572,7 @@
 ||t.gdt.qq.com^$third-party
 ||t.go.sohu.com^$third-party
 ||t.sj.qq.com^$third-party
+||t.tnafpt.com^$third-party
 ||t00ls.ru^$third-party
 ||t101.cn^$third-party
 ||t1a.jp^$third-party
@@ -9305,6 +9607,7 @@
 ||takebad1.com^$third-party
 ||talkable.com^$third-party
 ||talleo.org^$third-party
+||talliedpurring.com^$third-party
 ||tamping.net^$third-party
 ||tanglike.biz^$third-party
 ||tangycover.com^$third-party
@@ -9318,6 +9621,7 @@
 ||taskdelight.com^$third-party
 ||taskpea.com^$third-party
 ||tastelesstrees.com^$third-party
+||tastemynews.com^$third-party
 ||tastesnake.com^$third-party
 ||tastingraport.world^$third-party
 ||tatcilbic.com^$third-party
@@ -9339,6 +9643,7 @@
 ||teamstatus.net^$third-party
 ||tearfulglass.com^$third-party
 ||tech-33.com^$third-party
+||tech-script.ru^$third-party
 ||tech.serverpower.net^$third-party
 ||tech4u.app^$third-party
 ||techblogs.cc^$third-party
@@ -9375,6 +9680,7 @@
 ||tenderlyvenue.com^$third-party
 ||tendermeetonline.com^$third-party
 ||tendermeets.com^$third-party
+||tendonrerent.com^$third-party
 ||tendontoss.com^$third-party
 ||tenex-casino.fr^$third-party
 ||tenexcasino-fr.fr^$third-party
@@ -9443,8 +9749,10 @@
 ||thereshotowner.com^$third-party
 ||theshoparound.com^$third-party
 ||theskynet.xyz^$third-party
+||thesmilingpencils.com^$third-party
 ||thesolemndates.com^$third-party
 ||thesoulbrand.com^$third-party
+||theta.sogoucdn.com^$third-party
 ||thetapool.com^$third-party
 ||theteachingcompanysalesllc.demdex.net^$third-party
 ||thetirerackinc.demdex.net^$third-party
@@ -9613,8 +9921,10 @@
 ||track.careweigh.com^$third-party
 ||track.dragonparking.com^$third-party
 ||track.sweet-lemon.xyz^$third-party
+||trackgdi.com^$third-party
 ||tracking.ad-survey.com^$third-party
 ||tracking.dinos.vn^$third-party
+||tracking.directservices.it^$third-party
 ||tracking.emails.zixflow.us^$third-party
 ||tracking.sendrentnow.com^$third-party
 ||tracking.server.bytecon.com^$third-party
@@ -9638,15 +9948,18 @@
 ||tranquilveil.com^$third-party
 ||transcorpoil.com^$third-party
 ||trauersprueche.de^$third-party
+||travel2days.com^$third-party
 ||travelpayouts.com^$third-party
 ||traveltraffic.cc^$third-party
 ||trblocked.com^$third-party
 ||treadbun.com^$third-party
+||treaguepfg.com^$third-party
 ||treasurequarry.com^$third-party
 ||treatoceans.com^$third-party
 ||tremendousplastic.com^$third-party
 ||trendemon.com^$third-party
 ||trendlinez.co.in^$third-party
+||trentalburrito.com^$third-party
 ||trexmining.com^$third-party
 ||trezor.la^$third-party
 ||trezorsafety.com^$third-party
@@ -9681,10 +9994,13 @@
 ||tru-cape.com^$third-party
 ||tru.am^$third-party
 ||truebackpack.com^$third-party
+||truecrypt.fr^$third-party
 ||truejasmine.com^$third-party
 ||truepool.io^$third-party
 ||trumops.com^$third-party
 ||trusltwcllet.com^$third-party
+||trustaproiam.de^$third-party
+||trusteverything.de^$third-party
 ||trustpool.cc^$third-party
 ||trustpool.ru^$third-party
 ||trustwallet-app.io^$third-party
@@ -9725,6 +10041,7 @@
 ||tvundercover.com^$third-party
 ||tvupgrade.yunos.com^$third-party
 ||tw-pool.com^$third-party
+||tweedygirly.com^$third-party
 ||tweitter.com^$third-party
 ||twelvedawn.com^$third-party
 ||twinklefemale.com^$third-party
@@ -9814,6 +10131,8 @@
 ||uneasysilence.com^$third-party
 ||unepa.com^$third-party
 ||unequaltrail.com^$third-party
+||unetbootin.net^$third-party
+||unetbootin.org^$third-party
 ||unfamliliardate.net^$third-party
 ||uninterestedquarter.com^$third-party
 ||uninvitedenvious.com^$third-party
@@ -9838,7 +10157,9 @@
 ||unplash.com^$third-party
 ||unpollutemymac.com^$third-party
 ||unrebelasterin.com^$third-party
+||unrertivermalous.com^$third-party
 ||unseenreport.com^$third-party
+||unstockrehash.com^$third-party
 ||untidyrice.com^$third-party
 ||unwieldyplastic.com^$third-party
 ||unwisebiology.com^$third-party
@@ -9847,12 +10168,15 @@
 ||upalytics.com^$third-party
 ||upcommunity.click^$third-party
 ||update-macos.com^$third-party
+||update-macosx.com^$third-party
 ||updatecenter.qq.com^$third-party
 ||updatewindows.zapto.org^$third-party
 ||upgradeyoga.com^$third-party
 ||uphe.demdex.net^$third-party
 ||uplift-platform.com^$third-party
 ||upload4earn.org^$third-party
+||uploaddeimagens.com.br^$third-party
+||uploadmix.net^$third-party
 ||uponarticunoer.com^$third-party
 ||upool.in^$third-party
 ||uppitytime.com^$third-party
@@ -9878,6 +10202,7 @@
 ||urjump.com^$third-party
 ||url.in.th^$third-party
 ||urlca.com^$third-party
+||urlcod.com^$third-party
 ||us-aliexpress.com^$third-party
 ||us-central.load.exelator.com^$third-party
 ||us-east.load.exelator.com^$third-party
@@ -9890,6 +10215,7 @@
 ||usabilitybook.com^$third-party
 ||usadeepseek.com^$third-party
 ||usagc.org^$third-party
+||usapool.live^$third-party
 ||usavisaconsultant.com^$third-party
 ||uselesslumber.com^$third-party
 ||useraccount-connect-chainswap.cc^$third-party
@@ -10019,6 +10345,7 @@
 ||victoriousrequest.com^$third-party
 ||victorium.org^$third-party
 ||victoriyaclub.com^$third-party
+||victoryideas.com^$third-party
 ||video-adblock.com^$third-party
 ||video-watch1.com^$third-party
 ||video.doubleverify.com^$third-party
@@ -10066,6 +10393,7 @@
 ||vivowoman.com^$third-party
 ||vkbit.com^$third-party
 ||vkwaeo.com^$third-party
+||vlcdownloads.com^$third-party
 ||vlink6.com^$third-party
 ||vmud.net^$third-party
 ||vmwareinc.demdex.net^$third-party
@@ -10151,6 +10479,7 @@
 ||walemo.cc^$third-party
 ||walemo.com^$third-party
 ||walkme.com^$third-party
+||wallingmimir.com^$third-party
 ||wallpool.com^$third-party
 ||wallstreetv2.com^$third-party
 ||walnutdescendant.com^$third-party
@@ -10163,6 +10492,7 @@
 ||wantingwindow.com^$third-party
 ||wantmatures.com^$third-party
 ||wantmuchmorenews.com^$third-party
+||wantsomenews.com^$third-party
 ||wap.tanwan.com^$third-party
 ||wapsir.com^$third-party
 ||wapwbclick.mobile.sina.cn^$third-party
@@ -10183,6 +10513,7 @@
 ||wazn.io^$third-party
 ||wb.gtimg.com^$third-party
 ||wbapp.uve.weibo.com^$third-party
+||wdomu24.pl^$third-party
 ||wea.pw^$third-party
 ||weatherbytes.net^$third-party
 ||web-interface.eu^$third-party
@@ -10239,6 +10570,7 @@
 ||westbuslaw.com^$third-party
 ||westcoastxmr.ca^$third-party
 ||westhavenuniv.edu^$third-party
+||wettestspanemy.com^$third-party
 ||wewe.web-chatgptt.com^$third-party
 ||wfmpools.com^$third-party
 ||wfukhinw.com^$third-party
@@ -10247,6 +10579,7 @@
 ||whauckoulree.net^$third-party
 ||whaumsaift.com^$third-party
 ||whauzavouweb.com^$third-party
+||wheeledqat.com^$third-party
 ||wherdiapospir.com^$third-party
 ||whetherprovided-485.com^$third-party
 ||whibbit.cn^$third-party
@@ -10272,9 +10605,11 @@
 ||whosmining.com^$third-party
 ||whydujap.com^$third-party
 ||wickedmine.com^$third-party
+||wickedwrests.com^$third-party
 ||widebluetrue.xyz^$third-party
 ||widecoin.org^$third-party
 ||widgethouse.com^$third-party
+||widgets.trustedshops.com^$third-party
 ||wienchain.com^$third-party
 ||wifekai.net^$third-party
 ||wikiwhatwhere.com^$third-party
@@ -10331,8 +10666,10 @@
 ||wolfpackbot.com^$third-party
 ||wonacobet.fr^$third-party
 ||wonacos.fr^$third-party
+||wonderful-day.club^$third-party
 ||wonderfulinsights.com^$third-party
 ||wondermakings.com^$third-party
+||wonnerdirging.com^$third-party
 ||woocall.sina.com.cn^$third-party
 ||woocasino1.fr^$third-party
 ||wooden-comfort.com^$third-party
@@ -10347,6 +10684,7 @@
 ||worldcoin.org^$third-party
 ||worldhomeoutlet.com^$third-party
 ||worriedwine.com^$third-party
+||worshippers.store^$third-party
 ||worthconesquadron.com^$third-party
 ||wortindely.com^$third-party
 ||wowfreebies.com^$third-party
@@ -10431,6 +10769,7 @@
 ||www.yoyi.com.cn^$third-party
 ||www.yuanchengxiezuo.com^$third-party
 ||www.zamplus.com^$third-party
+||www3secure.com^$third-party
 ||wysepool.giize.com^$third-party
 ||x-mining.io^$third-party
 ||x-pool.io^$third-party
@@ -10491,6 +10830,7 @@
 ||xmrminer.cc^$third-party
 ||xmrminerpro.com^$third-party
 ||xmrminers.club^$third-party
+||xmrpool.net^$third-party
 ||xmrpool.xyz^$third-party
 ||xmrv71.gangangangangangangangangangangan.com^$third-party
 ||xmrvsbeast.com^$third-party
@@ -10517,6 +10857,7 @@
 ||xsharenode.com^$third-party
 ||xshellcn.com^$third-party
 ||xss.my.id^$third-party
+||xtube.chat^$third-party
 ||xwp.one^$third-party
 ||xxa.uji8979erd77.jp^$third-party
 ||xxxmake.com^$third-party
@@ -10531,6 +10872,7 @@
 ||yatra.demdex.net^$third-party
 ||yautube.com^$third-party
 ||yceleb.com^$third-party
+||ycxrl.com^$third-party
 ||yditrust.org^$third-party
 ||yeahmylol.sbs^$third-party
 ||yenten-pool.info^$third-party
@@ -10561,6 +10903,7 @@
 ||yourpool.org^$third-party
 ||yourpool.uk^$third-party
 ||yourskiss.com^$third-party
+||yourube.com^$third-party
 ||youseasky.com^$third-party
 ||youtuba.com^$third-party
 ||youtunbe.com^$third-party
@@ -10607,6 +10950,7 @@
 ||zbz.m.qxs.la^$third-party
 ||zcash.serverpower.net^$third-party
 ||zcash4u.com^$third-party
+||zcode11.me^$third-party
 ||zd.tubabardy.com^$third-party
 ||zdeex.org^$third-party
 ||zeddexexchange.live^$third-party
@@ -10652,6 +10996,7 @@
 ||zlibrary-global.com^$third-party
 ||zlibrary.lol^$third-party
 ||zlibrary.st^$third-party
+||zlibrary.to^$third-party
 ||zlink3.com^$third-party
 ||zlinkl.com^$third-party
 ||zmaka.net^$third-party
@@ -10684,7 +11029,9 @@
 ||zvs2.cnzz.com^$third-party
 ||zwembad.xyz^$third-party
 ||zxc1-ustokyyneikyfasnm.stackpathdns.com^$third-party
+||zxcvbnmasdfghjklqwertyuiop.work^$third-party
 ||zymerget.bid^$third-party
+||zz3r0.com^$third-party
 ||api.navigator-lbs.com/^
 ||api.usercentrics.eu/^
 ||api2.branch.io/^
